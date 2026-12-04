@@ -1,0 +1,790 @@
+{
+ "kind": "eat",
+ "title": "Where to eat in Otemachi | EAT MAP",
+ "desc": "14 places we checked around Otemachi Station, with hours, a sketch map and the Japanese name to show at the door. Built for a weekday lunch in Tokyo's business district.",
+ "ac": "1B8A3F",
+ "ac2": "6FD08C",
+ "vt": "大手町",
+ "hero": [
+  [
+   "otemachi-maruya",
+   0
+  ],
+  [
+   "otemachi-hanamaru-oazo",
+   0
+  ],
+  [
+   "otemachi-dakshin",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "OTEMACHI",
+   35.68674,
+   139.76639
+  ],
+  [
+   "TOKYO",
+   35.68124,
+   139.76712
+  ],
+  [
+   "KANDA",
+   35.69169,
+   139.77088
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.68124,
+    139.76712
+   ],
+   [
+    35.686,
+    139.7692
+   ],
+   [
+    35.69169,
+    139.77088
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Otemachi Station",
+  "note": "10 places within about 5 minutes on foot of Otemachi Station. Many are in office-building basements.",
+  "lg": "1-10 Around the station"
+ },
+ "g2": {
+  "name": "Towards Tokyo & Nihombashi",
+  "note": "4 places towards Tokyo Station, in the Marunouchi buildings.",
+  "lg": "11-14 Towards Tokyo Station"
+ },
+ "hb": [
+  "10 at the station",
+  "4 towards Tokyo Station"
+ ],
+ "know": [
+  "Otemachi is an office district. Many places close on weekends and holidays, and several close by mid-afternoon. Check the hours on each card.",
+  "Lunch from 11:30 to 13:00 is busy with office workers. Going at 11:00 or after 13:00 is easier.",
+  "Several places use a ticket machine at the door. Pick a dish, pay, then hand over the ticket.",
+  "Hours, addresses and payment were checked on Tabelog on 2026-12-04 and can change. Check the listing on the map before you go."
+ ],
+ "credit": "Photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. Hours, addresses and payment checked on Tabelog on 2026-12-04. The map is a simple sketch, not to scale.",
+ "places": [
+  {
+   "id": "otemachi-maruya",
+   "en": "TONKATSU MARUYA OTEMACHI",
+   "short": "Tonkatsu Maruya",
+   "jp": "とんかつ まるや 大手町店",
+   "genre": "Tonkatsu set meals",
+   "k": "meat",
+   "group": "Around Otemachi Station",
+   "area": "Otemachi Building B2, directly connected to Otemachi Sta. (Exit E2)",
+   "note": "A basement tonkatsu counter and table shop. Order a set meal (teishoku) such as the loin cutlet, fillet cutlet or a mixed fry set. An English menu is available. Cash only.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–22:00, Sat 11:00–15:00 (last order 14:30)",
+   "closed": "Sun and national holidays",
+   "pay": "Cash only (no cards, no IC cards)",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13169573/",
+   "addr": "東京都千代田区大手町1-6-1 大手町ビル B2F",
+   "walk": 1,
+   "sta": "Otemachi",
+   "lat": 35.686384,
+   "lng": 139.765531,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13169573/dtlmenu/",
+   "tile": "とんかつ まるや 大手町店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-kakaya",
+   "en": "ODASHI UDON KAKAYA OTEMACHI",
+   "short": "Udon Kakaya",
+   "jp": "おだしうどん かかや 大手町店",
+   "genre": "Udon in dashi broth",
+   "k": "noodle",
+   "group": "Around Otemachi Station",
+   "area": "OOTEMORI B2, connected to Otemachi Sta.",
+   "note": "An udon shop in the OOTEMORI basement. Noodles come in dashi broth or served cold with toppings, and the menu changes with the season. Credit cards and IC cards are accepted.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–22:00 (last order 21:00)",
+   "closed": "Sat, Sun and holidays",
+   "pay": "Credit cards (Visa, Mastercard, JCB) and IC cards accepted; no QR pay",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13160886/",
+   "addr": "東京都千代田区大手町1-5-5 OOTEMORI B2F",
+   "walk": 2,
+   "sta": "Otemachi",
+   "lat": 35.685725,
+   "lng": 139.765381,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13160886/dtlmenu/",
+   "tile": "おだしうどん かかや 大手町店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-akanatsume",
+   "en": "TANTAN-KOUMEN AKANATSUME OTEMACHI",
+   "short": "Tantanmen Akanatsume",
+   "jp": "担々香麺アカナツメ 大手町店",
+   "genre": "Tantanmen noodles",
+   "k": "noodle",
+   "group": "Around Otemachi Station",
+   "area": "OOTEMORI B2, 3 min from Otemachi Sta.",
+   "note": "A small 13-seat noodle shop that specializes in tantanmen. The most popular bowl is the soup-style tantan-koumen; a soupless version is also on the menu. You order at a ticket machine. No credit cards, but IC cards work.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–21:00, Sat, Sun and holidays 11:00–15:00",
+   "closed": "None listed (follows OOTEMORI building holidays)",
+   "pay": "IC cards accepted; no credit cards",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13239901/",
+   "addr": "東京都千代田区大手町1-5-5 OOTEMORI B2F",
+   "walk": 3,
+   "sta": "Otemachi",
+   "lat": 35.685561,
+   "lng": 139.765377,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13239901/dtlmenu/",
+   "tile": "担々香麺アカナツメ 大手町店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-aburaya",
+   "en": "ABURA-SOBA ABURAYA OTEMACHI",
+   "short": "Aburaya Abura-soba",
+   "jp": "油や 大手町ビル店",
+   "genre": "Abura-soba",
+   "k": "noodle",
+   "group": "Around Otemachi Station",
+   "area": "Otemachi Building B2, near Exit C7, 2 min from Otemachi Sta.",
+   "note": "A specialist in abura-soba, thick noodles served with no soup and mixed with oil and sauce. A ticket machine is by the entrance. No credit cards; IC cards and PayPay are accepted.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–22:00",
+   "closed": "Sat, Sun and holidays",
+   "pay": "IC cards and PayPay accepted; no credit cards",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13149637/",
+   "addr": "東京都千代田区大手町1-6-1 大手町ビル B2F",
+   "walk": 2,
+   "sta": "Otemachi",
+   "lat": 35.686481,
+   "lng": 139.764607,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13149637/dtlmenu/",
+   "tile": "油や 大手町ビル店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-pastavola",
+   "en": "PASTAVOLA OOTEMORI",
+   "short": "Pastavola",
+   "jp": "パスターヴォラ OOTEMORI店",
+   "genre": "Pasta and wine bar",
+   "k": "noodle",
+   "group": "Around Otemachi Station",
+   "area": "OOTEMORI B2, 3 min from Otemachi Sta.",
+   "note": "A counter-style pasta and wine bar. Lunch focuses on pasta; the evening menu adds small plates such as seafood marinades and carpaccio. Cards, IC cards and QR pay are all accepted. Weekend opening can vary, so check before you go.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "15:30"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:30",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "17:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–15:30, 17:30–23:00; Sat, Sun, holidays 11:00–15:00, 17:00–22:00",
+   "closed": "Sat, Sun and holidays may be closed (per listing)",
+   "pay": "Cards, IC cards and QR pay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13160884/",
+   "addr": "東京都千代田区大手町1-5-5 大手町タワー OOTEMORI B2F",
+   "walk": 3,
+   "sta": "Otemachi",
+   "lat": 35.685606,
+   "lng": 139.765382,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13160884/dtlmenu/",
+   "tile": "パスターヴォラ OOTEMORI店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-dakshin",
+   "en": "DAKSHIN OTEMACHI",
+   "short": "Dakshin South Indian",
+   "jp": "南インド料理ダクシン 大手町店",
+   "genre": "South Indian curry",
+   "k": "rice",
+   "group": "Around Otemachi Station",
+   "area": "Otemachi 1st Square 101 (ground floor), 3 min from Otemachi Sta. (Exits C8, C11, C12)",
+   "note": "A South Indian restaurant with a large dining room and a terrace. The menu includes thali sets, vada and rasam soup. At lunch, the listing asks guests to pay with cash or barcode pay because of queues. Open every day except New Year.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:30",
+     "c": "22:30"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "17:30",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–15:00, 17:30–22:30; Sat, Sun, holidays 11:00–15:00, 17:30–22:00",
+   "closed": "None (closed over New Year)",
+   "pay": "Credit cards and QR pay accepted; no IC cards",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13288469/",
+   "addr": "東京都千代田区大手町1-5-1 ファーストスクエア 101",
+   "walk": 3,
+   "sta": "Otemachi",
+   "lat": 35.685903,
+   "lng": 139.764684,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13288469/dtlmenu/",
+   "tile": "南インド料理ダクシン 大手町店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-minatoya2",
+   "en": "MINATOYA 2 (STANDING SOBA)",
+   "short": "Minatoya 2 Soba",
+   "jp": "港屋２",
+   "genre": "Standing soba",
+   "k": "noodle",
+   "group": "Around Otemachi Station",
+   "area": "Hoshinoya Tokyo 1F, 2 min from Otemachi Sta.",
+   "note": "A standing soba counter on the ground floor of the Hoshinoya Tokyo building, open weekday lunch only. The soba comes in a bowl with a dipping sauce and a raw egg. Recent reviews describe ordering on a touch screen and paying cashless. Cards, IC cards and QR pay are accepted.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:30",
+     "c": "14:30"
+    }
+   ],
+   "txt": "Mon-Fri 11:30–14:30",
+   "closed": "Sat, Sun and holidays",
+   "pay": "Cards, IC cards and QR pay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13199414/",
+   "addr": "東京都千代田区大手町1-9-1 星のや東京 1F",
+   "walk": 2,
+   "sta": "Otemachi",
+   "lat": 35.687535,
+   "lng": 139.765076,
+   "menu": "",
+   "tile": "港屋２",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-sangmi",
+   "en": "SANGMI OTEMACHI",
+   "short": "Sangmi Organic Set Meals",
+   "jp": "実身美 大手町店",
+   "genre": "Organic Japanese set meals",
+   "k": "rice",
+   "group": "Around Otemachi Station",
+   "area": "Sumitomo Mitsui Banking Corp. East Bldg B1, directly connected to Exit C14",
+   "note": "A bright cafeteria-style restaurant serving organic set meals. The menu lists a daily brown-rice set, fried chicken with a vegetable salad and gapao rice, plus tofu pudding sweets. Cards, IC cards and PayPay are accepted. Closed Sundays and holidays.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "15:30"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:30",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "11:00",
+     "c": "15:30"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–15:30, 17:30–21:00; Sat 11:00–15:30",
+   "closed": "Sun and holidays",
+   "pay": "Cards, IC cards and PayPay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13186080/",
+   "addr": "東京都千代田区丸の内1-3-2 三井住友銀行東館 B1F",
+   "walk": 5,
+   "sta": "Otemachi",
+   "lat": 35.684955,
+   "lng": 139.76367,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13186080/dtlmenu/",
+   "tile": "実身美 大手町店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-fujioken",
+   "en": "FUJIOKEN OTEMACHI",
+   "short": "Fujioken Hamburg Steak",
+   "jp": "フジオ軒 大手町ビル店",
+   "genre": "Hamburg steak",
+   "k": "meat",
+   "group": "Around Otemachi Station",
+   "area": "Otemachi Building B2, directly connected to Otemachi Sta.",
+   "note": "A yoshoku (Western-style Japanese) restaurant known for hamburg steak. The lunch sets in the photos pair hamburg steak with fried prawn and croquette, served with rice. Credit cards are accepted but IC cards are not. Open weekdays only.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "14:30"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:00",
+     "c": "22:30"
+    }
+   ],
+   "txt": "Mon-Fri 11:00–14:30, 17:00–22:30",
+   "closed": "Sat, Sun and holidays",
+   "pay": "Credit cards accepted; no IC cards",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13147690/",
+   "addr": "東京都千代田区大手町1-6-1 大手町ビル B2F",
+   "walk": 1,
+   "sta": "Otemachi",
+   "lat": 35.686365,
+   "lng": 139.764975,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13147690/dtlmenu/",
+   "tile": "フジオ軒 大手町ビル店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-hanamaru-oazo",
+   "en": "NEMURO HANAMARU OAZO (STANDING SUSHI)",
+   "short": "Hanamaru Standing Sushi",
+   "jp": "立食い寿司 根室花まる 丸の内オアゾ店",
+   "genre": "Standing sushi bar",
+   "k": "fish",
+   "group": "Around Otemachi Station",
+   "area": "Marunouchi Oazo B1, 4 min from Otemachi Sta. (Exit connection)",
+   "note": "A standing sushi bar from a Hokkaido-based chain, in the Oazo basement. You order nigiri by the piece at the counter. Open every day from 11:00 to 22:00. Cards, IC cards and QR pay are accepted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 11:00–22:00 (last order 21:00)",
+   "closed": "Irregular (follows Oazo building holidays)",
+   "pay": "Cards, IC cards and QR pay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13250280/",
+   "addr": "東京都千代田区丸の内1-6-4 丸の内オアゾ B1F",
+   "walk": 4,
+   "sta": "Otemachi",
+   "lat": 35.683727,
+   "lng": 139.766452,
+   "menu": "",
+   "tile": "立食い寿司 根室花まる 丸の内オアゾ店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-mallory",
+   "en": "MALLORY PORK STEAK OTEMACHI",
+   "short": "Mallory Pork Steak",
+   "jp": "マロリーポークステーキ 大手町店",
+   "genre": "Pork steak",
+   "k": "meat",
+   "group": "Towards Tokyo & Nihombashi",
+   "area": "Otemon Tower / ENEOS Building B1 (Yoimachi), near Exit C10",
+   "note": "A pork steak restaurant with table seating only. Steaks are sold by weight, from 200 g to 2 kg, and each size is named after a mountain. Cards, IC cards and QR pay are accepted. Open seven days a week, with shorter evening hours on Saturday and Sunday.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "11:20",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "17:00",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      5
+     ],
+     "o": "11:20",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      5
+     ],
+     "o": "17:00",
+     "c": "22:45"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "17:00",
+     "c": "20:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "17:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Mon-Thu 11:20–15:00, 17:00–22:00; Fri 11:20–15:00, 17:00–22:45; Sat 11:00–15:00, 17:00–20:30; Sun 11:00–15:00, 17:00–20:00",
+   "closed": "None (occasional closures for building maintenance)",
+   "pay": "Cards, IC cards and QR pay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13269735/",
+   "addr": "東京都千代田区大手町1-1-2 大手門タワー・ENEOSビル B1F よいまち",
+   "walk": 6,
+   "sta": "Otemachi",
+   "lat": 35.686221,
+   "lng": 139.761951,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13269735/dtlmenu/",
+   "tile": "マロリーポークステーキ 大手町店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-iyasaka",
+   "en": "TEMPURA IYASAKA SHIN-MARUNOUCHI",
+   "short": "Tempura Iyasaka",
+   "jp": "天婦羅いやさか",
+   "genre": "Tempura set meals",
+   "k": "fish",
+   "group": "Towards Tokyo & Nihombashi",
+   "area": "Shin-Marunouchi Building 5F, 8 min from Otemachi Sta.",
+   "note": "A tempura restaurant with a counter and table seats. The lunch menu lists tempura sets, sashimi sets and ebi (shrimp) tempura rice bowls. Cards, IC cards and QR pay are accepted. Holidays follow the building's schedule.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "17:00",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "17:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Mon-Sat 11:00–15:00, 17:00–23:00; Sun and holidays 11:00–15:00, 17:00–22:00",
+   "closed": "Follows the building's holidays",
+   "pay": "Cards, IC cards and QR pay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13300504/",
+   "addr": "東京都千代田区丸の内1-5-1 新丸の内ビルディング 5F",
+   "walk": 8,
+   "sta": "Otemachi",
+   "lat": 35.682777,
+   "lng": 139.764055,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13300504/dtlmenu/",
+   "tile": "天婦羅いやさか",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-katsukichi",
+   "en": "KATSUKICHI SHIN-MARUNOUCHI",
+   "short": "Katsukichi Tonkatsu",
+   "jp": "かつ吉 新丸ビル店",
+   "genre": "Tonkatsu set meals",
+   "k": "meat",
+   "group": "Towards Tokyo & Nihombashi",
+   "area": "Shin-Marunouchi Building 5F, 7 min from Otemachi Sta.",
+   "note": "A tonkatsu restaurant in a wooden-beam dining room. The menu has loin and fillet cutlet sets in several sizes, plus seasonal fried oysters in winter. English and photo menus are available. Cards, IC cards and QR pay are accepted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "15:30"
+    },
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 11:00–15:30, 17:00–22:00",
+   "closed": "Irregular (follows Shin-Marunouchi Building)",
+   "pay": "Cards, IC cards and QR pay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13038494/",
+   "addr": "東京都千代田区丸の内1-5-1 新丸の内ビルディング 5F",
+   "walk": 7,
+   "sta": "Otemachi",
+   "lat": 35.682607,
+   "lng": 139.764352,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13038494/dtlmenu/",
+   "tile": "かつ吉 新丸ビル店",
+   "groupNote": ""
+  },
+  {
+   "id": "otemachi-mc-cafe",
+   "en": "M&C CAFE MARUNOUCHI OAZO",
+   "short": "M&C Cafe (Oazo)",
+   "jp": "M&C Cafe 丸の内オアゾ",
+   "genre": "Cafe and hayashi rice",
+   "k": "cafe",
+   "group": "Towards Tokyo & Nihombashi",
+   "area": "Marunouchi Oazo 4F (Maruzen), 6 min from Otemachi Sta.",
+   "note": "A cafe on the 4th floor of the Maruzen bookstore in Oazo. The menu lists hayashi rice (beef in a demi-glace sauce), and the photos show omurice with the same style of sauce. Open every day from 9:00 to 21:00. Cards and Rakuten Edy are accepted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 09:00–21:00 (last order 20:30)",
+   "closed": "New Year and building closures",
+   "pay": "Cards, Rakuten Edy and QR pay accepted",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13010996/",
+   "addr": "東京都千代田区丸の内1-6-4 丸の内オアゾ 4F",
+   "walk": 6,
+   "sta": "Otemachi",
+   "lat": 35.68361,
+   "lng": 139.766414,
+   "menu": "https://tabelog.com/tokyo/A1302/A130201/13010996/dtlmenu/",
+   "tile": "M&C Cafe 丸の内オアゾ",
+   "groupNote": ""
+  }
+ ]
+}

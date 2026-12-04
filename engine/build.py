@@ -28,11 +28,11 @@ def svgmap(p):
             for j in range(i):
                 dx,dy=pin[i][0]-pin[j][0],pin[i][1]-pin[j][1]; d=math.hypot(dx,dy) or .1
                 if d<36: m=(36-d)/2; pin[i][0]+=dx/d*m; pin[i][1]+=dy/d*m; pin[j][0]-=dx/d*m; pin[j][1]-=dy/d*m
-    o=f'<svg id="map" viewBox="0 0 600 680" role="img" aria-label="Simple sketch map of the {len(pin)} places">{mapbg.bg(f,sc,p["stations"])}'
+    o=f'<svg id="map" viewBox="0 0 600 680" role="img" aria-label="Simple sketch map of the {len(pin)} places">{mapbg.bg(f,sc,p["stations"],p.get('mapcfg'))}'
     for i,(s,(x,y)) in enumerate(zip(p['places'],pin),1):
         x,y=round(x),round(y); fill='#121212' if s['group']==p['g1']['name'] else 'var(--ac)'
         w=round(len(s['short'])*8.4+20); lx=min(max(x-w//2,4),596-w); ly=y-42 if y>50 else y+14
-        o+=f'<a class="pin" href="#p{i}" data-n="{i}"><circle cx="{x}" cy="{y}" r="16" fill="{fill}" stroke="#fff" stroke-width="3"/><text x="{x}" y="{y+6}" text-anchor="middle" font-size="16" font-weight="900" fill="{'#121212' if (fill!='#121212' and p.get('ac_text')) else '#fff'}">{i}</text><g class="lbl"><rect x="{lx}" y="{ly}" width="{w}" height="28" fill="#121212"/><text x="{lx+w//2}" y="{ly+19}" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">{esc(s["short"])}</text></g></a>'
+        o+=f'<a class="pin" href="#p{i}" data-n="{i}"{f' data-k="{s["k"]}"' if s.get('k') else ''}><circle cx="{x}" cy="{y}" r="16" fill="{fill}" stroke="#fff" stroke-width="3"/><text x="{x}" y="{y+6}" text-anchor="middle" font-size="16" font-weight="900" fill="{'#121212' if (fill!='#121212' and p.get('ac_text')) else '#fff'}">{i}</text><g class="lbl"><rect x="{lx}" y="{ly}" width="{w}" height="28" fill="#121212"/><text x="{lx+w//2}" y="{ly+19}" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">{esc(s["short"])}</text></g></a>'
     # 地名ラベル(.bgl)はピンに隠れないよう SVG の最後尾へ（pinzoom 側も毎回末尾へ付け直す）
     i=o.index('<g class="bgl">'); d=0; end=None
     for m in re.finditer(r'<g(?:\s[^>]*)?>|</g>',o[i:]):
@@ -43,8 +43,12 @@ def svgmap(p):
     assert end,'bgl group not closed'
     bglg=o[i:end]; o=o[:i]+o[end:]
     return o+bglg+'</svg>'
-def build(kind):
-    p=json.loads((R/'packs'/f'{kind}.json').read_text(encoding='utf-8')); PL=p['places']
+def build(kind,area=None):
+    PK=R/'packs'/area if area else R/'packs'
+    EAT=kind=='eat'; assert area or not EAT,'eat は area 必須'
+    up='../' if (not area or EAT) else '../../'
+    slug=area or 'akihabara'
+    p=json.loads((PK/f'{kind}.json').read_text(encoding='utf-8')); PL=p['places']
     for s in PL:
         assert s.get('addr') and s.get('jp') and s.get('src'),f"{s['id']}: addr/jp/src 必須（実在確認の出典）"
         s.setdefault('short',s['en'].title())
@@ -53,18 +57,19 @@ def build(kind):
     if p.get('ac_text'): css+='.langsw{--ls-t:#121212}\n'
     if p.get('ac_text'): css+=f'.areasw{{--ac-text:#{p["ac_text"]}}}h1{{--on-ac:#121212}}\n'
     if kind=='drink': css+='h1{font-size:clamp(38px,10.6vw,72px)}\n'  # DRINKは語が長く「IN」が落ちるので少しだけ小さく
-    PHX=json.load(open(R/'packs'/'photos.json')) if (R/'packs'/'photos.json').exists() else {}
-    want='Outside' if kind=='buy' else 'Drink'  # ピンのサムネ: DRINKは飲み物、BUYだけ店の写真
+    PHX=json.load(open(PK/'photos.json')) if (PK/'photos.json').exists() else {}
+    want={'buy':'Outside','eat':'Dish'}.get(kind,'Drink')  # ピンのサムネ: DRINKは飲み物、BUYだけ店の写真
     pz={}
     for i,s in enumerate(p['places'],1):
         L=PHX.get(s['id']) or []
         u=next((x[0] for x in L if x[1]==want),None) or (L[0][0] if L else None)
         if u: pz[i]=u
     js='window.__PH='+json.dumps(pz)+';\n'+(R/'engine'/'eat.js').read_text()+switch.JS+switch.AREA_JS+(R/'engine'/'pinzoom.js').read_text()+lang.js(set(json.loads((R/'packs'/f'i18nkeys_{kind}.json').read_text(encoding='utf-8'))))
+    if EAT: js+=(R/'engine'/'mood.js').read_text()
     if p.get('ac_text'):  # 明るい色のアクセント用: 文字色は濃い琥珀、色地の上の文字は黒
         css+=f'.nowlist,h1 em,.areasw small,.bar.r h2,.big,.lab{{color:#{p["ac_text"]}}}h1 em{{border-bottom-color:var(--ac)}}.vt,.tt,.genre,.btn.art,.card.r .strip,.tile.r .no{{color:#121212}}.card.r .genre{{color:#fff}}.card.r .strip svg{{color:#121212}}.pin circle{{}}\n'
     OPEN={s['id']:s['hours'] for s in PL if s['hours']}; SHORT={s['id']:s['short'] for s in PL}
-    PH=json.load(open(R/'packs'/'photos.json')) if (R/'packs'/'photos.json').exists() else {}; MN=json.load(open(R/'packs'/'menu.json')) if (R/'packs'/'menu.json').exists() else {}
+    PH=PHX; MN=json.load(open(PK/'menu.json')) if (PK/'menu.json').exists() else {}
     def car(i, actions=''):
         u=PH.get(i) or []
         if len(u)<2: return ''
@@ -75,20 +80,20 @@ def build(kind):
         if not u: return '',''
         im=''.join(f'<a href="{x}" target="_blank" rel="noopener"><img src="{x}" alt="Menu" loading="lazy" referrerpolicy="no-referrer"></a>' for x in u)
         return f'<div class="mn" hidden><div class="mg">{im}</div><p class="mc">Menu photos from Tabelog. Tap a photo to enlarge.</p><a class="btn mt" href="{t}" rel="noopener">Full menu on Tabelog <i>&rarr;</i></a></div>','<button class="btn tg" type="button" aria-expanded="false">Show menu</button>'
-    HID=[('hitachino-lab',1,'hitachino-lab'),('ibrew',0,'ibrew'),('malt-road',1,'malt-road')] if kind=='drink' else []
+    HID=[(h,k,h) for h,k in p['hero']] if p.get('hero') else ([('hitachino-lab',1,'hitachino-lab'),('ibrew',0,'ibrew'),('malt-road',1,'malt-road')] if kind=='drink' else [])
     pn={x['id']:i for i,x in enumerate(PL,1)}
     HEROIMG=''.join(f'<a href="#p{pn[h]}" aria-label="Go to this place"><img src="{PH[h][k][0]}" alt="" referrerpolicy="no-referrer"></a>' for h,k,_ in HID)
     cls=lambda s:'' if s['group']==p['g1']['name'] else 'r'
     tiles={g:'' for g in (p['g1']['name'],p['g2']['name'])}; cards=''
     for i,s in enumerate(PL,1):
         c=cls(s); n=f'{i:02d}'
-        tiles[s['group']]+=f'<a class="tile {c}" href="#p{i}" data-id="{s["id"]}">{(f'<img src="{PH[s["id"]][0][0]}" alt="" loading="lazy" referrerpolicy="no-referrer">' if PH.get(s["id"]) else f'<span class="tj">{s["en"] if kind in("buy","drink") else s["tile"]}</span>')}<b class="no">{n}</b><span class="tt">{s["genre"]}</span><span class="tn">{s["en"]}</span></a>'
+        tiles[s['group']]+=f'<a class="tile {c}" href="#p{i}" data-id="{s["id"]}"{f' data-k="{s["k"]}"' if s.get('k') else ''}>{(f'<img src="{PH[s["id"]][0][0]}" alt="" loading="lazy" referrerpolicy="no-referrer">' if PH.get(s["id"]) else f'<span class="tj">{s["en"] if kind in("buy","drink") else s["tile"]}</span>')}<b class="no">{n}</b><span class="tt">{s["genre"]}</span><span class="tn">{s["en"]}</span></a>'
         mp=mnp(s); ph=PH.get(s["id"]) or []
-        tg=f'<button class="icon-btn menu-btn tg" type="button" aria-expanded="false" aria-label="Show menu" title="Menu">{MENU_SVG}</button>' if mp[1] else ''
+        tg=f'<button class="icon-btn menu-btn tg" type="button" aria-expanded="false" aria-label="Show menu" title="Menu">{MENU_SVG}</button>' if mp[1] else (f'<a class="icon-btn menu-btn" href="{s["menu"]}" rel="noopener" aria-label="Menu on Tabelog" title="Menu">{MENU_SVG}</a>' if s.get('menu') else '')
         act=f'<div class="photo-actions">{tg}<a class="icon-btn maps-btn" href="https://www.google.com/maps/search/?api=1&amp;query={q(s["jp"]+" "+s["addr"])}" aria-label="Google Maps" title="Google Maps">{PIN_SVG}</a></div>'
         photo=car(s["id"],act) if len(ph)>=2 else (f'<div class="photo-wrap"><img class="ph" src="{ph[0][0]}" alt="" loading="lazy" referrerpolicy="no-referrer">{act}</div>' if ph else '')
         corner='' if ph else act.replace('photo-actions','photo-actions corner')
-        cards+=f'''<article class="card {c}" id="p{i}" data-id="{s["id"]}">
+        cards+=f'''<article class="card {c}" id="p{i}" data-id="{s["id"]}"{f' data-k="{s["k"]}"' if s.get('k') else ''}>
 <div class="hd"><span class="big">{n}</span><div><span class="genre">{s["genre"]}</span><h3>{s["en"]}</h3></div></div>
 {photo}
 {"" if kind in("buy","drink") else f'<p class="jp" lang="ja">{s["jp"]}</p>'}
@@ -97,12 +102,17 @@ def build(kind):
 {mp[0]}{corner}</article>'''
     def sec(g,r,rng,note): return f'<section><div class="bar {r}"><h2>{g["name"].upper()}</h2><span>{rng}</span></div><p class="gp">{g["note"]}</p><div class="wall w2">{tiles[g["name"]]}</div></section>'
     n1=sum(1 for s in PL if s['group']==p['g1']['name']); N=len(PL)
-    HEROBLK=f'''<div class="col" style="padding:0"><div class="hero mos">{HEROIMG}<div class="vt">秋葉原</div></div>
+    HEROBLK=f'''<div class="col" style="padding:0"><div class="hero mos">{HEROIMG}<div class="vt">{p.get("vt","秋葉原")}</div></div>
 <div class="hb"><span>{p['hb'][0]}</span><b>{p['hb'][1]}</b></div></div>''' if HEROIMG else f'''<div class="col"><div class="hb" style="margin-top:6px"><span>{p['hb'][0]}</span><b>{p['hb'][1]}</b></div></div>'''
-    body=f'''<div class="col"><div class="top">{switch.logo(kind,'../')}{lang.button()}</div>
-<h1>Where to {switch.dropdown(kind)} in{switch.area()}</h1></div>
+    MOODL=[('noodle','Noodles'),('meat','Meat'),('fish','Fish'),('rice','Rice'),('cafe','Cafe')]
+    MOOD=''
+    if EAT:
+        cnt={k:sum(1 for s in PL if s.get('k')==k) for k,_ in MOODL}
+        MOOD='<div class="col mood"><p class="mt">I feel like</p><div class="chips" role="group" aria-label="Pick what you feel like eating">'+''.join(f'<button type="button" data-mood="{k}" aria-pressed="false"><img src="{up}brand/mood/{k}.png" alt="" width="44" height="30">{n}<small>{cnt[k]}</small></button>' for k,n in MOODL if cnt[k])+'</div><p class="mn" id="mn" hidden></p></div>'
+    body=f'''<div class="col"><div class="top">{switch.logo(kind,up,slug)}{lang.button()}</div>
+<h1>Where to {switch.dropdown(kind,slug)} in{switch.area(slug)}</h1></div>
 {HEROBLK}
-<div class="col"><div class="maphd"><h2 class="map">The map</h2><span class="nowmini"><span>Open now</span><button class="sw" id="sw" role="switch" aria-checked="false" aria-label="Show only places open now"></button></span></div><p class="gp">Tap a pin to see the name, tap again to jump to the place.</p><p class="nowlist off" id="nowlist"></p>{svgmap(p)}
+{MOOD}<div class="col"><div class="maphd"><h2 class="map">The map</h2><span class="nowmini"><span>Open now</span><button class="sw" id="sw" role="switch" aria-checked="false" aria-label="Show only places open now"></button></span></div><p class="gp">Tap a pin to see the name, tap again to jump to the place.</p><p class="nowlist off" id="nowlist"></p>{svgmap(p)}
 <div class="lg"><span><i class=""></i>{p['g1']['lg']}</span><span><i class="r"></i>{p['g2']['lg']}</span></div>
 {sec(p['g1'],'',f'1-{n1}',0)}{sec(p['g2'],'r',f'{n1+1}-{N}',0)}{cards}</div>
 <div class="know"><div class="col"><h2>Good to know</h2><ul>{''.join(f'<li>{x}</li>' for x in p['know'])}</ul></div></div>
@@ -112,24 +122,36 @@ def build(kind):
     css+='.hero.mos{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3px;height:340px;background:#222}.hero.mos img{display:block;width:100%;height:100%;object-fit:cover}.hero.mos a{display:block;min-height:0;overflow:hidden}.hero.mos>a:first-child{grid-row:1/3}'
     css+='.hd h3{font-size:34px;line-height:1.02}.card.r .genre{color:#fff}\n' if kind=='buy' else ''
     css+='.tj{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;padding:34px 10px 44px;text-align:center;font:900 clamp(20px,6.4vw,30px)/1.15 "Noto Sans JP",sans-serif;color:#fff;opacity:.92}.tile{background:#1b1815}.tile.r{background:#2a1d0c}'
+    ACT='#'+p.get('ac_text',p['ac'])
+    pcc=(R/'engine'/'pc.css').read_text().replace('var(--red)','var(--act)'); css+=f':root{{--act:{ACT}}}\n'+pcc
+    if EAT: css+=(R/'engine'/'eat_extra.css').read_text().replace('var(--red)','var(--ac)')
+    pcj=(R/'engine'/'pc.js').read_text()
+    for a,b in [("main=mood.nextElementSibling","main=(mood||heroC).nextElementSibling"),("sb.append(mood,mb,x[0],x[1])","sb.append.apply(sb,[mood,mb,x[0],x[1]].filter(Boolean))"),("'Index · 40 places'","'Index · %d places'"%N),("img:t.querySelector('img').getAttribute('src')","img:(t.querySelector('img')||{getAttribute:function(){return ''}}).getAttribute('src')")]:
+        assert a in pcj,a; pcj=pcj.replace(a,b)
+    BASE=f'https://yukitchy.github.io/where-to-eat/{slug}/'+('' if EAT else kind+'/')
+    og=f'<meta property="og:image" content="{BASE}og.png"><meta property="og:url" content="{BASE}"><meta property="og:site_name" content="{kind.upper()} MAP"><meta name="twitter:image" content="{BASE}og.png">' if area else ''
     ico=f'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%23{p["ac"]}%22/%3E%3C/svg%3E'
     ic=R/'brand'/f'{kind}-icon-64.png'; touch=''
     if ic.exists():
         import base64; ico='data:image/png;base64,'+base64.b64encode(ic.read_bytes()).decode()
         touch='<link rel="apple-touch-icon" href="apple-touch-icon.png">'
+    if area:
+        ico=up+('brand/favicon.png' if EAT else f'brand/{kind}-icon-64.png'); touch=f'<link rel="apple-touch-icon" href="{up}brand/apple-touch-icon.png">' if EAT else ''
+    LD=(R/'engine'/'ld.html').read_text().replace('"../loading/"','"'+up+'loading/"') if EAT else ''
     t=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{p['title']}</title><meta name="claude:viewport-fit-sides" content="cover"><meta name="description" content="{esc(p['desc'])}"><meta name="robots" content="noindex, nofollow">
-<meta property="og:title" content="{esc(p['title'])}"><meta property="og:description" content="{esc(p['desc'])}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="{esc(p['title'])}"><meta property="og:description" content="{esc(p['desc'])}"><meta name="twitter:card" content="summary_large_image">{og}
 <link rel="icon" href="{ico}">{touch}
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>
-{body}
+{LD}{body}
 <script>
 const OPEN={json.dumps(OPEN)};const SHORT={json.dumps(SHORT,ensure_ascii=False)};
 {js}
 document.querySelectorAll('.car').forEach(function(c){{var t=c.querySelector('.trk'),im=t.children,n=im.length,pv=c.querySelector('.pv'),nx=c.querySelector('.nx'),cn=c.querySelector('.cn');if(!n)return;function cur(){{return Math.round(t.scrollLeft/t.clientWidth)}}function sync(){{var i=Math.max(0,Math.min(n-1,cur()));pv.hidden=i===0;nx.hidden=i===n-1;cn.innerHTML='<b>'+(im[i].dataset.l||'')+'</b> '+(i+1)+'/'+n}}function go(d){{t.scrollTo({{left:(cur()+d)*t.clientWidth,behavior:'smooth'}})}}pv.onclick=function(){{go(-1)}};nx.onclick=function(){{go(1)}};t.addEventListener('scroll',sync,{{passive:true}});sync()}});
 document.querySelectorAll('.card').forEach(c=>{{const t=c.querySelector('.tg');if(!t)return;const w=c.querySelector('.mn');if(!w)return;t.onclick=()=>{{const o=w.hidden;w.hidden=!o;t.setAttribute('aria-expanded',o);t.classList.toggle('open',o)}}}});
-</script></body></html>'''
+</script>
+<script id="pcjs">{pcj}</script></body></html>'''
     assert '{{' not in t
-    out=R/kind/'index.html'; out.parent.mkdir(exist_ok=True); out.write_text(t,encoding='utf-8'); print('wrote',out,N,'places')
-if __name__=='__main__': build(sys.argv[1])
+    out=(R/'out'/area/('' if EAT else kind) if area else R/kind)/'index.html'; out.parent.mkdir(parents=True,exist_ok=True); out.write_text(t,encoding='utf-8'); print('wrote',out,N,'places')
+if __name__=='__main__': build(sys.argv[1],sys.argv[2] if len(sys.argv)>2 else None)

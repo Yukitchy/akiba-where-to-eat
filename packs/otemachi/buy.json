@@ -1,0 +1,482 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Otemachi",
+ "desc": "10 real places to shop around Otemachi, Tokyo Station and Nihombashi: books, souvenirs, department stores and long-established Japanese shops, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "大手町",
+ "hero": [
+  [
+   "kitte-marunouchi",
+   0
+  ],
+  [
+   "mitsukoshi-nihonbashi",
+   0
+  ],
+  [
+   "eitaro-sohonpo",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "OTEMACHI",
+   35.68674,
+   139.76639
+  ],
+  [
+   "TOKYO",
+   35.68124,
+   139.76712
+  ],
+  [
+   "MITSUKOSHIMAE",
+   35.68732,
+   139.773
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.68124,
+    139.76712
+   ],
+   [
+    35.686,
+    139.7692
+   ],
+   [
+    35.69169,
+    139.77088
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Otemachi Station",
+  "note": "2 places within about 5 minutes on foot of Otemachi Station.",
+  "lg": "1-2 Around the station"
+ },
+ "g2": {
+  "name": "Tokyo Station & Nihombashi",
+  "note": "8 places around Tokyo Station and Nihombashi, about 10 to 14 minutes on foot. Good for a stroll after lunch.",
+  "lg": "3-10 Tokyo Station & Nihombashi"
+ },
+ "hb": [
+  "2 at the station",
+  "8 towards Nihombashi"
+ ],
+ "know": [
+  "Otemachi itself has few shops. For shopping, walk to Marunouchi (KITTE, Maruzen) or Nihombashi.",
+  "Several Nihombashi shops are closed or open later on weekends. Yamamoto Noriten is open on weekdays only.",
+  "Walking times for places past Tokyo Station are estimates from the map. Tax-free shopping is confirmed only where a card says so. Ask at the counter.",
+  "Hours, addresses and notes were checked on official pages on 2026-12-04 and can change. Check the listing on the map before you go."
+ ],
+ "credit": "Photos: official sites of Ninben, Kiya and Honto (Maruzen store images); Wikimedia Commons: KITTE (Syced, CC0; Wpcpey, CC BY 4.0), GRANSTA (CC BY-SA 4.0 / CC0), Mitsukoshi (Kakidai, CC BY-SA 4.0; Wpcpey, CC BY 4.0), Takashimaya (Kakidai, CC BY-SA 4.0), COREDO Muromachi (CC BY-SA 4.0), Eitaro Sohonpo (CC0), Yamamoto Noriten (CC BY-SA 4.0), The Maruzen photos are small store images. The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "kitte-marunouchi",
+   "en": "KITTE MARUNOUCHI",
+   "short": "KITTE Marunouchi",
+   "jp": "KITTE丸の内",
+   "genre": "Shopping complex",
+   "tile": "KITTE",
+   "group": "Around Otemachi Station",
+   "area": "Next to Tokyo Station, Marunouchi south exit; building in the old Tokyo Central Post Office",
+   "note": "A seven-floor complex with shops for regional specialties, Japanese craft goods, stationery, tableware and souvenirs, plus restaurants on the upper floors. Good for one-stop gift shopping in a covered building. A rooftop garden is open to visitors.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops 11:00–20:00; restaurants and cafes 11:00–22:00 (some shops differ)",
+   "closed": "Jan 1 and legal inspection days",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://marunouchi.jp-kitte.jp/guide/",
+   "addr": "東京都千代田区丸の内2-7-2",
+   "walk": 4,
+   "sta": "Otemachi",
+   "lat": 35.679085,
+   "lng": 139.764679,
+   "groupNote": ""
+  },
+  {
+   "id": "maruzen-marunouchi",
+   "en": "MARUZEN MARUNOUCHI MAIN STORE",
+   "short": "Maruzen Marunouchi",
+   "jp": "丸善 丸の内本店",
+   "genre": "Bookstore and stationery",
+   "tile": "丸善",
+   "group": "Around Otemachi Station",
+   "area": "Floors 1–4 of Marunouchi OAZO, across from Tokyo Station's Marunouchi north exit",
+   "note": "A large bookstore with Japanese and foreign books, manga, stationery and fountain pens, and a glasses salon on the 4th floor. Good for pens, notebooks and Japan-themed books. Tax-free service is offered at some Marunouchi OAZO shops; ask at the store.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "9:00–21:00 (4th-floor watch counter 11:00–19:00, glasses salon 9:00–20:00)",
+   "closed": "Jan 1 (2027). No regular closing day listed for December",
+   "pay": "Cash, credit cards, UnionPay, transport IC cards, iD, Rakuten Edy, WAON, nanaco, QUICPay, PayPay, Alipay, WeChat Pay and others",
+   "src": "https://honto.jp/store/detail_1572000_14HB310.html",
+   "addr": "東京都千代田区丸の内1-6-4 丸の内オアゾ 1〜4階",
+   "walk": 5,
+   "sta": "Otemachi",
+   "lat": 35.683708,
+   "lng": 139.766266,
+   "groupNote": ""
+  },
+  {
+   "id": "gransta-tokyo",
+   "en": "GRANSTA TOKYO",
+   "short": "GRANSTA Tokyo",
+   "jp": "グランスタ東京",
+   "genre": "Station food mall",
+   "tile": "グランスタ",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Inside Tokyo Station, 1st floor central passage and basement 1 (some areas inside the ticket gates, some outside)",
+   "note": "Tokyo Station's shopping mall with bento boxes, sweets, deli food and Tokyo souvenirs. Sweets and bento are the main draw for travelers. Shops have different hours, so check before you go.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Goods and cosmetics 10:00–21:00; food and sweets 8:00–22:00 (Sun and holidays until 21:00); restaurants 10:00–22:00 (Sun and holidays until 21:00)",
+   "closed": "None listed (some shops differ)",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.gransta.jp/mall/gransta_tokyo/",
+   "addr": "東京都千代田区丸の内1-9-1 JR東京駅構内",
+   "walk": 10,
+   "sta": "Otemachi",
+   "lat": 35.681252,
+   "lng": 139.767242,
+   "groupNote": ""
+  },
+  {
+   "id": "mitsukoshi-nihonbashi",
+   "en": "NIHOMBASHI MITSUKOSHI MAIN STORE",
+   "short": "Mitsukoshi Nihombashi",
+   "jp": "日本橋三越本店",
+   "genre": "Department store",
+   "tile": "三越",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Nihombashi, 1 minute from Mitsukoshimae Station",
+   "note": "A historic department store with food halls in the basement, Japanese sweets, tableware, kimono goods and gifts. Tax-free shopping is offered for eligible visitors, and the rules changed in 2026, so check the official site first.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "10:00–19:00 (basement 1 and 1st floor until 19:30; restaurants differ)",
+   "closed": "See the official site for holiday closures",
+   "pay": "Cash and credit cards. See the official site for other methods.",
+   "src": "https://www.mistore.jp/nihombashi/access.html",
+   "addr": "東京都中央区日本橋室町1-4-1",
+   "walk": 11,
+   "sta": "Otemachi",
+   "lat": 35.685177,
+   "lng": 139.77298,
+   "groupNote": ""
+  },
+  {
+   "id": "takashimaya-nihonbashi",
+   "en": "NIHOMBASHI TAKASHIMAYA",
+   "short": "Takashimaya Nihombashi",
+   "jp": "日本橋髙島屋",
+   "genre": "Department store",
+   "tile": "髙島屋",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Nihombashi, 1-chome side of Chuo-dori, next to Nihombashi Station",
+   "note": "A historic department store with a basement food hall, Japanese sweets, gifts and fashion. The main building and the new annex both have shops and restaurants. Tax-free service was not confirmed on the pages we read, so ask at the store.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:30"
+    }
+   ],
+   "txt": "Main building 10:30–19:30; restaurants 11:00–21:30",
+   "closed": "See the official site for holiday closures",
+   "pay": "See the official site",
+   "src": "https://www.takashimaya.co.jp/nihombashi/departmentstore/businesshours/",
+   "addr": "東京都中央区日本橋2-4-1",
+   "walk": 14,
+   "sta": "Otemachi",
+   "lat": 35.681259,
+   "lng": 139.773178,
+   "groupNote": ""
+  },
+  {
+   "id": "coredo-muromachi",
+   "en": "COREDO MUROMACHI",
+   "short": "COREDO Muromachi",
+   "jp": "コレド室町",
+   "genre": "Shopping complex",
+   "tile": "コレド室町",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Muromachi, Nihombashi; connected to Mitsukoshimae Station",
+   "note": "Three linked buildings with long-established Nihombashi shops, Japanese food stores, knife and tableware makers, and restaurants. Ninben (bonito flakes) and Kiya (knives) are inside COREDO Muromachi 1.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops Mon–Fri 11:00–20:00, Sat, Sun and holidays 10:00–20:00 (COREDO Muromachi 1, 1st floor from 10:30); restaurants 11:00–23:00",
+   "closed": "Jan 1 and inspection days (per tenant sites)",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://mitsui-shopping-park.com/urban/muromachi/index.html",
+   "addr": "東京都中央区日本橋室町2-2-1",
+   "walk": 12,
+   "sta": "Otemachi",
+   "lat": 35.686451,
+   "lng": 139.774048,
+   "groupNote": ""
+  },
+  {
+   "id": "ninben-nihonbashi",
+   "en": "NINBEN NIHOMBASHI MAIN STORE",
+   "short": "Ninben Nihombashi",
+   "jp": "にんべん 日本橋本店",
+   "genre": "Bonito flakes and dashi",
+   "tile": "にんべん",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "1st floor of COREDO Muromachi 1, Nihombashi",
+   "note": "A dashi specialist founded in 1699. Buy freshly shaved bonito flakes, dashi packs, soup stock and seasonings, and try dashi at the Dashi Bar next door. A Tax-free Shop sign is displayed at the entrance.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Mon–Fri 11:00–19:00; Sat, Sun and holidays 10:30–19:00 (Dashi Bar 11:00–18:00)",
+   "closed": "Open daily except Jan 1",
+   "pay": "See the official site",
+   "src": "https://www.ninben.co.jp/store/honten/",
+   "addr": "東京都中央区日本橋室町2-2-1 コレド室町1 1階",
+   "walk": 12,
+   "sta": "Otemachi",
+   "lat": 35.686451,
+   "lng": 139.774048,
+   "groupNote": ""
+  },
+  {
+   "id": "kiya-nihonbashi",
+   "en": "NIHOMBASHI KIYA MAIN STORE",
+   "short": "Kiya Nihombashi",
+   "jp": "日本橋木屋 本店",
+   "genre": "Japanese knives",
+   "tile": "木屋",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "1st floor of COREDO Muromachi 1, Nihombashi",
+   "note": "A knife maker and seller with Japanese kitchen knives, scissors and traditional tools. Useful if you want a quality kitchen knife as a gift or for home. Ask staff about carrying knives in checked luggage.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Mon–Fri 11:00–19:00; Sat, Sun and holidays 10:30–19:00",
+   "closed": "Open daily except Jan 1 and COREDO Muromachi inspection days",
+   "pay": "See the official site",
+   "src": "https://www.kiya-hamono.co.jp/shop/kiya_honten.html",
+   "addr": "東京都中央区日本橋室町2-2-1 コレド室町1 1階",
+   "walk": 12,
+   "sta": "Otemachi",
+   "lat": 35.686451,
+   "lng": 139.774048,
+   "groupNote": ""
+  },
+  {
+   "id": "eitaro-sohonpo",
+   "en": "EITARO SOHONPO NIHOMBASHI MAIN STORE",
+   "short": "Eitaro Sohonpo",
+   "jp": "榮太樓總本鋪 日本橋本店",
+   "genre": "Japanese sweets (wagashi)",
+   "tile": "榮太樓",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Nihombashi 1-chome, near Nihombashi Station",
+   "note": "A wagashi shop founded in 1857 near Nihombashi bridge. It sells traditional sweets such as candies and sweet bean confections that are easy to carry as souvenirs. The building also has a cafe.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "10:00–18:00 every day",
+   "closed": "Open daily except New Year",
+   "pay": "See the official site",
+   "src": "https://www.eitaro.com/shop/",
+   "addr": "東京都中央区日本橋1-2-8",
+   "walk": 12,
+   "sta": "Otemachi",
+   "lat": 35.683414,
+   "lng": 139.774078,
+   "groupNote": ""
+  },
+  {
+   "id": "yamamoto-noriten",
+   "en": "YAMAMOTO NORITEN NIHOMBASHI MAIN STORE",
+   "short": "Yamamoto Noriten",
+   "jp": "山本海苔店 日本橋本店",
+   "genre": "Nori (seaweed) and gifts",
+   "tile": "山本海苔店",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Muromachi 1-chome, 1 minute from Mitsukoshimae Station exit B6",
+   "note": "A nori specialist selling roasted seaweed, seasoned nori and gift sets that travel well. The shop is open on weekdays only and closed on weekends and holidays, so plan a weekday visit. A hand-roll nori shop, Temaki YAMAMOTO, opens at 11:00.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Mon–Fri 10:00–18:00 (Temaki YAMAMOTO from 11:00)",
+   "closed": "Sat, Sun and national holidays",
+   "pay": "See the official site",
+   "src": "https://www.yamamoto-noriten.co.jp/saiji/honten/",
+   "addr": "東京都中央区日本橋室町1-8-3 室町NSビル1階",
+   "walk": 13,
+   "sta": "Otemachi",
+   "lat": 35.684505,
+   "lng": 139.775162,
+   "groupNote": ""
+  }
+ ]
+}

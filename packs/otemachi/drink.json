@@ -1,0 +1,564 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Otemachi",
+ "desc": "12 real cafes, kissaten and bars around Otemachi and Tokyo Station, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "大手町",
+ "hero": [
+  [
+   "horiguchi-otemachi-one",
+   0
+  ],
+  [
+   "lounge-by-aman",
+   0
+  ],
+  [
+   "cafe-wien-mitsukoshi",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "OTEMACHI",
+   35.68674,
+   139.76639
+  ],
+  [
+   "TOKYO",
+   35.68124,
+   139.76712
+  ],
+  [
+   "KANDA",
+   35.69169,
+   139.77088
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.68124,
+    139.76712
+   ],
+   [
+    35.686,
+    139.7692
+   ],
+   [
+    35.69169,
+    139.77088
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Otemachi Station",
+  "note": "5 places within about 5 minutes on foot of Otemachi Station.",
+  "lg": "1-5 Around the station"
+ },
+ "g2": {
+  "name": "Tokyo Station & Nihombashi",
+  "note": "7 places towards Tokyo Station and Nihombashi, about 7 to 11 minutes on foot.",
+  "lg": "6-12 Tokyo Station & Nihombashi"
+ },
+ "hb": [
+  "5 at the station",
+  "7 towards Tokyo Station"
+ ],
+ "know": [
+  "Otemachi is an office district. Several places close on weekends and holidays, and some close in the early evening. Check each card.",
+  "Hotel bars have a table or cover charge and may ask for smart casual dress. Check before you go.",
+  "The legal drinking age in Japan is 20. Some places may ask for ID.",
+  "Hours, addresses and payment were checked on Tabelog and official pages on 2026-12-04 and can change. Check the listing on the map before you go."
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. Hotel bar photos include promotional images from the venues. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "horiguchi-otemachi-one",
+   "en": "HORIGUCHI COFFEE OTEMACHI ONE",
+   "short": "Horiguchi Coffee",
+   "jp": "堀口珈琲 Otemachi One店",
+   "genre": "Specialty coffee bar",
+   "tile": "堀口珈琲 Otemachi One店",
+   "group": "Around Otemachi Station",
+   "area": "Ground floor of the Otemachi One building, connected to Otemachi Station (C4/C5 exits)",
+   "note": "A coffee bar and bean shop run by a Tokyo specialty roaster. It serves drip and espresso drinks, plus single-origin and blended beans to take home. It is a counter-style stand with a takeaway focus, and all seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "07:30",
+     "c": "18:30"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "09:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Mon-Fri 7:30-18:30, Sat 9:00-18:00",
+   "closed": "Sundays and national holidays",
+   "pay": "Credit cards (Visa, Mastercard, JCB), Suica/transit IC cards",
+   "src": "https://www.kohikobo.co.jp/shop/ (official, checked) / https://tabelog.com/tokyo/A1302/A130201/13248529/",
+   "addr": "東京都千代田区大手町1-2-1 Otemachi One 1F",
+   "walk": 5,
+   "sta": "Otemachi",
+   "lat": 35.687762,
+   "lng": 139.76227,
+   "groupNote": ""
+  },
+  {
+   "id": "sanmari",
+   "en": "KISSATEN & SAKABA SANMARI",
+   "short": "Sanmari",
+   "jp": "喫茶店&酒場 サンマリ",
+   "genre": "Kissaten cafe & bar",
+   "tile": "喫茶店&酒場 サンマリ",
+   "group": "Around Otemachi Station",
+   "area": "Basement 2 of the Otemachi Building, in the underground Otemachi shopping street",
+   "note": "An old-style coffee shop with brick walls and wooden booths that turns into a bar in the evening. Lunch is set meals such as Napolitan spaghetti. In the evening it serves highballs, whisky and small plates. 60 seats, all non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:00-15:00 and 17:00-23:00",
+   "closed": "Saturdays, Sundays (and holidays)",
+   "pay": "Credit cards (Visa, Mastercard, JCB), Suica/transit IC cards, PayPay",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13115658/",
+   "addr": "東京都千代田区大手町1-6-1 大手町ビル B2F",
+   "walk": 3,
+   "sta": "Otemachi",
+   "lat": 35.686405,
+   "lng": 139.765497,
+   "groupNote": ""
+  },
+  {
+   "id": "tearoom-rose",
+   "en": "TEA ROOM ROSE",
+   "short": "Tea Room Rose",
+   "jp": "ティールーム Rose",
+   "genre": "Cafe / tea room",
+   "tile": "ティールーム Rose",
+   "group": "Around Otemachi Station",
+   "area": "2nd floor of the Tokyo Sankei Building, next to Otemachi Station (A4/E1 exits, take the escalator from the 1st floor)",
+   "note": "A quiet weekday cafe with a long window counter that looks out on the trees and office buildings of Otemachi. It serves coffee, tea and cake. 44 seats (18 at the counter), all non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Mon-Fri 10:00-18:00 (last order 17:30)",
+   "closed": "Saturdays, Sundays and national holidays",
+   "pay": "Credit cards (Visa, Mastercard, Diners), Suica/transit IC cards, PayPay",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13115238/",
+   "addr": "東京都千代田区大手町1-7-2 東京サンケイビル 2F",
+   "walk": 3,
+   "sta": "Otemachi",
+   "lat": 35.686876,
+   "lng": 139.765222,
+   "groupNote": ""
+  },
+  {
+   "id": "lounge-by-aman",
+   "en": "THE LOUNGE BY AMAN",
+   "short": "Lounge by Aman",
+   "jp": "ザ・ラウンジ by アマン",
+   "genre": "Hotel lounge & bar",
+   "tile": "ザ・ラウンジ byアマン",
+   "group": "Around Otemachi Station",
+   "area": "33rd floor of Otemachi Tower, in the Aman Tokyo hotel (open to non-guests)",
+   "note": "A hotel lounge high above Otemachi with sofa seating and city views. It serves cocktails, coffee and tea, an all-day food menu and afternoon tea (11:00-16:30). It is a high-end place, so expect hotel prices.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 11:00-22:00 (food last order 21:00, drinks 21:30)",
+   "closed": "Open daily",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners, UnionPay)",
+   "src": "https://www.aman.com/ja-jp/hotels/aman-tokyo/dining/lounge-aman (official, checked) / https://tabelog.com/tokyo/A1302/A130201/13180843/",
+   "addr": "東京都千代田区大手町1-5-6 大手町タワー 33F",
+   "walk": 3,
+   "sta": "Otemachi",
+   "lat": 35.685562,
+   "lng": 139.765376,
+   "groupNote": ""
+  },
+  {
+   "id": "hachijuro-shoten",
+   "en": "HACHIJURO SHOTEN WINE BAR",
+   "short": "Hachijuro Shoten",
+   "jp": "大手町ワインバル 八十郎商店",
+   "genre": "Wine bar",
+   "tile": "大手町ワインバル 八十郎商店",
+   "group": "Around Otemachi Station",
+   "area": "Basement 1 of the Otemachi Park Building, 1 minute from Otemachi Station (Chiyoda Line)",
+   "note": "A wine bar in the Otemachi Park Building basement with a long counter and brick walls. It serves wine by the glass and bottle, and food to go with wine. 45 seats, all non-smoking. Open until 30 December, reopening 5 January.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:30",
+     "c": "14:30"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:00",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "17:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:30-14:30 and 17:00-23:00, Sat 17:00-23:00",
+   "closed": "Sundays and national holidays",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC cards, PayPay",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13205852/",
+   "addr": "東京都千代田区大手町1-1-1 大手町パークビルディング B1F",
+   "walk": 4,
+   "sta": "Otemachi",
+   "lat": 35.686735,
+   "lng": 139.76273,
+   "groupNote": ""
+  },
+  {
+   "id": "cafe-wien-mitsukoshi",
+   "en": "CAFE WIEN",
+   "short": "Cafe Wien",
+   "jp": "カフェ ウィーン 日本橋三越本店",
+   "genre": "Vienna-style cafe",
+   "tile": "カフェ ウィーン 日本橋三越本店",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "2nd floor of the Nihombashi Mitsukoshi main building, 1 minute from Mitsukoshimae Station",
+   "note": "A cafe inside the historic Mitsukoshi department store, with arched windows and red carpet. The menu includes coffee, cakes such as Sacher torte, and light meals. 70 seats, all non-smoking.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 10:00-19:00 (food last order 18:00, drinks 18:30)",
+   "closed": "Follows the Nihombashi Mitsukoshi store holidays (irregular)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), PayPay, other QR payments",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13011194/",
+   "addr": "東京都中央区日本橋室町1-4-1 日本橋三越本店 本館 2F",
+   "walk": 11,
+   "sta": "Otemachi",
+   "lat": 35.685904,
+   "lng": 139.773743,
+   "groupNote": ""
+  },
+  {
+   "id": "tsubakiya-sabo-marubiru",
+   "en": "TSUBAKIYA SABO MARUNOUCHI BLDG",
+   "short": "Tsubakiya Sabo",
+   "jp": "椿屋茶房 丸ビル店",
+   "genre": "Japanese-style kissaten",
+   "tile": "椿屋茶房 丸ビル店",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "5th floor of the Marunouchi Building, on the Tokyo Station side",
+   "note": "A Japanese-style tea house serving coffee in blue-and-white cups, cakes and light meals. Some window seats look out over Tokyo Station. 60 seats, non-smoking inside the cafe.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "22:30"
+    }
+   ],
+   "txt": "Mon-Sat 11:00-23:00 (last order 22:30), Sun 11:00-22:30 (last order 22:00)",
+   "closed": "Follows the Marunouchi Building holidays",
+   "pay": "Credit cards, Suica/transit IC cards, PayPay, d-payment, Rakuten Pay",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13094587/",
+   "addr": "東京都千代田区丸の内2-4-1 丸の内ビルディング 5F",
+   "walk": 11,
+   "sta": "Otemachi",
+   "lat": 35.681192,
+   "lng": 139.763778,
+   "groupNote": ""
+  },
+  {
+   "id": "kissa-suzu",
+   "en": "KISSA SUZU",
+   "short": "Kissa Suzu",
+   "jp": "喫茶 寿々",
+   "genre": "Old-school kissaten",
+   "tile": "喫茶 寿々",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Ground floor of a small corner building by Shin-Nihombashi and Mitsukoshimae stations",
+   "note": "A small old-style coffee shop with purple booth seats and a counter, open for breakfast and lunch only. It serves coffee, toast sets and set meals. 18 seats. Smoking is allowed except 11:00-14:00, and it is cash only.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "07:30",
+     "c": "14:00"
+    }
+   ],
+   "txt": "Mon-Fri 7:30-14:00",
+   "closed": "Saturdays, Sundays (and holidays)",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13149001/",
+   "addr": "東京都中央区日本橋本町4-1-3 室町SDビル 1F",
+   "walk": 11,
+   "sta": "Otemachi",
+   "lat": 35.689254,
+   "lng": 139.773533,
+   "groupNote": ""
+  },
+  {
+   "id": "royal-bar-palace",
+   "en": "ROYAL BAR (PALACE HOTEL TOKYO)",
+   "short": "Royal Bar",
+   "jp": "ロイヤル バー（パレスホテル東京）",
+   "genre": "Hotel bar",
+   "tile": "ロイヤル バー",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "1st floor of Palace Hotel Tokyo, connected underground to Otemachi Station (C13b exit)",
+   "note": "A classic hotel bar with a long dark counter and a glass wall of cocktail glasses. It serves cocktails, whisky and snacks. 25 seats (9 at the counter), smart casual dress, non-smoking. A 15% service charge is added.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "15:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Daily 15:00-24:00 (last order 23:30)",
+   "closed": "Open daily",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners)",
+   "src": "http://www.palacehoteltokyo.com/restaurant/royal-bar/ (official, checked) / https://tabelog.com/tokyo/A1302/A130201/13141138/",
+   "addr": "東京都千代田区丸の内1-1-1 パレスホテル東京 1F",
+   "walk": 7,
+   "sta": "Otemachi",
+   "lat": 35.684559,
+   "lng": 139.761466,
+   "groupNote": ""
+  },
+  {
+   "id": "oak-tokyo-station-hotel",
+   "en": "OAK (TOKYO STATION HOTEL)",
+   "short": "Oak Bar",
+   "jp": "オーク（東京ステーションホテル）",
+   "genre": "Whisky bar",
+   "tile": "オーク",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "2nd floor of the Tokyo Station Hotel, 1 minute from the Marunouchi South exit of Tokyo Station",
+   "note": "A small, dark wood-paneled whisky bar with 16 seats and a wall of bottles. It serves whisky, cocktails and snacks. Reservations are not accepted, smart casual dress, non-smoking. For now it is open Tuesday to Friday only.",
+   "hours": [
+    {
+     "d": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Tue-Fri 17:00-22:00 (last order 21:30)",
+   "closed": "Mondays, Saturdays, Sundays (for the time being)",
+   "pay": "Credit cards",
+   "src": "https://www.tokyostationhotel.jp/restaurants/oak/ (official, checked) / https://tabelog.com/tokyo/A1302/A130201/13147497/",
+   "addr": "東京都千代田区丸の内1-9-1 東京ステーションホテル 2F",
+   "walk": 11,
+   "sta": "Otemachi",
+   "lat": 35.680775,
+   "lng": 139.765758,
+   "groupNote": ""
+  },
+  {
+   "id": "mandarin-bar",
+   "en": "MANDARIN BAR (MANDARIN ORIENTAL TOKYO)",
+   "short": "Mandarin Bar",
+   "jp": "マンダリンバー（マンダリン オリエンタル 東京）",
+   "genre": "Hotel bar",
+   "tile": "マンダリンバー",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "37th floor of Mandarin Oriental Tokyo, 2 minutes from Mitsukoshimae Station (A7/A8 exits)",
+   "note": "A hotel bar on the 37th floor with tall windows and city views, and lounge seating. It serves cocktails, food and snacks. 69 seats (13 at the counter), non-smoking.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "15:00",
+     "c": "24:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "15:00",
+     "c": "25:00"
+    }
+   ],
+   "txt": "Sun-Thu 15:00-24:00, Fri-Sat 15:00-25:00 (closes 25:00 the night before a holiday)",
+   "closed": "Open daily",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners)",
+   "src": "https://www.mandarinoriental.com/ja/tokyo/nihonbashi/dine/mandarin-bar (official, checked) / https://tabelog.com/tokyo/A1302/A130201/13020363/",
+   "addr": "東京都中央区日本橋室町2-1-1 マンダリン オリエンタル 東京 37F",
+   "walk": 10,
+   "sta": "Otemachi",
+   "lat": 35.686914,
+   "lng": 139.773095,
+   "groupNote": ""
+  },
+  {
+   "id": "nihonshu-hotaru",
+   "en": "NIHONSHU HOTARU",
+   "short": "Nihonshu Hotaru",
+   "jp": "にほんしゅ ほたる",
+   "genre": "Sake bar",
+   "tile": "にほんしゅ ほたる",
+   "group": "Tokyo Station & Nihombashi",
+   "area": "Ground floor of the M3 Building in Uchikanda, between Otemachi and Kanda stations",
+   "note": "A casual sake bar with wooden tables and a counter, serving a changing list of sake, including tasting sets, with Japanese dishes. Open for lunch on weekdays. 37 seats (7 at the counter), all non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:30",
+     "c": "14:00"
+    },
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "17:30",
+     "c": "22:30"
+    },
+    {
+     "d": [
+      5
+     ],
+     "o": "17:30",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon-Fri 11:30-14:00, Mon-Thu 17:30-22:30, Fri 17:30-23:00",
+   "closed": "Saturdays (closed for now), Sundays and national holidays",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC cards, PayPay",
+   "src": "https://tabelog.com/tokyo/A1302/A130201/13187739/",
+   "addr": "東京都千代田区内神田1-17-1 M3ビル 1F",
+   "walk": 8,
+   "sta": "Otemachi",
+   "lat": 35.691418,
+   "lng": 139.766769,
+   "groupNote": ""
+  }
+ ]
+}
