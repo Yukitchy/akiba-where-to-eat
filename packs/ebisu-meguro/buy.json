@@ -1,0 +1,350 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Ebisu & Meguro",
+ "desc": "7 real places to shop around Daikanyama, Ebisu and Meguro: bookstores, an interior shop and craft shops, and two station shopping buildings, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "恵比寿目黒",
+ "hero": [
+  [
+   "tsite-daikanyama",
+   0
+  ],
+  [
+   "atre-ebisu",
+   0
+  ],
+  [
+   "heiando-daikanyama",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "DAIKANYAMA",
+   35.64838,
+   139.70339
+  ],
+  [
+   "EBISU",
+   35.64669,
+   139.71007
+  ],
+  [
+   "MEGURO",
+   35.63341,
+   139.71577
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.63341,
+    139.71577
+   ],
+   [
+    35.64669,
+    139.71007
+   ],
+   [
+    35.65909,
+    139.70132
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Daikanyama & Hillside Terrace",
+  "note": "3 shops on Hillside Terrace along Kyu-Yamate Dori, about 3 minutes on foot from Daikanyama Station, plus the T-SITE bookstore complex.",
+  "lg": "1-4 Daikanyama & Hillside Terrace"
+ },
+ "g2": {
+  "name": "Ebisu & Meguro stations",
+  "note": "2 shopping buildings attached to JR Ebisu and Meguro stations, and a bookstore at Nakameguro Station.",
+  "lg": "5-7 Ebisu & Meguro"
+ },
+ "hb": [
+  "4 in Daikanyama",
+  "3 at the stations"
+ ],
+ "know": [
+  "Several Hillside Terrace shops close on Mondays or Wednesdays. Check the day before you go.",
+  "Addresses and hours came from each shop's or facility's own official page (Conran Shop, Yamada Heiando, Cherry Terrace, Tsutaya, atre) and the Hillside Terrace shop listings. Coordinates were checked on the GSI address search. Hours can change. Tax-free shopping is not confirmed here. Ask at the counter.",
+  "Cherry Terrace's own page gives the Sat close as 18:00 and other days 17:00, while the Hillside Terrace listing says Fri also closes at 18:00. Treat Friday as 17:00 to 18:00.",
+  "checked on 2026-12-04"
+ ],
+ "credit": "Photos: Conran Shop Daikanyama, Yamada Heiando and Cherry Terrace from each shop's official website; Nakameguro Tsutaya Books from the Tsutaya official site. Wikimedia Commons: atre Ebisu (Srgyu, CC BY-SA 4.0; Wpcpey, CC BY 4.0), atre Meguro (Syced, CC0), Daikanyama T-SITE (Jonathan Lin, CC BY-SA 2.0; Dick Thomas Johnson, CC BY 2.0). The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "tsite-daikanyama",
+   "en": "DAIKANYAMA T-SITE",
+   "short": "Daikanyama T-SITE",
+   "jp": "代官山 蔦屋書店（代官山T-SITE）",
+   "genre": "Bookstore complex",
+   "tile": "T-SITE",
+   "group": "Daikanyama & Hillside Terrace",
+   "area": "Sarugakucho, about 5 minutes from Daikanyama Station",
+   "note": "A group of low buildings built around a large Tsutaya bookstore, with a Starbucks and other shops on the same grounds. The bookstore has a seating area where visitors can read books before buying. The grounds have trees and outdoor seating.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Facility 7:00–23:00; bookstore 9:00–22:00; Starbucks 7:00–22:00 (hours differ by shop)",
+   "closed": "Open daily except Jan 1",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://store.tsite.jp/daikanyama/access/",
+   "addr": "東京都渋谷区猿楽町16-15",
+   "walk": 5,
+   "sta": "Daikanyama",
+   "lat": 35.64968,
+   "lng": 139.70033,
+   "groupNote": ""
+  },
+  {
+   "id": "conran-daikanyama",
+   "en": "THE CONRAN SHOP DAIKANYAMA",
+   "short": "Conran Shop Daikanyama",
+   "jp": "ザ・コンランショップ 代官山店",
+   "genre": "Interior & furniture",
+   "tile": "CONRAN",
+   "group": "Daikanyama & Hillside Terrace",
+   "area": "Hillside Terrace Building F, 1F and B1F",
+   "note": "A home-furnishing shop that focuses on furniture and small goods from Asian makers and designers. The basement has a gallery space that shows craftspeople and designers the shop has met in Asia. It is on Hillside Terrace along Kyu-Yamate Dori.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "18:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Mon, Tue, Thu, Fri, Sun 11:00–18:00; Sat 11:00–19:00",
+   "closed": "Wednesday",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.conranshop.jp/brand/stores?c=17",
+   "addr": "東京都渋谷区猿楽町18-8 ヒルサイドテラスF棟 1F・B1F",
+   "walk": 3,
+   "sta": "Daikanyama",
+   "lat": 35.64839,
+   "lng": 139.70059,
+   "groupNote": ""
+  },
+  {
+   "id": "heiando-daikanyama",
+   "en": "YAMADA HEIANDO DAIKANYAMA",
+   "short": "Yamada Heiando",
+   "jp": "山田平安堂 代官山本店",
+   "genre": "Lacquerware",
+   "tile": "HEIANDO",
+   "group": "Daikanyama & Hillside Terrace",
+   "area": "Hillside Terrace Building G",
+   "note": "A lacquerware shop that has been in Hillside Terrace since 1994 and calls the Daikanyama store its flagship. The shop says it keeps more than 800 items on display and takes requests for gifts, original pieces and repairs.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "10:30",
+     "c": "18:30"
+    }
+   ],
+   "txt": "Weekdays and Sat 10:30–19:00; Sun and holidays 10:30–18:30",
+   "closed": "No regular holiday (closed Dec 31 to Jan 3; closes 15:00 on Dec 30)",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.heiando.com/access.htm",
+   "addr": "東京都渋谷区猿楽町18-12 ヒルサイドテラスG棟",
+   "walk": 3,
+   "sta": "Daikanyama",
+   "lat": 35.64859,
+   "lng": 139.70007,
+   "groupNote": ""
+  },
+  {
+   "id": "cherry-terrace",
+   "en": "CHERRY TERRACE",
+   "short": "Cherry Terrace",
+   "jp": "チェリーテラス 代官山",
+   "genre": "Kitchenware & tableware",
+   "tile": "CHERRY",
+   "group": "Daikanyama & Hillside Terrace",
+   "area": "Hillside Terrace Building D, 1F",
+   "note": "A showroom and shop for kitchen tools and tableware, including the Swiss Bamix hand blender, French Cristel pots and imported Italian foods. A shop space at the back of the first floor carries French ceramics. Cooking classes are held in the shop.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "o": "11:00",
+     "c": "17:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Sun–Thu 11:00–17:00; Fri, Sat 11:00–18:00",
+   "closed": "Monday",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.cherryterrace.co.jp/ct_shop/daikanyama.html",
+   "addr": "東京都渋谷区猿楽町29-9 ヒルサイドテラスD棟1F",
+   "walk": 3,
+   "sta": "Daikanyama",
+   "lat": 35.64822,
+   "lng": 139.70036,
+   "groupNote": ""
+  },
+  {
+   "id": "atre-ebisu",
+   "en": "ATRE EBISU",
+   "short": "atre Ebisu",
+   "jp": "アトレ恵比寿",
+   "genre": "Station shopping complex",
+   "tile": "ATRE",
+   "group": "Ebisu & Meguro stations",
+   "area": "Attached to JR Ebisu Station, east side",
+   "note": "A shopping building connected to JR Ebisu Station, with fashion, cosmetics and drugstores, sweets and delicatessen shops, and a restaurant floor. The 3rd floor sweets and deli area stays open an hour later than the shopping floors. Opening hours of the concourse shops and the West Building depend on each shop.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Floors 3–6 10:00–20:00; 3F sweets and deli 10:00–21:00; 6F restaurants 11:00–22:00 (concourse and West Building differ by shop)",
+   "closed": "No regular holiday listed on the official page",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.atre.co.jp/ebisu/access",
+   "addr": "東京都渋谷区恵比寿南1-5-5",
+   "walk": 1,
+   "sta": "Ebisu",
+   "lat": 35.64654,
+   "lng": 139.71022,
+   "groupNote": ""
+  },
+  {
+   "id": "atre-meguro",
+   "en": "ATRE MEGURO",
+   "short": "atre Meguro",
+   "jp": "アトレ目黒",
+   "genre": "Station shopping complex",
+   "tile": "ATRE",
+   "group": "Ebisu & Meguro stations",
+   "area": "Attached to JR Meguro Station",
+   "note": "A station building at JR Meguro Station with shops, restaurants and cafes. The official page gives shopping hours of 10:00–21:00 and restaurant and cafe hours of 11:00–22:30, with some shops on different hours.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shopping 10:00–21:00; restaurants and cafes 11:00–22:30 (some shops differ)",
+   "closed": "No regular holiday listed on the official page",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.atre.co.jp/meguro/access",
+   "addr": "東京都品川区上大崎2-16-9",
+   "walk": 1,
+   "sta": "Meguro",
+   "lat": 35.63348,
+   "lng": 139.71598,
+   "groupNote": ""
+  },
+  {
+   "id": "nakameguro-tsutaya",
+   "en": "NAKAMEGURO TSUTAYA BOOKS",
+   "short": "Nakameguro Tsutaya Books",
+   "jp": "中目黒 蔦屋書店",
+   "genre": "Bookstore",
+   "tile": "TSUTAYA",
+   "group": "Ebisu & Meguro stations",
+   "area": "Under the tracks, right outside Nakameguro Station",
+   "note": "A bookstore with a Starbucks, inside the commercial area under the elevated tracks at Nakameguro Station. The shop sells books, stationery and small goods, and the official page says it is by the station's main ticket gate.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Bookstore 10:00–22:00; Starbucks 7:00–22:00; facility 7:00–22:00 (hours differ by shop)",
+   "closed": "Open daily except New Year holidays",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://store.tsite.jp/nakameguro/access/",
+   "addr": "東京都目黒区上目黒1-22-10",
+   "walk": 1,
+   "sta": "Nakameguro",
+   "lat": 35.6447,
+   "lng": 139.69923,
+   "groupNote": ""
+  }
+ ]
+}

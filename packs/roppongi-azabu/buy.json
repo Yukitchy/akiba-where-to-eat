@@ -1,0 +1,415 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Roppongi & Azabu",
+ "desc": "9 real places to shop around Roppongi, Azabu-Juban and Minami-Azabu: shopping complexes, museum shops, books, Japanese sweets and snacks, and a supermarket, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "六本木・麻布",
+ "hero": [
+  [
+   "tokyo-midtown",
+   0
+  ],
+  [
+   "tsutaya-roppongi",
+   0
+  ],
+  [
+   "nact-souvenir-from-tokyo",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "ROPPONGI",
+   35.66628,
+   139.73143
+  ],
+  [
+   "NOGIZAKA",
+   35.6667,
+   139.7258
+  ],
+  [
+   "AZABU-JUBAN",
+   35.65537,
+   139.73716
+  ],
+  [
+   "HIROO",
+   35.6517,
+   139.7222
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.6667,
+    139.7258
+   ],
+   [
+    35.66628,
+    139.73143
+   ],
+   [
+    35.6555,
+    139.7372
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Roppongi",
+  "note": "7 places in and around Roppongi, from about 1 to 10 minutes on foot from the stations.",
+  "lg": "1-7 Roppongi"
+ },
+ "g2": {
+  "name": "Azabu-Juban & Minami-Azabu",
+  "note": "2 places in Azabu-Juban and Minami-Azabu, about 3 minutes on foot from the stations.",
+  "lg": "8-9 Azabu-Juban & Minami-Azabu"
+ },
+ "hb": [
+  "7 around Roppongi",
+  "2 in Azabu"
+ ],
+ "know": [
+  "Roppongi Hills and Tokyo Midtown have many shops, and hours differ by shop. Shops there usually open at 11:00.",
+  "Museum shops follow the museum's closing days. Souvenir from Tokyo (National Art Center) is closed on Tuesdays. Mamegen is also usually closed on Tuesdays.",
+  "Walking times are estimates from the map. Tax-free shopping is confirmed only where a card says so. Ask at the counter.",
+  "Hours, addresses and notes were checked on official pages (checked on 2026-12-04) and can change. Check the listing on the map before you go."
+ ],
+ "credit": "Photos: official sites of Tsutaya Books Roppongi, Toraya, Mamegen, Mori Art Museum Shop and National Art Center Tokyo; Wikimedia Commons: Tokyo Midtown Galleria (Calton, CC BY-SA 3.0; Guilhem Vellut, CC BY 2.0), Roppongi Hills West Walk (Wing1990hk, CC BY 3.0; Pocsywe, CC BY-SA 4.0), National Art Center Tokyo (Wiiii, CC BY-SA 3.0), Don Quijote Roppongi (Syced, Momotarou2012, CC BY-SA 3.0), National Azabu (Harani0403, CC BY-SA 3.0; Charles J Danoff, CC BY 2.0). The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "tokyo-midtown",
+   "en": "TOKYO MIDTOWN",
+   "short": "Tokyo Midtown",
+   "jp": "東京ミッドタウン",
+   "genre": "Shopping complex",
+   "tile": "MIDTOWN",
+   "group": "Roppongi",
+   "area": "Next to Roppongi Station; Galleria is the main shopping building",
+   "note": "A complex with fashion, interior and design shops, food and cafes, and restaurants. The Galleria building has Japanese-style goods shops such as chopsticks, incense and porcelain. Hours differ by shop, so check the shop you want.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops 11:00–20:00; restaurants 11:00–23:00; food & cafe 11:00–21:00 (varies by shop)",
+   "closed": "Jan 1 and shop closure days; varies by shop",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.tokyo-midtown.com/jp/service/",
+   "addr": "東京都港区赤坂9-7-1",
+   "walk": 3,
+   "sta": "Roppongi",
+   "lat": 35.66612,
+   "lng": 139.73105,
+   "groupNote": ""
+  },
+  {
+   "id": "roppongi-hills",
+   "en": "ROPPONGI HILLS",
+   "short": "Roppongi Hills",
+   "jp": "六本木ヒルズ",
+   "genre": "Shopping complex",
+   "tile": "HILLS",
+   "group": "Roppongi",
+   "area": "Roppongi 6-chome; West Walk and Hollywood Plaza shopping floors",
+   "note": "A large complex with fashion shops, restaurants, a cinema and the Mori Art Museum. Shops open from 11:00 and restaurants stay open later. Hours and closing days differ by store.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops 11:00–20:00; restaurants 11:00–23:00 (varies by store)",
+   "closed": "Varies by store; see the official page for year-end hours",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "http://www.roppongihills.com/information/index.html",
+   "addr": "東京都港区六本木6-10-1",
+   "walk": 4,
+   "sta": "Roppongi",
+   "lat": 35.66075,
+   "lng": 139.72975,
+   "groupNote": ""
+  },
+  {
+   "id": "tsutaya-roppongi",
+   "en": "TSUTAYA BOOKS ROPPONGI",
+   "short": "Tsutaya Books Roppongi",
+   "jp": "六本木 蔦屋書店",
+   "genre": "Bookstore",
+   "tile": "TSUTAYA",
+   "group": "Roppongi",
+   "area": "Roppongi Hills, Keyakizaka-dori side; 1F and 2F",
+   "note": "A bookstore in Roppongi Hills with a large magazine section, stationery, interior goods and a Starbucks inside. Open early in the morning and until 23:00. The 2F bookstore opens at 8:00.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Bookstore 9:00–23:00 (2F from 8:00); Starbucks 7:00–23:00",
+   "closed": "Irregular. Year-end hours were posted on 2026-12-01",
+   "pay": "Cards and other methods vary by shop inside. See the official site.",
+   "src": "https://store.tsite.jp/roppongi/access/",
+   "addr": "東京都港区六本木6-11-1 六本木ヒルズ けやき坂通り",
+   "walk": 10,
+   "sta": "Roppongi",
+   "lat": 35.65995,
+   "lng": 139.7305,
+   "groupNote": ""
+  },
+  {
+   "id": "mori-art-museum-shop",
+   "en": "MORI ART MUSEUM SHOP",
+   "short": "Mori Art Museum Shop",
+   "jp": "森美術館 ミュージアムショップ",
+   "genre": "Museum shop",
+   "tile": "MAM SHOP",
+   "group": "Roppongi",
+   "area": "Roppongi Hills West Walk, 3F (a second shop is on the 53F museum floor)",
+   "note": "The flagship museum shop of the Mori Art Museum. It sells original goods, exhibition catalogs, design goods and ceramics by young makers, and ZINEs. A smaller shop on the 53F follows the museum's opening hours.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "3F 11:00–21:00; 53F shop 10:00–22:00 (until 17:00 on Tuesdays)",
+   "closed": "See the official page for year-end hours",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://art-view.roppongihills.com/jp/shop/index.html",
+   "addr": "東京都港区六本木6-10-1 六本木ヒルズ ウェストウォーク3階",
+   "walk": 4,
+   "sta": "Roppongi",
+   "lat": 35.6601,
+   "lng": 139.7289,
+   "groupNote": ""
+  },
+  {
+   "id": "toraya-midtown",
+   "en": "TORAYA TOKYO MIDTOWN",
+   "short": "Toraya Tokyo Midtown",
+   "jp": "とらや 東京ミッドタウン店",
+   "genre": "Japanese confectionery",
+   "tile": "TORAYA",
+   "group": "Roppongi",
+   "area": "Tokyo Midtown Galleria, B1F",
+   "note": "A directly run shop of the old Japanese confectioner Toraya, selling yokan and other wagashi as gifts. The tea room Toraya Karyo is next to it. The tea room has shorter hours than the shop.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shop 11:00–21:00; tea room 11:00–20:00 (last order 19:00)",
+   "closed": "Jan 1 (follows Tokyo Midtown)",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.toraya-group.co.jp/toraya/shops/detail/?id=13",
+   "addr": "東京都港区赤坂9-7-4 東京ミッドタウン ガレリア地下1階",
+   "walk": 3,
+   "sta": "Roppongi",
+   "lat": 35.66565,
+   "lng": 139.73145,
+   "groupNote": ""
+  },
+  {
+   "id": "don-quijote-roppongi",
+   "en": "DON QUIJOTE ROPPONGI",
+   "short": "Don Quijote Roppongi",
+   "jp": "ドン・キホーテ 六本木店",
+   "genre": "Discount store",
+   "tile": "DON QUIJOTE",
+   "group": "Roppongi",
+   "area": "Near Roppongi crossing, Roppongi 3-chome",
+   "note": "A discount store open 24 hours with snacks, cosmetics, drugstore items and souvenirs under one roof. The official listing says there is no parking. The store is a short walk from Roppongi Station.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "00:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Open 24 hours",
+   "closed": "None",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.donki.com/store/shop_detail.php?shop_id=31",
+   "addr": "東京都港区六本木3-14-10",
+   "walk": 3,
+   "sta": "Roppongi",
+   "lat": 35.6641,
+   "lng": 139.7329,
+   "groupNote": ""
+  },
+  {
+   "id": "nact-souvenir-from-tokyo",
+   "en": "SOUVENIR FROM TOKYO",
+   "short": "Souvenir from Tokyo",
+   "jp": "スーベニアフロムトーキョー（国立新美術館）",
+   "genre": "Museum shop",
+   "tile": "SFT",
+   "group": "Roppongi",
+   "area": "National Art Center, Tokyo, B1F (a smaller shop is on 1F)",
+   "note": "The museum shop of the National Art Center, Tokyo. It sells products by Japanese designers and artists, stationery and exhibition goods. A small gallery is next to the B1F shop.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "B1F 10:00–18:00 (Fri and Sat until 20:00 during exhibitions); 1F 11:00–17:00",
+   "closed": "Tuesdays (open on Dec 8, 2026 as a special opening); year-end closure",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://nact.jp/shop/museumshop.html",
+   "addr": "東京都港区六本木7-22-2",
+   "walk": 1,
+   "sta": "Nogizaka",
+   "lat": 35.66507,
+   "lng": 139.72583,
+   "groupNote": ""
+  },
+  {
+   "id": "mamegen-azabu-juban",
+   "en": "MAMEGEN AZABU-JUBAN MAIN SHOP",
+   "short": "Mamegen Azabu-Juban",
+   "jp": "豆源 麻布十番本店",
+   "genre": "Japanese snacks",
+   "tile": "MAMEGEN",
+   "group": "Azabu-Juban & Minami-Azabu",
+   "area": "Azabu-Juban 1-chome, near the station",
+   "note": "A long-running shop for roasted beans and Japanese snacks, with gift boxes and single packs. The main shop is in Azabu-Juban. The shop is on shortened hours.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "18:30"
+    }
+   ],
+   "txt": "10:00–18:30 (shortened hours)",
+   "closed": "Tuesdays, varies (Dec 2026: 1, 8, 15, 22)",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.mamegen.com/?tid=2&mode=f1",
+   "addr": "東京都港区麻布十番1-8-12",
+   "walk": 3,
+   "sta": "Azabu-Juban",
+   "lat": 35.6562,
+   "lng": 139.7364,
+   "groupNote": ""
+  },
+  {
+   "id": "national-azabu",
+   "en": "NATIONAL AZABU SUPERMARKET",
+   "short": "National Azabu",
+   "jp": "ナショナル麻布スーパーマーケット",
+   "genre": "Supermarket",
+   "tile": "NATIONAL",
+   "group": "Azabu-Juban & Minami-Azabu",
+   "area": "Minami-Azabu 4-chome, across from Arisugawa Park",
+   "note": "A supermarket with many imported foods, near Arisugawa Park. The official page says it is open seven days a week and closed only at New Year. Customer parking is available.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "9:00–20:00 daily",
+   "closed": "Closed only at New Year",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.national-azabu.com/stores_guide/",
+   "addr": "東京都港区南麻布4-5-2",
+   "walk": 3,
+   "sta": "Hiroo",
+   "lat": 35.652,
+   "lng": 139.7252,
+   "groupNote": ""
+  }
+ ]
+}

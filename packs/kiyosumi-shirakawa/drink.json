@@ -1,0 +1,466 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Kiyosumi-Shirakawa",
+ "desc": "10 cafes, a jelly-drink cafe and bars in Kiyosumi-Shirakawa, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "清澄白河",
+ "hero": [
+  [
+   "medium",
+   0
+  ],
+  [
+   "hatameki",
+   0
+  ],
+  [
+   "no-mark-cafe",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "KIYOSUMI-SHIRAKAWA",
+   35.68195,
+   139.79925
+  ],
+  [
+   "KIBA",
+   35.67003,
+   139.80624
+  ],
+  [
+   "SUITENGUMAE",
+   35.68298,
+   139.78556
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.68298,
+    139.78556
+   ],
+   [
+    35.68195,
+    139.79925
+   ],
+   [
+    35.6872,
+    139.8085
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Kiyosumi-Shirakawa Station",
+  "note": "8 places within about 8 minutes on foot of Kiyosumi-Shirakawa Station.",
+  "lg": "1-8 Around the station"
+ },
+ "g2": {
+  "name": "Riverside & Kiba",
+  "note": "2 places further out, about 10 to 15 minutes on foot: a Sumida River terrace and a cafe by Kiba Park.",
+  "lg": "9-10 Riverside & Kiba"
+ },
+ "hb": [
+  "8 near the station",
+  "2 by the river and Kiba Park"
+ ],
+ "know": [
+  "Many cafes here close on Mondays, Tuesdays or Wednesdays, and some open only on weekends. Check each card.",
+  "Most shops are small, 8 to 40 seats, so a short wait at weekends is common.",
+  "Some cafes do not take cards. Cafe Kiyosumi is cash only.",
+  "The legal drinking age in Japan is 20. Some places may ask for ID.",
+  "Hours, addresses and payment were checked on official sites where available (Hatameki, no mark.Cafe) and on Tabelog otherwise, as of 2026-12-04. Hours can change. Check the listing on the map before you go."
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "medium",
+   "en": "MEDIUM",
+   "short": "Medium",
+   "jp": "ミディアム",
+   "genre": "Cafe & bar",
+   "tile": "ミディアム",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Ground floor of the Furuya Building, Shirakawa 1-chome",
+   "note": "A cafe by day that becomes a bar at night, with 24 seats including a counter and two terrace seats. The drinks list includes sake, shochu, wine and cocktails. All seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      2
+     ],
+     "o": "18:00",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      3
+     ],
+     "o": "11:30",
+     "c": "15:00"
+    },
+    {
+     "d": [
+      3
+     ],
+     "o": "17:30",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      4,
+      5,
+      6,
+      0
+     ],
+     "o": "11:30",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Tue 18:00-22:00, Wed 11:30-15:00 and 17:30-23:00, Thu-Sun 11:30-23:00 (cafe time 15:00-17:30, last order for dinner 22:00)",
+   "closed": "Mondays (on odd-numbered weeks it opens as a cafe 14:00-19:00)",
+   "pay": "Credit cards (Visa, JCB), QR payments",
+   "src": "https://tabelog.com/tokyo/A1313/A131303/13158720/ (Tabelog; no official site found, hours updated on Tabelog the week of 2026-12-04)",
+   "addr": "東京都江東区白河1-4-18 降矢ビル 1F",
+   "walk": 3,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.68105,
+   "lng": 139.80104,
+   "groupNote": ""
+  },
+  {
+   "id": "hatameki",
+   "en": "HATAMEKI",
+   "short": "Hatameki",
+   "jp": "ハタメキ",
+   "genre": "Cafe in a house",
+   "tile": "ハタメキ",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "A stand-alone house near Kiyosumi Garden. A kimono atelier is on the 2nd floor, by appointment only",
+   "note": "A small cafe in a house, serving coffee in vintage-style mugs, plus cake and iced drinks. All seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "17:00"
+    },
+    {
+     "d": [
+      6,
+      0
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Wed-Fri 11:00-17:00, Sat-Sun 11:00-19:00",
+   "closed": "Mondays and Tuesdays",
+   "pay": "Cards, e-money and QR payments accepted (brands not listed)",
+   "src": "https://www.hatameki.com/ (official, checked 2026-12-04) / https://tabelog.com/tokyo/A1313/A131303/13248496/ (Tabelog, photos)",
+   "addr": "東京都江東区清澄3-3-21",
+   "walk": 3,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.680378,
+   "lng": 139.798825,
+   "groupNote": ""
+  },
+  {
+   "id": "no-mark-cafe",
+   "en": "NO MARK.CAFE",
+   "short": "no mark.Cafe",
+   "jp": "no mark.Cafe",
+   "genre": "Jelly drinks cafe",
+   "tile": "no mark.Cafe",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "A renovated old house in Shirakawa, about 4 minutes from exit B2",
+   "note": "A small cafe in a renovated old house, with 8 seats and a high wooden ceiling. It is known for hand-made jelly drinks in bright colours. All seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      3,
+      4,
+      5,
+      6,
+      0
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Wed-Sun 10:00-18:00",
+   "closed": "Mondays and Tuesdays",
+   "pay": "Credit cards, QR payments (e-money not accepted)",
+   "src": "https://nomarkcafe.jp/ (official, checked 2026-12-04) / https://tabelog.com/tokyo/A1313/A131303/13262054/ (Tabelog, photos and payment)",
+   "addr": "東京都江東区白河3-7-3",
+   "walk": 4,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.682734,
+   "lng": 139.803948,
+   "groupNote": ""
+  },
+  {
+   "id": "iki-espresso",
+   "en": "IKI ESPRESSO",
+   "short": "iki ESPRESSO",
+   "jp": "イキ エスプレッソ",
+   "genre": "Specialty coffee cafe",
+   "tile": "イキ エスプレッソ",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Tokiwa, north of Kiyosumi-Shirakawa Station",
+   "note": "A coffee shop serving espresso drinks, filter coffee and take-away cups, with 40 seats and sofa seating. Pets are allowed and all seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "08:00",
+     "c": "17:00"
+    },
+    {
+     "d": [
+      6,
+      0
+     ],
+     "o": "08:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Mon-Fri 8:00-17:00, Sat-Sun 8:00-18:00",
+   "closed": "Irregular holidays; check before you go",
+   "pay": "Credit cards (Visa, Mastercard, JCB), PayPay (e-money not accepted)",
+   "src": "https://tabelog.com/tokyo/A1312/A131201/13190426/ (Tabelog, updated 2026-04; no official site found)",
+   "addr": "東京都江東区常盤2-2-12",
+   "walk": 6,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.684476,
+   "lng": 139.796573,
+   "groupNote": ""
+  },
+  {
+   "id": "posh",
+   "en": "POSH",
+   "short": "POSH",
+   "jp": "POSH",
+   "genre": "Bagels & tarts cafe",
+   "tile": "POSH",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Ground floor of a residential building in Tokiwa 1-chome",
+   "note": "A bright 13-seat shop serving bagels, tarts and parfaits with coffee, tea and iced drinks. Morning menu runs 8:00-12:00 and parfaits and fruit tarts start at 11:00.",
+   "hours": [
+    {
+     "d": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      0
+     ],
+     "o": "08:00",
+     "c": "16:00"
+    }
+   ],
+   "txt": "Tue-Sun 8:00-16:00",
+   "closed": "Mondays (temporary closures are posted on its Instagram)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners, UnionPay), IC cards, QR payments",
+   "src": "https://tabelog.com/tokyo/A1313/A131303/13265384/ (Tabelog, updated the week of 2026-12-04; no official site found)",
+   "addr": "東京都江東区常盤1-3-7 ラフィーヴィル清澄白河EAST 1F",
+   "walk": 8,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.684448,
+   "lng": 139.794468,
+   "groupNote": ""
+  },
+  {
+   "id": "hikidashi",
+   "en": "HIKIDASHI",
+   "short": "Hikidashi",
+   "jp": "ヒキダシ",
+   "genre": "Cafe & bistro",
+   "tile": "ヒキダシ",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "A renovated wooden building in Shirakawa",
+   "note": "A cafe and bistro with dark timber beams and long wooden tables. Besides meals, it serves soft drinks such as lemon soda and green cream soda. No service or cover charge.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:30",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 11:30-22:00 (last order for drinks 21:00)",
+   "closed": "Year-end and New Year holidays",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), IC cards, QR payments",
+   "src": "https://tabelog.com/tokyo/A1313/A131303/13169709/ (Tabelog; no official site found)",
+   "addr": "東京都江東区白河3-8-5",
+   "walk": 8,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.682927,
+   "lng": 139.804883,
+   "groupNote": ""
+  },
+  {
+   "id": "rikashitsu-distillery",
+   "en": "RIKASHITSU DISTILLERY",
+   "short": "Rikashitsu",
+   "jp": "理科室蒸留所",
+   "genre": "Drink stand",
+   "tile": "理科室蒸留所",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Hirano, a short walk south of Kiyosumi-Shirakawa Station",
+   "note": "A drink stand with a counter of laboratory glassware, run in a science-lab style. It sells coffee and iced drinks to take away. It opens only Friday to Sunday.",
+   "hours": [
+    {
+     "d": [
+      5,
+      6,
+      0
+     ],
+     "o": "12:00",
+     "c": "16:00"
+    }
+   ],
+   "txt": "Fri-Sun 12:00-16:00",
+   "closed": "Mondays to Thursdays",
+   "pay": "Credit cards, Suica and Rakuten Edy, QR payments",
+   "src": "https://distillery.rikashitsu.jp/ (official; hours not listed, only a holiday calendar) / https://tabelog.com/tokyo/A1313/A131303/13234298/ (Tabelog, hours and photos)",
+   "addr": "東京都江東区平野1-13-12",
+   "walk": 6,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.678662,
+   "lng": 139.800514,
+   "groupNote": ""
+  },
+  {
+   "id": "cafe-kiyosumi",
+   "en": "CAFE KIYOSUMI",
+   "short": "Cafe Kiyosumi",
+   "jp": "Cafe 清澄",
+   "genre": "Small cafe",
+   "tile": "Cafe 清澄",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Kiyosumi 3-chome, near Kiyosumi Garden",
+   "note": "A 14-seat cafe with a counter, serving coffee, tea, rice balls and home-made cakes. It is cash only. All seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      5
+     ],
+     "o": "11:30",
+     "c": "17:00"
+    },
+    {
+     "d": [
+      6,
+      0
+     ],
+     "o": "11:30",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Mon and Fri 11:30-17:00, Sat-Sun and holidays 11:30-18:00",
+   "closed": "Tuesdays to Thursdays",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1313/A131303/13177393/ (Tabelog, hours last updated about a year ago; no official site found)",
+   "addr": "東京都江東区清澄3-3-31",
+   "walk": 6,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.678792,
+   "lng": 139.798219,
+   "groupNote": ""
+  },
+  {
+   "id": "clann-by-the-river",
+   "en": "CLANN BY THE RIVER",
+   "short": "Clann",
+   "jp": "CLANN BY THE RIVER",
+   "genre": "Riverside cafe & craft beer",
+   "tile": "CLANN BY THE RIVER",
+   "group": "Riverside & Kiba",
+   "area": "2nd floor of LYURO Tokyo Kiyosumi by THE SHARE HOTELS, on the Sumida River",
+   "note": "A hotel restaurant with a terrace over the Sumida River. It serves coffee in the morning and craft beer in the evening, with a lunch and dinner food menu. It is fully cashless.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 7:00-22:00 (last order 21:00; morning 7:00-10:00, lunch 11:30-15:00, cafe 15:00-17:00, dinner 17:00-22:00)",
+   "closed": "One maintenance day per month (see its Instagram)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), IC cards, QR payments (cashless only)",
+   "src": "https://tabelog.com/tokyo/A1313/A131303/13207479/ (Tabelog; no official page with hours found)",
+   "addr": "東京都江東区清澄1-1-7 LYURO 東京清澄 by THE SHARE HOTELS 2F",
+   "walk": 10,
+   "sta": "Kiyosumi-Shirakawa / Suitengumae",
+   "lat": 35.681129,
+   "lng": 139.791987,
+   "groupNote": ""
+  },
+  {
+   "id": "world-neighbors-cafe",
+   "en": "WORLD NEIGHBORS CAFE",
+   "short": "World Neighbors",
+   "jp": "ワールドネイバーズカフェ 清澄白河",
+   "genre": "Cafe & laundry",
+   "tile": "ワールドネイバーズカフェ 清澄白河",
+   "group": "Riverside & Kiba",
+   "area": "Ground floor of World Neighbors Kiyosumi-Shirakawa, facing Kiba Park",
+   "note": "A cafe attached to a coin laundry, with 22 seats and a take-away window. It serves hot sandwiches, coffee, lemon soda and other cold drinks. No service or cover charge.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      0
+     ],
+     "o": "08:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Mon, Tue, Thu-Sun 8:00-19:00 (last order 18:30)",
+   "closed": "Wednesdays",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX), IC cards, PayPay",
+   "src": "https://tabelog.com/tokyo/A1313/A131303/13208028/ (Tabelog, updated 2026-03; no official site found)",
+   "addr": "東京都江東区平野4-13-1 ワールドネイバーズ清澄白河 1F",
+   "walk": 15,
+   "sta": "Kiba",
+   "lat": 35.678369,
+   "lng": 139.809839,
+   "groupNote": ""
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Asakusa",
+ "desc": "10 real cafes, kissaten and bars in Asakusa, from a bar that opened in 1880 to late-night cocktails, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "浅草",
+ "hero": [
+  [
+   "kamiya",
+   1
+  ],
+  [
+   "pelican",
+   1
+  ],
+  [
+   "fuglen",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "ASAKUSA",
+   35.71068,
+   139.79681
+  ],
+  [
+   "TAWARAMACHI",
+   35.70995,
+   139.7904
+  ],
+  [
+   "TSUKUBA EXPRESS ASAKUSA",
+   35.7122,
+   139.7933
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.70995,
+    139.7904
+   ],
+   [
+    35.7103,
+    139.7936
+   ],
+   [
+    35.71068,
+    139.79681
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Asakusa Station",
+  "note": "6 places within about 8 minutes on foot of Asakusa Station, around Kaminarimon and Kokusai-dori.",
+  "lg": "1-6 Around Asakusa Station"
+ },
+ "g2": {
+  "name": "Tawaramachi & north Asakusa",
+  "note": "4 places a little further out, towards Tawaramachi and Kotobuki, or north of Senso-ji.",
+  "lg": "7-10 Tawaramachi & north Asakusa"
+ },
+ "hb": [
+  "6 near Asakusa Station",
+  "4 a bit further out"
+ ],
+ "know": [
+  "Asakusa is busy with day visitors. Several cafes close by 17:00 to 19:00, so plan your coffee stop for the afternoon and your drinks for later.",
+  "Kamiya Bar sells tickets at the 1F entrance before you order. Samboa and Fos are small bars: expect to order a drink each.",
+  "The legal drinking age in Japan is 20. Some places may ask for ID.",
+  "Hours, addresses and payment were checked on official sites where possible (Kamiya Bar, Pelican Cafe, Cafe Meursault, Samboa) and on Tabelog for the rest, on 2026-12-04, and can change. Check the listing on the map before you go. checked on 2026-12-04"
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "kamiya",
+   "en": "KAMIYA BAR",
+   "short": "Kamiya Bar",
+   "jp": "神谷バー",
+   "genre": "Historic bar",
+   "area": "Corner of Kaminarimon-dori, 1-2 minutes from Asakusa Station, 1F bar and 2F restaurant",
+   "note": "A bar and restaurant that opened in 1880. Its house cocktail is Denki Bran, a brandy-based drink (30% alcohol; the Old version is 40%, per the official site). On the 1F bar you buy a ticket at the entrance first; the 2F is a sit-down restaurant. All seats are non-smoking, with a smoking room.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Daily except Tue 11:00-20:00 (last order 19:30)",
+   "closed": "Tuesdays and two Mondays a month",
+   "pay": "Credit cards accepted except at the 1F bar; debit cards not accepted",
+   "src": "https://kamiya-bar.com/ (official, checked) / https://tabelog.com/tokyo/A1311/A131102/13003664/",
+   "addr": "東京都台東区浅草1-1-1",
+   "walk": 2,
+   "sta": "Asakusa",
+   "lat": 35.71094,
+   "lng": 139.79751,
+   "group": "Around Asakusa Station",
+   "tile": "神谷バー",
+   "groupNote": ""
+  },
+  {
+   "id": "meursault",
+   "en": "CAFE MEURSAULT",
+   "short": "Cafe Meursault",
+   "jp": "カフェ ムルソー",
+   "genre": "Cafe bar",
+   "area": "River-side building between Azuma Bridge and Komagata Bridge, 1 minute from Asakusa Station (Ginza Line exit 4)",
+   "note": "A cafe bar that has been open since 1980. It serves cakes and drinks, and the official site says the Skytree can be seen from inside. Photos show terrace tables facing the Sumida River.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:30"
+    }
+   ],
+   "txt": "Daily 11:00-21:30 (food last order 20:30, cake and drinks 21:00)",
+   "closed": "Irregular",
+   "pay": "Credit cards, transit IC cards, PayPay and other QR payments",
+   "src": "http://cafe-meursault.jp/map.html (official, hours checked) / https://tabelog.com/tokyo/A1311/A131102/13008610/ (address, payment)",
+   "addr": "東京都台東区雷門2-1-5 中村ビル",
+   "walk": 1,
+   "sta": "Asakusa",
+   "lat": 35.70924,
+   "lng": 139.79718,
+   "group": "Around Asakusa Station",
+   "tile": "カフェ ムルソー",
+   "groupNote": ""
+  },
+  {
+   "id": "samboa",
+   "en": "ASAKUSA SAMBOA",
+   "short": "Asakusa Samboa",
+   "jp": "浅草サンボア",
+   "genre": "Bar",
+   "area": "Backstreet near Kokusai-dori, about 5 minutes from Asakusa Station",
+   "note": "The Asakusa branch of the Samboa bar group, with about 20 seats at the counter and tables. It serves draught beer, wine and whisky. The official site says it is a quiet bar, asks for one order per person, and adds a 440 yen charge if you order only water. Smoking is allowed at all seats.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "o": "14:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Daily except Wed 14:00-23:00 (last order 22:30)",
+   "closed": "Wednesdays (open if a holiday, with the day before or after closed)",
+   "pay": "Credit cards, PayPay, au PAY",
+   "src": "https://www.samboa.co.jp/asakusa/ (official, checked) / https://tabelog.com/tokyo/A1311/A131102/13123270/ (payment)",
+   "addr": "東京都台東区浅草1-16-8",
+   "walk": 5,
+   "sta": "Asakusa",
+   "lat": 35.7119,
+   "lng": 139.79447,
+   "group": "Around Asakusa Station",
+   "tile": "浅草サンボア",
+   "groupNote": ""
+  },
+  {
+   "id": "royal",
+   "en": "ROYAL COFFEE SHOP HONTEN",
+   "short": "Royal Coffee",
+   "jp": "ローヤル珈琲店 本店",
+   "genre": "Coffee house",
+   "area": "Asakusa 1-chome, near Kokusai-dori",
+   "note": "A classic coffee house that Tabelog lists as open since 1962. The room has red upholstered chairs and chandeliers. It opens at 8:00 and serves toast sets with coffee.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "08:00",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "08:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Sun-Fri 8:00-19:00, Sat 8:00-20:00",
+   "closed": "No regular closing day listed",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1311/A131102/13008614/ (Tabelog: no official site found)",
+   "addr": "東京都台東区浅草1-39-7",
+   "walk": 5,
+   "sta": "Asakusa",
+   "lat": 35.71271,
+   "lng": 139.7944,
+   "group": "Around Asakusa Station",
+   "tile": "ローヤル珈琲店 本店",
+   "groupNote": ""
+  },
+  {
+   "id": "tengoku",
+   "en": "COFFEE TENGOKU",
+   "short": "Tengoku",
+   "jp": "珈琲 天国",
+   "genre": "Coffee shop",
+   "area": "Asakusa 1-chome, a short walk from Tsukuba Express Asakusa Station",
+   "note": "A small coffee shop with 15 seats. Its hotcakes are stamped with the shop name, 天国, and the coffee cups carry the same mark. The cafe is non-smoking.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "12:00",
+     "c": "18:30"
+    }
+   ],
+   "txt": "Daily except Tue 12:00-18:30",
+   "closed": "Tuesdays",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1311/A131102/13025425/ (Tabelog; official account is Instagram only, not readable)",
+   "addr": "東京都台東区浅草1-41-9",
+   "walk": 8,
+   "sta": "Asakusa",
+   "lat": 35.71305,
+   "lng": 139.79413,
+   "group": "Around Asakusa Station",
+   "tile": "珈琲 天国",
+   "groupNote": ""
+  },
+  {
+   "id": "mountain",
+   "en": "JUNKISSA MOUNTAIN",
+   "short": "Mountain",
+   "jp": "純喫茶マウンテン",
+   "genre": "Kissaten",
+   "area": "Asakusa 1-chome, about 5 minutes from Tawaramachi Station",
+   "note": "A traditional kissaten that Tabelog lists as open since 1948. Coffee comes in blue-and-white cups, and the window shows shaved ice and parfaits. It stays open until 21:00 on most days.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:30",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:30",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Mon-Sat 11:30-21:00 (last order 20:30), Sun 11:30-20:00 (last order 19:30)",
+   "closed": "First Monday of the month",
+   "pay": "Credit cards, transit IC cards, PayPay",
+   "src": "https://tabelog.com/tokyo/A1311/A131102/13016808/ (Tabelog, shop-updated 2026/08; official account is X only)",
+   "addr": "東京都台東区浅草1-8-2 1F",
+   "walk": 5,
+   "sta": "Tawaramachi",
+   "lat": 35.71142,
+   "lng": 139.79323,
+   "group": "Around Asakusa Station",
+   "tile": "純喫茶マウンテン",
+   "groupNote": ""
+  },
+  {
+   "id": "pelican",
+   "en": "PELICAN CAFE ASAKUSA",
+   "short": "Pelican Cafe",
+   "jp": "ペリカンカフェ 浅草店",
+   "genre": "Toast cafe",
+   "area": "Kokusai-dori, one block towards Kuramae from the Pan no Pelican bakery",
+   "note": "A cafe run by the Pelican bakery, which has sold bread in Asakusa since 1942. It serves toast baked in custom-built equipment, fruit sandwiches and a house-blend coffee that is neither dark nor light roasted. On weekdays the daily sandwich and toast start at 11:00; on Saturdays everything is available from opening.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Mon-Sat 9:00-17:00 (last order)",
+   "closed": "Sundays and special closures (summer, New Year; closed Dec 31 to Jan 4)",
+   "pay": "Credit cards, transit IC cards, PayPay",
+   "src": "https://asakusa.pelicancafe.jp/ (official, checked) / https://tabelog.com/tokyo/A1311/A131103/13212182/ (payment, address)",
+   "addr": "東京都台東区寿3-9-11 1F",
+   "walk": 5,
+   "sta": "Tawaramachi",
+   "lat": 35.70699,
+   "lng": 139.79117,
+   "group": "Tawaramachi & north Asakusa",
+   "tile": "ペリカンカフェ 浅草店",
+   "groupNote": ""
+  },
+  {
+   "id": "nishiya",
+   "en": "COFFEECOUNTER NISHIYA",
+   "short": "Nishiya",
+   "jp": "コーヒーカウンター ニシヤ",
+   "genre": "Coffee counter",
+   "area": "Kotobuki 4-chome, about 6 minutes from Tawaramachi Station",
+   "note": "A small coffee counter in a blue-fronted building. It serves espresso drinks in cups printed with the shop name. The shop moved here from Shibuya and Tabelog lists it as open since January 2022.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "12:00",
+     "c": "18:30"
+    }
+   ],
+   "txt": "Mon-Sat 12:00-18:30 (last order 18:00)",
+   "closed": "Sundays and some irregular days",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1311/A131102/13267302/ (Tabelog, shop-updated; official account is Instagram only, not readable)",
+   "addr": "東京都台東区寿4-12-6",
+   "walk": 6,
+   "sta": "Tawaramachi",
+   "lat": 35.70844,
+   "lng": 139.79404,
+   "group": "Tawaramachi & north Asakusa",
+   "tile": "コーヒーカウンター ニシヤ",
+   "groupNote": ""
+  },
+  {
+   "id": "fuglen",
+   "en": "FUGLEN ASAKUSA",
+   "short": "Fuglen",
+   "jp": "フグレン ASAKUSA",
+   "genre": "Cafe and cocktail bar",
+   "area": "Asakusa 2-chome, north of Senso-ji, about 8 minutes from Asakusa Station",
+   "note": "A two-level cafe with a spiral staircase and tall windows. It serves coffee and waffles by day, with beer and cocktails on the sign outside. Time Out says waffles are served until 18:00 and last order is 30 minutes before closing.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "08:00",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      5,
+      6,
+      0
+     ],
+     "o": "08:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon-Thu 8:00-21:00, Fri-Sun 8:00-23:00",
+   "closed": "No regular closing day listed",
+   "pay": "Credit cards, transit IC cards, iD",
+   "src": "https://tabelog.com/tokyo/A1311/A131102/13226426/ (Tabelog) / https://www.timeout.jp/tokyo/ja/レストラン/fuglen-asakusa (Time Out); official Instagram not readable",
+   "addr": "東京都台東区浅草2-6-15",
+   "walk": 8,
+   "sta": "Asakusa",
+   "lat": 35.71447,
+   "lng": 139.79399,
+   "group": "Tawaramachi & north Asakusa",
+   "tile": "フグレン ASAKUSA",
+   "groupNote": ""
+  },
+  {
+   "id": "fos",
+   "en": "FOS",
+   "short": "Fos",
+   "jp": "FOS（フォス）",
+   "genre": "Cocktail bar",
+   "area": "Asakusa 3-chome, north of Senso-ji in a wooden townhouse street",
+   "note": "A cocktail bar that Tabelog lists as open since 2001, in a wooden-fronted building. Time Out says there is no drink menu and the bartender makes a drink to your taste. It is open until 1:30.",
+   "hours": [
+    {
+     "d": [
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "19:00",
+     "c": "25:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "19:00",
+     "c": "25:30"
+    }
+   ],
+   "txt": "Daily except Tue 19:00-1:30",
+   "closed": "Tuesdays",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners)",
+   "src": "https://tabelog.com/tokyo/A1311/A131102/13015706/ (Tabelog, shop-updated) / https://www.timeout.com/tokyo/bars-and-pubs/fos (Time Out); no official site found",
+   "addr": "東京都台東区浅草3-37-3",
+   "walk": 13,
+   "sta": "Asakusa",
+   "lat": 35.71771,
+   "lng": 139.795,
+   "group": "Tawaramachi & north Asakusa",
+   "tile": "FOS（フォス）",
+   "groupNote": ""
+  }
+ ]
+}

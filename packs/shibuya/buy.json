@@ -1,0 +1,455 @@
+{
+ "title": "Where to buy in Shibuya",
+ "desc": "10 real places to shop in Shibuya: station-linked complexes, fashion buildings, record shops, a character store, a big discount store and Miyashita Park, with hours and the Japanese name to show.",
+ "kind": "buy",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "渋谷",
+ "hero": [
+  [
+   "shibuya-scramble-square",
+   0
+  ],
+  [
+   "shibuya109",
+   0
+  ],
+  [
+   "miyashita-park",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "SHIBUYA",
+   35.65802,
+   139.70164
+  ],
+  [
+   "MEIJIJINGUMAE",
+   35.66902,
+   139.70346
+  ],
+  [
+   "SHINSEN",
+   35.65692,
+   139.69477
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.6535,
+    139.703
+   ],
+   [
+    35.658,
+    139.7016
+   ],
+   [
+    35.665,
+    139.702
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Shibuya Station",
+  "note": "4 places within about 3 minutes on foot of Shibuya Station, most of them connected to it.",
+  "lg": "1-4 Around the station"
+ },
+ "g2": {
+  "name": "Dogenzaka, Koen-dori & Udagawa",
+  "note": "6 places about 3 to 7 minutes on foot, up Koen-dori or along Meiji-dori.",
+  "lg": "5-10 Dogenzaka, Koen-dori & Udagawa"
+ },
+ "hb": [
+  "4 at the station",
+  "6 up the hill"
+ ],
+ "know": [
+  "Shibuya Station is under construction, so exits and walking routes can change. Follow the signs for the Hachiko exit or the Scramble Crossing.",
+  "Several malls close earlier on Sundays and holidays, and year-end hours differ. Check the official site before you go.",
+  "Hours for Shibuya Hikarie (official facilities page), Mega Don Quijote Shibuya (official store page), Pokemon Center Shibuya, HMV record shop Shibuya and Union Record Shibuya (official store pages) were checked on those pages. Hours for Shibuya PARCO still come from listing sites because its official site was under maintenance when checked. Walking times are estimates from the map.",
+  "Not listed because official hours could not be confirmed: Tower Records Shibuya (site down), Bic Camera, Shibuya Mark City and Shibuya Stream (hours differ shop by shop). Seibu Shibuya and Loft inside it are not listed because the store was reported to close in September 2026.",
+  "Hours, addresses and notes were checked on 2026-12-04 and can change. checked on 2026-12-04"
+ ],
+ "credit": "Photos: Wikimedia Commons: Shibuya Scramble Square, Tokyu Plaza Shibuya and Shibuya PARCO (江戸村のとくぞう, CC BY-SA 4.0); Shibuya Hikarie (Momotarou2012, CC BY-SA 3.0; Zairon, CC BY-SA 4.0); SHIBUYA109 (Soramimi, CC BY-SA 4.0; Edgar Augusto, CC BY-SA 3.0); Shibuya PARCO interior (Fotointheworld, CC BY 4.0); Miyashita Park (Syced, CC0; Nesnad, CC BY 4.0); Mega Don Quijote (WhisperToMe, CC0; 毒島みるく, CC0). The map is a simple sketch, not to scale. Pokemon Center Shibuya photo: official store page. HMV record shop Shibuya photo: hmv.co.jp store page. Union Record Shibuya photos: diskunion.net store page.",
+ "places": [
+  {
+   "id": "shibuya-scramble-square",
+   "en": "SHIBUYA SCRAMBLE SQUARE",
+   "short": "Shibuya Scramble Square",
+   "jp": "渋谷スクランブルスクエア",
+   "genre": "Shopping complex",
+   "tile": "SQUARE",
+   "group": "Around Shibuya Station",
+   "area": "Directly above Shibuya Station, facing the Scramble Crossing",
+   "note": "A 47-floor complex with a shopping area, restaurants on the 12th and 13th floors and the SHIBUYA SKY observation deck. The shop floors are directly connected to the station, so it is easy to use in rain or heat.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shops 10:00–21:00; restaurants (12F, 13F) 11:00–23:00; SHIBUYA SKY 10:00–22:30",
+   "closed": "Open daily; some days may differ",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.shibuya-scramble-square.com/en/",
+   "addr": "東京都渋谷区渋谷2-24-12",
+   "walk": 1,
+   "sta": "Shibuya",
+   "lat": 35.65807,
+   "lng": 139.70248,
+   "groupNote": ""
+  },
+  {
+   "id": "shibuya-hikarie",
+   "en": "SHIBUYA HIKARIE",
+   "short": "Shibuya Hikarie",
+   "jp": "渋谷ヒカリエ",
+   "genre": "Shopping complex",
+   "tile": "HIKARIE",
+   "group": "Around Shibuya Station",
+   "area": "East side of Shibuya Station, connected to the Miyashita Park side by a walkway",
+   "note": "A complex with the ShinQs shopping floors on B3 to 5F, cafes and restaurants, a creative space and a theater. ShinQs mixes fashion, beauty, food and lifestyle shops.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "ShinQs (B3–5F) Mon–Sat 11:00–21:00, Sun and holidays 11:00–20:00; cafes and restaurants (6F–8F, 11F) daily 11:00–23:00 (some shops differ)",
+   "closed": "Jan 1",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.hikarie.jp/facilities/index.html",
+   "addr": "東京都渋谷区渋谷2-21-1",
+   "walk": 2,
+   "sta": "Shibuya",
+   "lat": 35.65905,
+   "lng": 139.70355,
+   "groupNote": ""
+  },
+  {
+   "id": "tokyu-plaza-shibuya",
+   "en": "TOKYU PLAZA SHIBUYA",
+   "short": "Tokyu Plaza Shibuya",
+   "jp": "東急プラザ渋谷",
+   "genre": "Shopping complex",
+   "tile": "PLAZA",
+   "group": "Around Shibuya Station",
+   "area": "Inside the Shibuya Fukuras building, Dogenzaka entrance side of the station",
+   "note": "Shopping floors on 2F to 5F with fashion, lifestyle and gift shops, a restaurant floor on 6F and 7F, and a rooftop restaurant and sky bar higher in the building.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops (2F–5F) 11:00–20:00; 6F–7F 11:00–23:00. Year-end hours differ: see the official site.",
+   "closed": "Jan 1 and irregular days",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.tokyu-plaza.com/shibuya/",
+   "addr": "東京都渋谷区道玄坂1-2-3 渋谷フクラス内",
+   "walk": 2,
+   "sta": "Shibuya",
+   "lat": 35.65872,
+   "lng": 139.69941,
+   "groupNote": ""
+  },
+  {
+   "id": "shibuya109",
+   "en": "SHIBUYA109",
+   "short": "SHIBUYA109",
+   "jp": "SHIBUYA109",
+   "genre": "Fashion building",
+   "tile": "109",
+   "group": "Around Shibuya Station",
+   "area": "At the start of Dogenzaka, across the road from the Hachiko exit",
+   "note": "A cylindrical fashion building known for young women's fashion, accessories, cosmetics and cafes, with a tax-free counter. Many shops are small brand shops, and pop-up stores change often.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "10:00–21:00 (official site; some shops differ)",
+   "closed": "Check the official site",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.shibuya109.jp/",
+   "addr": "東京都渋谷区道玄坂2-29-1",
+   "walk": 3,
+   "sta": "Shibuya",
+   "lat": 35.65946,
+   "lng": 139.69893,
+   "groupNote": ""
+  },
+  {
+   "id": "mega-donki-shibuya",
+   "en": "MEGA DON QUIJOTE SHIBUYA HONTEN",
+   "short": "Mega Don Quijote Shibuya",
+   "jp": "MEGAドン・キホーテ渋谷本店",
+   "genre": "Discount store",
+   "tile": "DONKI",
+   "group": "Dogenzaka, Koen-dori & Udagawa",
+   "area": "Udagawacho, a short walk down from Center-gai",
+   "note": "A large discount store with snacks, cosmetics, drugstore items, electronics and souvenirs on multiple floors. The exterior signage is easy to spot, and it displays a tax-free sign.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "00:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Open 24 hours",
+   "closed": "None (official store page)",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.donki.com/store/shop_detail.php?shop_id=442",
+   "addr": "東京都渋谷区宇田川町28-6",
+   "walk": 5,
+   "sta": "Shibuya",
+   "lat": 35.66117,
+   "lng": 139.69833,
+   "groupNote": ""
+  },
+  {
+   "id": "shibuya-parco",
+   "en": "SHIBUYA PARCO",
+   "short": "Shibuya PARCO",
+   "jp": "渋谷PARCO",
+   "genre": "Department store",
+   "tile": "PARCO",
+   "group": "Dogenzaka, Koen-dori & Udagawa",
+   "area": "Koen-dori, at the top of the street from Shibuya Station",
+   "note": "A fashion and culture building with brand shops, a gallery and a theater. The ground floor is an open walkway with shops, and the 4F has an outdoor terrace area.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shops 11:00–21:00; restaurants 11:30–23:00, 7F from 11:00 (per listings; year-end hours differ)",
+   "closed": "Irregular days: see the official site",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://shibuya.parco.jp/",
+   "addr": "東京都渋谷区宇田川町15-1",
+   "walk": 6,
+   "sta": "Shibuya",
+   "lat": 35.66189,
+   "lng": 139.69833,
+   "groupNote": ""
+  },
+  {
+   "id": "miyashita-park",
+   "en": "MIYASHITA PARK (RAYARD MIYASHITA PARK)",
+   "short": "Miyashita Park",
+   "jp": "ミヤシタパーク（RAYARD MIYASHITA PARK）",
+   "genre": "Shopping complex and park",
+   "tile": "PARK",
+   "group": "Dogenzaka, Koen-dori & Udagawa",
+   "area": "Along the old railway line beside Meiji-dori, north of Shibuya Station",
+   "note": "A park-and-shopping building with fashion shops, restaurants and a food hall, and a public rooftop park above. The rooftop park is open to 22:00 per a 2026 Tokyu article.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shops 11:00–21:00; restaurants 11:00–23:00; food hall 11:00–22:30 on weekdays (some shops differ)",
+   "closed": "Check the official site",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://mitsui-shopping-park.com/urban/miyashita/",
+   "addr": "東京都渋谷区神宮前6-20-10",
+   "walk": 3,
+   "sta": "Shibuya",
+   "lat": 35.66203,
+   "lng": 139.70184,
+   "groupNote": ""
+  },
+  {
+   "id": "pokemon-center-shibuya",
+   "en": "POKEMON CENTER SHIBUYA",
+   "short": "Pokemon Center Shibuya",
+   "jp": "ポケモンセンターシブヤ",
+   "genre": "Character shop",
+   "tile": "POKEMON",
+   "area": "6F of Shibuya PARCO, Koen-dori",
+   "note": "The Pokemon Center in Shibuya PARCO, on the 6th floor. It sells Pokemon goods, and the official page lists it as open every day with no regular closing day.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 10:00–21:00 (hours may change or the store may close temporarily; see the official page)",
+   "closed": "None listed",
+   "src": "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-shibuya/",
+   "addr": "東京都渋谷区宇田川町15-1 渋谷PARCO 6F",
+   "walk": 6,
+   "lat": 35.66195,
+   "lng": 139.6984,
+   "group": "Dogenzaka, Koen-dori & Udagawa",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "sta": "Shibuya",
+   "groupNote": ""
+  },
+  {
+   "id": "hmv-record-shop-shibuya",
+   "en": "HMV RECORD SHOP SHIBUYA",
+   "short": "HMV record shop Shibuya",
+   "jp": "HMV record shop 渋谷",
+   "genre": "Record shop",
+   "tile": "HMV",
+   "area": "Udagawacho, in the NOA Shibuya building",
+   "note": "A record shop on the 1st and 2nd floors of the NOA Shibuya building, with new and used vinyl, CDs and music tapes. The store page says it buys and sells records.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 11:00–21:00 (check the store page for year-end hours)",
+   "closed": "Not listed",
+   "src": "https://www.hmv.co.jp/store/SHU/",
+   "addr": "東京都渋谷区宇田川町36-2 ノア渋谷 1F/2F",
+   "walk": 7,
+   "lat": 35.66205,
+   "lng": 139.6972,
+   "group": "Dogenzaka, Koen-dori & Udagawa",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "sta": "Shibuya",
+   "groupNote": ""
+  },
+  {
+   "id": "union-record-shibuya",
+   "en": "UNION RECORD SHIBUYA",
+   "short": "Union Record Shibuya",
+   "jp": "ユニオンレコード渋谷",
+   "genre": "Record shop",
+   "tile": "UNION",
+   "area": "B1F of Shibuya PARCO, Koen-dori",
+   "note": "A record specialist shop in the basement of Shibuya PARCO, run by Disk Union. The store page says it covers rock, J-pop and jazz, from beginners to long-time collectors.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "12:00",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Weekdays 12:00–20:00; Sat, Sun and holidays 11:00–20:00",
+   "closed": "Not listed",
+   "src": "https://diskunion.net/shop/unionrecord_shibuya",
+   "addr": "東京都渋谷区宇田川町15-1 渋谷パルコB1F",
+   "walk": 6,
+   "lat": 35.66183,
+   "lng": 139.69826,
+   "group": "Dogenzaka, Koen-dori & Udagawa",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "sta": "Shibuya",
+   "groupNote": ""
+  }
+ ]
+}

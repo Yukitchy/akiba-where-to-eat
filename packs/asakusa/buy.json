@@ -1,0 +1,409 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Asakusa",
+ "desc": "9 real places to shop around Asakusa and Kappabashi: a department store, tenugui, wooden combs, knives, brushes and tableware, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "浅草",
+ "hero": [
+  [
+   "matsuya-asakusa",
+   0
+  ],
+  [
+   "tenugui-fujiya",
+   0
+  ],
+  [
+   "kanaya-brush-kappabashi",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "ASAKUSA",
+   35.7107,
+   139.7977
+  ],
+  [
+   "TAWARAMACHI",
+   35.7101,
+   139.7905
+  ],
+  [
+   "ASAKUSA (TX)",
+   35.7147,
+   139.7925
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.7107,
+    139.7977
+   ],
+   [
+    35.7101,
+    139.7905
+   ],
+   [
+    35.7087,
+    139.7826
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Asakusa Station & Sensoji side",
+  "note": "4 places within about 10 minutes on foot of Asakusa Station.",
+  "lg": "1-4 Asakusa Station & Sensoji side"
+ },
+ "g2": {
+  "name": "Kappabashi Kitchen Town",
+  "note": "5 places on or near Kappabashi Dougu Street, about 8 to 15 minutes on foot from Tawaramachi Station. Mostly trade shops, closed or shorter on Sundays.",
+  "lg": "5-9 Kappabashi Kitchen Town"
+ },
+ "hb": [
+  "4 near Asakusa Station",
+  "5 in Kappabashi"
+ ],
+ "know": [
+  "Kappabashi shops cater to restaurants. Many close on Sundays and holidays, so go on a weekday or Saturday. Check each card.",
+  "Nakamise street has no shared opening hours on its official site, so shops there are not listed.",
+  "Walking times are estimates from the map. Tax-free shopping is confirmed only where a card says so. Ask at the counter.",
+  "Hours for Kappabashi shops come from the Kappabashi Dougu Street association listings. Other hours come from each shop's own site or the store's hours page. Checked on 2026-12-04 and can change."
+ ],
+ "credit": "Photos: official sites of Tenugui Fujiya, Yonoya Comb Shop and Ganso Shokuhin Sample-ya; Kappabashi Dougu Street association (kappabashi.or.jp) shop pages; Wikimedia Commons: Matsuya Asakusa (Kakidai, CC BY-SA 4.0 and CC BY-SA 3.0), Asakusa ROX (Yousei Shoshi, CC BY-SA 3.0). The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "matsuya-asakusa",
+   "en": "MATSUYA ASAKUSA",
+   "short": "Matsuya Asakusa",
+   "jp": "松屋浅草",
+   "genre": "Department store",
+   "tile": "松屋",
+   "group": "Asakusa Station & Sensoji side",
+   "area": "Above Tobu Asakusa Station, next to the Kaminarimon-dori / Asakusa Station area",
+   "note": "A department store in the Tobu Asakusa Station building, with basement food halls and sweets, fashion and goods on the upper floors. Asakusa-themed gifts and event spaces change by season. A tax refund service is listed on the official site.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "10:00–19:00 daily in December (until 19:30 on Dec 29 and 30, until 18:00 on Dec 31); some shops differ",
+   "closed": "No closing days in December; closed Jan 1",
+   "pay": "Credit cards and other cashless methods accepted. See the official site for details.",
+   "src": "https://www.matsuya.com/asakusa/hours/",
+   "addr": "東京都台東区花川戸1-4-1",
+   "walk": 1,
+   "sta": "Asakusa",
+   "lat": 35.71122,
+   "lng": 139.797836,
+   "groupNote": ""
+  },
+  {
+   "id": "tenugui-fujiya",
+   "en": "TENUGUI FUJIYA",
+   "short": "Tenugui Fujiya",
+   "jp": "染絵てぬぐい ふじ屋",
+   "genre": "Tenugui (hand-dyed cloths)",
+   "tile": "ふじ屋",
+   "group": "Asakusa Station & Sensoji side",
+   "area": "A short walk from Sensoji, Asakusa 2-chome",
+   "note": "A small shop selling tenugui, Japanese cotton cloths dyed with the chusen method. The designs are drawn by the shop's own family, and the lineup includes zodiac and Edo komon patterns. Cloths are often framed or used as wall hangings.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "11:00–17:00",
+   "closed": "Thursday",
+   "pay": "Credit cards (VISA, Mastercard) and PayPay",
+   "src": "https://tenugui-fujiya.jp/",
+   "addr": "東京都台東区浅草2-2-15",
+   "walk": 5,
+   "sta": "Asakusa",
+   "lat": 35.713017,
+   "lng": 139.79718,
+   "groupNote": ""
+  },
+  {
+   "id": "yonoya-kushiho",
+   "en": "YONOYA COMB SHOP",
+   "short": "Yonoya Comb Shop",
+   "jp": "よのや櫛舗",
+   "genre": "Boxwood combs",
+   "tile": "よのや",
+   "group": "Asakusa Station & Sensoji side",
+   "area": "On Denboin-dori, west of Sensoji",
+   "note": "A specialist shop for boxwood (tsuge) combs, founded in 1717 according to the shop's own site. It also sells hairpins, hair ornaments and obi accessories made from the same wood. Combs are meant for daily use.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "17:00"
+    }
+   ],
+   "txt": "10:30–17:00",
+   "closed": "Wednesday (plus two Tuesday-Wednesday or Wednesday-Thursday double closures a month; see the monthly calendar on the site)",
+   "pay": "Cash only",
+   "src": "https://yonoya.com/",
+   "addr": "東京都台東区浅草1-37-10",
+   "walk": 5,
+   "sta": "Asakusa",
+   "lat": 35.712769,
+   "lng": 139.795975,
+   "groupNote": ""
+  },
+  {
+   "id": "asakusa-rox",
+   "en": "ASAKUSA ROX",
+   "short": "Asakusa ROX",
+   "jp": "浅草ROX",
+   "genre": "Shopping complex",
+   "tile": "ROX",
+   "group": "Asakusa Station & Sensoji side",
+   "area": "Asakusa 1-chome, on the Rokku entertainment street side",
+   "note": "A multi-building shopping complex with fashion, goods, books and music, restaurants and a supermarket (SEIYU). Floors and shops are listed by category on the official site. Good for everyday items after the Sensoji area.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "21:00"
+    }
+   ],
+   "txt": "10:30–21:00 (some shops differ; SEIYU food floor 24 hours)",
+   "closed": "Occasional building closures are announced on the official site",
+   "pay": "Each shop sets its own payment methods.",
+   "src": "https://www.rox.co.jp/",
+   "addr": "東京都台東区浅草1-25-15",
+   "walk": 8,
+   "sta": "Asakusa",
+   "lat": 35.71294,
+   "lng": 139.793137,
+   "groupNote": ""
+  },
+  {
+   "id": "kanaya-brush-kappabashi",
+   "en": "KANAYA BRUSH",
+   "short": "Kanaya Brush",
+   "jp": "カナヤブラシ",
+   "genre": "Brushes and household brushes",
+   "tile": "カナヤ",
+   "group": "Kappabashi Kitchen Town",
+   "area": "Kappabashi Dougu Street, north of Kikuyabashi, Kei-sei Kikuyabashi Building 1F",
+   "note": "A brush specialist on Kappabashi Dougu Street. The shelves hold kitchen and household brushes, wooden spatulas and toothbrushes. Easy to browse for small, light gifts.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "17:00"
+    }
+   ],
+   "txt": "10:30–17:00 every day",
+   "closed": "Year-end and New Year holidays",
+   "pay": "Cash and credit cards (see listing)",
+   "src": "https://www.kappabashi.or.jp/shops/92",
+   "addr": "東京都台東区西浅草1-8-9 京成菊屋橋ビル1F",
+   "walk": 8,
+   "sta": "Tawaramachi",
+   "lat": 35.711704,
+   "lng": 139.791336,
+   "groupNote": ""
+  },
+  {
+   "id": "niimi-kappabashi",
+   "en": "NIIMI WESTERN TABLEWARE",
+   "short": "Niimi Tableware",
+   "jp": "ニイミ洋食器店",
+   "genre": "Tableware and cookware",
+   "tile": "ニイミ",
+   "group": "Kappabashi Kitchen Town",
+   "area": "Southern entrance of Kappabashi Dougu Street, by the Kappabashi crossing",
+   "note": "A large tableware and cookware shop at the south end of Kappabashi. Glassware, plates and professional pots are sold in a street-front store. A landmark for many visitors.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "17:45"
+    }
+   ],
+   "txt": "Mon–Sat 10:00–17:45",
+   "closed": "Sundays and national holidays",
+   "pay": "See the shop",
+   "src": "https://www.kappabashi.or.jp/shops/143",
+   "addr": "東京都台東区松が谷1-1-1",
+   "walk": 8,
+   "sta": "Tawaramachi",
+   "lat": 35.710541,
+   "lng": 139.787994,
+   "groupNote": ""
+  },
+  {
+   "id": "ganso-sample-kappabashi",
+   "en": "GANSO FOOD SAMPLE-YA KAPPABASHI",
+   "short": "Ganso Sample-ya",
+   "jp": "元祖食品サンプル屋 合羽橋店",
+   "genre": "Food sample shop",
+   "tile": "サンプル",
+   "group": "Kappabashi Kitchen Town",
+   "area": "Near the Kappabashi crossing; Tsukuba Express Asakusa Station exit A2, 5 min",
+   "note": "A food sample (shokuhin sample) shop on Kappabashi. It sells sample-style keychains, magnets and the Replica Food Clock. A paid food-sample making experience is also run here.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "17:30"
+    }
+   ],
+   "txt": "10:00–17:30",
+   "closed": "None listed on the shop page (year-end and New Year holidays per the Kappabashi listing)",
+   "pay": "Check with the shop",
+   "src": "https://www.ganso-sample.com/shop/",
+   "addr": "東京都台東区西浅草3-7-6",
+   "walk": 12,
+   "sta": "Tawaramachi",
+   "lat": 35.714817,
+   "lng": 139.789062,
+   "groupNote": ""
+  },
+  {
+   "id": "tsubaya-cutlery-kappabashi",
+   "en": "TSUBAYA CUTLERY",
+   "short": "Tsubaya Cutlery",
+   "jp": "つば屋",
+   "genre": "Japanese kitchen knives",
+   "tile": "つば屋",
+   "group": "Kappabashi Kitchen Town",
+   "area": "Kappabashi Dougu Street, Nishi-Asakusa 3-chome",
+   "note": "A knife shop on Kappabashi Dougu Street that sells Japanese kitchen knives for home and professional cooks. Gyuto, deba and yanagiba styles are on display on its listing. Staff can advise on which knife to choose.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "09:00",
+     "c": "18:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Mon–Fri 9:00–18:00; Sat, Sun and holidays 10:00–17:00",
+   "closed": "Year-end and New Year holidays",
+   "pay": "Cash and credit cards",
+   "src": "https://www.kappabashi.or.jp/shops/131",
+   "addr": "東京都台東区西浅草3-7-2",
+   "walk": 12,
+   "sta": "Tawaramachi",
+   "lat": 35.714439,
+   "lng": 139.789291,
+   "groupNote": ""
+  },
+  {
+   "id": "kamata-hakensha-kappabashi",
+   "en": "KAMATA HAKENSHA",
+   "short": "Kamata Hakensha",
+   "jp": "かまた刃研社",
+   "genre": "Knife shop and sharpening",
+   "tile": "かまた",
+   "group": "Kappabashi Kitchen Town",
+   "area": "Kappabashi Dougu Street, Matsugaya 2-chome",
+   "note": "A knife shop that has sold and sharpened kitchen knives since 1923. Name engraving is free of charge. A knife sharpening class is also offered according to the Kappabashi association page.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "10:00–18:00",
+   "closed": "Irregular",
+   "pay": "See the listing",
+   "src": "https://www.kappabashi.or.jp/shops/93",
+   "addr": "東京都台東区松が谷2-12-6",
+   "walk": 15,
+   "sta": "Tawaramachi",
+   "lat": 35.71315,
+   "lng": 139.788559,
+   "groupNote": ""
+  }
+ ]
+}

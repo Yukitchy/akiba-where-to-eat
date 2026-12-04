@@ -1,0 +1,424 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Shinjuku",
+ "desc": "9 real places to shop around Shinjuku: department stores, a big bookstore, electronics stores and a late-night discount store, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "新宿",
+ "hero": [
+  [
+   "isetan-shinjuku",
+   0
+  ],
+  [
+   "donki-kabukicho",
+   0
+  ],
+  [
+   "newoman-shinjuku",
+   1
+  ]
+ ],
+ "stations": [
+  [
+   "SHINJUKU",
+   35.68996,
+   139.7005
+  ],
+  [
+   "SHINJUKU-SANCHOME",
+   35.69062,
+   139.70573
+  ],
+  [
+   "SEIBU-SHINJUKU",
+   35.69604,
+   139.70004
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.6835,
+    139.7022
+   ],
+   [
+    35.68996,
+    139.7005
+   ],
+   [
+    35.701,
+    139.6998
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "East Exit & Shinjuku-sanchome",
+  "note": "5 places on the east side, about 1 to 5 minutes on foot from Shinjuku or Shinjuku-sanchome Station.",
+  "lg": "1-5 East Exit & Shinjuku-sanchome"
+ },
+ "g2": {
+  "name": "West & South Exits",
+  "note": "4 places on the west and south side of Shinjuku Station, about 1 to 2 minutes on foot.",
+  "lg": "6-9 West & South Exits"
+ },
+ "hb": [
+  "5 on the east side",
+  "4 west and south"
+ ],
+ "know": [
+  "Department stores close earlier than most shops, around 19:30 to 20:30. Plan the evening around Don Quijote or the electronics stores, which stay open until 22:00 or later.",
+  "Tax-free service is offered at some stores, but conditions vary. Ask at the store counter. Payment methods are not confirmed for each shop.",
+  "Walking times are estimates from the map. Hours were checked on official pages (Yodobashi and BIC CAMERA through their official listings) and can change. Check before you go.",
+  "Hours, addresses and notes can change. Check the listing before you go. checked on 2026-12-04"
+ ],
+ "credit": "Photos from Wikimedia Commons: Isetan (Kakidai, CC BY-SA 4.0); Kinokuniya (Wadakuramon, CC0); LUMINE EST (ITA-ATU, CC BY-SA 4.0; Yqm, CC0); BIC CAMERA (Ryo Fukasawa, CC BY 2.0); Don Quijote and Yodobashi (Dick Thomas Johnson, CC BY 2.0); Keio (MaedaAkihiko, CC BY-SA 4.0; Rs1421, CC BY-SA 3.0); NEWoMan (Wpcpey, CC BY-SA 4.0); Takashimaya (Rs1421, CC BY-SA 3.0). The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "isetan-shinjuku",
+   "en": "ISETAN SHINJUKU MAIN STORE",
+   "short": "Isetan Shinjuku",
+   "jp": "伊勢丹新宿店 本館",
+   "genre": "Department store",
+   "tile": "伊勢丹",
+   "group": "East Exit & Shinjuku-sanchome",
+   "area": "On Meiji-dori at Shinjuku-sanchome, directly connected to the station",
+   "note": "One of Tokyo's best-known department stores, with fashion, cosmetics, food and gifts across the main building. Floors have different hours. A restaurant floor is on the 7th floor.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "10:00–20:00 (7F restaurants 11:00–22:00; some floors differ)",
+   "closed": "No regular closing day listed. Year-end hours differ",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.mistore.jp/store/shinjuku/access.html",
+   "addr": "東京都新宿区新宿3-14-1",
+   "walk": 1,
+   "sta": "Shinjuku-sanchome",
+   "lat": 35.69145,
+   "lng": 139.7045,
+   "groupNote": ""
+  },
+  {
+   "id": "kinokuniya-shinjuku",
+   "en": "BOOKS KINOKUNIYA SHINJUKU MAIN STORE",
+   "short": "Kinokuniya Shinjuku",
+   "jp": "紀伊國屋書店 新宿本店",
+   "genre": "Bookstore",
+   "tile": "紀伊國屋",
+   "group": "East Exit & Shinjuku-sanchome",
+   "area": "Shinjuku 3-chome, a few minutes from the East Exit",
+   "note": "A large bookstore with Japanese and foreign-language books and magazines, stationery and other goods. The store page lists separate counters for Japanese books, foreign books, goods and DVDs.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "10:00–21:00",
+   "closed": "See the official site for holiday closures",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.kinokuniya.co.jp/c/store/Shinjuku-Main-Store/",
+   "addr": "東京都新宿区新宿3-17-7",
+   "walk": 3,
+   "sta": "Shinjuku",
+   "lat": 35.69127,
+   "lng": 139.7038,
+   "groupNote": ""
+  },
+  {
+   "id": "lumine-est",
+   "en": "LUMINE EST SHINJUKU",
+   "short": "LUMINE EST",
+   "jp": "ルミネエスト新宿",
+   "genre": "Fashion and lifestyle mall",
+   "tile": "ルミネエスト",
+   "group": "East Exit & Shinjuku-sanchome",
+   "area": "Next to the Shinjuku Station East Exit, above and below the station",
+   "note": "A fashion and lifestyle shopping building at the station's east side, with restaurants. About one minute from the JR central east and east gates.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:30",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shops: weekdays 11:00–21:00, Sat, Sun and holidays 10:30–21:00; restaurants 11:00–22:00",
+   "closed": "See the official site for holiday closures",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.lumine.ne.jp/est/information/hours/",
+   "addr": "東京都新宿区新宿3-38-1",
+   "walk": 1,
+   "sta": "Shinjuku",
+   "lat": 35.69034,
+   "lng": 139.70106,
+   "groupNote": ""
+  },
+  {
+   "id": "bic-camera-shinjuku-east",
+   "en": "BIC CAMERA SHINJUKU EAST EXIT STORE",
+   "short": "BIC CAMERA Shinjuku East",
+   "jp": "ビックカメラ 新宿東口店",
+   "genre": "Electronics and general goods",
+   "tile": "ビック",
+   "group": "East Exit & Shinjuku-sanchome",
+   "area": "Shinjuku 3-chome, near exit A5 of Shinjuku-sanchome Station",
+   "note": "An electronics retailer selling cameras, appliances, toys and drugstore items. A gachapon corridor has been photographed at the Shinjuku East area. The official page lists the store as open every day.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "10:00–22:00",
+   "closed": "Open all year",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.biccamera.com/bc/i/shop/shoplist/shop116.jsp",
+   "addr": "東京都新宿区新宿3-29-1",
+   "walk": 1,
+   "sta": "Shinjuku-sanchome",
+   "lat": 35.6911,
+   "lng": 139.7058,
+   "groupNote": ""
+  },
+  {
+   "id": "donki-kabukicho",
+   "en": "DON QUIJOTE SHINJUKU KABUKICHO",
+   "short": "Don Quijote Kabukicho",
+   "jp": "ドン・キホーテ 新宿歌舞伎町店",
+   "genre": "Discount store",
+   "tile": "ドンキ",
+   "group": "East Exit & Shinjuku-sanchome",
+   "area": "Kabukicho, near the Shinjuku Godzilla and Toho Cinemas area",
+   "note": "A discount store with snacks, cosmetics, souvenirs and daily goods, and a tax-free counter noted on its sign. It is listed as open 24 hours.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "00:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Open 24 hours",
+   "closed": "None",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.donki.com/store/shop_detail.php?shop_id=29",
+   "addr": "東京都新宿区歌舞伎町1-16-5",
+   "walk": 5,
+   "sta": "Shinjuku",
+   "lat": 35.6947,
+   "lng": 139.7025,
+   "groupNote": ""
+  },
+  {
+   "id": "keio-shinjuku",
+   "en": "KEIO DEPARTMENT STORE SHINJUKU",
+   "short": "Keio Shinjuku",
+   "jp": "京王百貨店 新宿店",
+   "genre": "Department store",
+   "tile": "京王",
+   "group": "West & South Exits",
+   "area": "West Exit, right above Keio Shinjuku Station",
+   "note": "A department store at the west exit, with fashion, food and gifts, including the station-side food floors. Hours are extended in December.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Dec 3–23: 10:00–20:30 (Sun until 20:00); hours change later in December",
+   "closed": "See the official site for holiday closures",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.keionet.com/info/shinjuku/hours/",
+   "addr": "東京都新宿区西新宿1-1-4",
+   "walk": 1,
+   "sta": "Shinjuku",
+   "lat": 35.69033,
+   "lng": 139.69845,
+   "groupNote": ""
+  },
+  {
+   "id": "yodobashi-shinjuku-nishiguchi",
+   "en": "YODOBASHI CAMERA SHINJUKU WEST EXIT MAIN STORE",
+   "short": "Yodobashi Shinjuku West",
+   "jp": "ヨドバシカメラ 新宿西口本店",
+   "genre": "Electronics",
+   "tile": "ヨドバシ",
+   "group": "West & South Exits",
+   "area": "About 2 minutes on foot from the Shinjuku Station West Exit",
+   "note": "A large electronics store with cameras, appliances and other goods, known for its neon signs. The search listing of the official site shows daily opening.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:30",
+     "c": "22:00"
+    }
+   ],
+   "txt": "9:30–22:00",
+   "closed": "Open all year",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.yodobashi.com/ec/store/0011/",
+   "addr": "東京都新宿区西新宿1-11-1",
+   "walk": 2,
+   "sta": "Shinjuku",
+   "lat": 35.693,
+   "lng": 139.6995,
+   "groupNote": ""
+  },
+  {
+   "id": "newoman-shinjuku",
+   "en": "NEWOMAN SHINJUKU",
+   "short": "NEWoMan Shinjuku",
+   "jp": "ニュウマン新宿",
+   "genre": "Fashion and food complex",
+   "tile": "ニュウマン",
+   "group": "West & South Exits",
+   "area": "Above Shinjuku Station, at the New South Exit",
+   "note": "A shopping complex with fashion, lifestyle shops and a food hall, connected to the station. Food areas keep different hours from the shops.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shopping: Mon–Sat 11:00–20:30, Sun and holidays 11:00–20:00; food areas vary",
+   "closed": "See the official site for holiday closures",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.newoman.jp/shinjuku/information/hours/",
+   "addr": "東京都新宿区新宿4-1-6",
+   "walk": 1,
+   "sta": "Shinjuku",
+   "lat": 35.6887,
+   "lng": 139.7029,
+   "groupNote": ""
+  },
+  {
+   "id": "takashimaya-times-square",
+   "en": "TAKASHIMAYA TIMES SQUARE",
+   "short": "Takashimaya Shinjuku",
+   "jp": "新宿高島屋",
+   "genre": "Department store",
+   "tile": "高島屋",
+   "group": "West & South Exits",
+   "area": "South of the station near the New South Exit",
+   "note": "A department store in the Times Square building south of the station, with fashion, food and gifts. The store notes closed days at New Year.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:30"
+    }
+   ],
+   "txt": "Until Dec 30: 10:30–19:30; Dec 31 shorter hours",
+   "closed": "Jan 1–2 (2027)",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.takashimaya.co.jp/shinjuku/businesshours/",
+   "addr": "東京都渋谷区千駄ヶ谷5-24-2",
+   "walk": 2,
+   "sta": "Shinjuku",
+   "lat": 35.6876,
+   "lng": 139.7023,
+   "groupNote": ""
+  }
+ ]
+}

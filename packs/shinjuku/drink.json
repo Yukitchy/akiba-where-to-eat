@@ -1,0 +1,533 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Shinjuku",
+ "desc": "12 real cafes, kissaten and lounges around Shinjuku Station, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "新宿",
+ "hero": [
+  [
+   "berg",
+   0
+  ],
+  [
+   "rambling",
+   0
+  ],
+  [
+   "peak",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "SHINJUKU",
+   35.68959,
+   139.70059
+  ],
+  [
+   "SHINJUKU-SANCHOME",
+   35.69063,
+   139.70483
+  ],
+  [
+   "NISHI-SHINJUKU",
+   35.69454,
+   139.69259
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.6833,
+    139.702
+   ],
+   [
+    35.68959,
+    139.70059
+   ],
+   [
+    35.7012,
+    139.7
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Station East & Sanchome",
+  "note": "7 places within about 5 minutes on foot of Shinjuku Station East Exit or Shinjuku-sanchome Station.",
+  "lg": "1-7 East side & Sanchome"
+ },
+ "g2": {
+  "name": "West Shinjuku",
+  "note": "5 places on the west side, about 2 to 10 minutes on foot from Shinjuku Station.",
+  "lg": "8-12 West side"
+ },
+ "hb": [
+  "7 on the east side",
+  "5 on the west side"
+ ],
+ "know": [
+  "Most of these places are within a short walk of Shinjuku Station, but the station is large. Check the exit named on each card.",
+  "Park Hyatt's Peak Lounge is a hotel venue with high prices. Check dress and any table charge before you go.",
+  "Coffee Bon, Coffee Times and Tajimaya Coffee do not take credit cards (Tajimaya takes IC cards). Bring cash.",
+  "The legal drinking age in Japan is 20. Some places may ask for ID.",
+  "Hours, addresses and payment were checked on Tabelog on 2026-12-04, and the official sites of Tajimaya, All Seasons Coffee and Coffee Bon were also opened. Hours can change. Check the listing on the map before you go. (checked on 2026-12-04)"
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. Hotel photos include promotional images from the venues. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "berg",
+   "en": "BERG SHINJUKU LUMINE EST",
+   "short": "BERG",
+   "jp": "BERG ルミネエスト新宿店",
+   "genre": "Cafe and beer bar",
+   "tile": "BERG",
+   "group": "Station East & Sanchome",
+   "area": "Basement 1 of Lumine Est, right by the JR Shinjuku East Exit",
+   "note": "A long-running stand-style cafe in the Lumine Est basement. Coffee, beer, breakfast sets and baked goods are on the menu, and you order at the counter. It opens at 7:00 and the last order is 22:30.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Daily 7:00-23:00 (last order 22:30)",
+   "closed": "Follows Lumine Est holidays (not listed)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC, PayPay, d Barai, Rakuten Pay, au PAY",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13004332/ (Tabelog)",
+   "addr": "東京都新宿区新宿3-38-1 ルミネエスト新宿店 B1F",
+   "walk": 1,
+   "sta": "Shinjuku",
+   "lat": 35.691837,
+   "lng": 139.700992,
+   "groupNote": ""
+  },
+  {
+   "id": "bon",
+   "en": "JIKASEIBAIN COFFEE BON",
+   "short": "Coffee Bon",
+   "jp": "自家焙煎珈琲 凡",
+   "genre": "Kissaten, hand-roasted coffee",
+   "tile": "自家焙煎珈琲 凡",
+   "group": "Station East & Sanchome",
+   "area": "Basement 1 of the Tori-ichi Building, near the Alta screen at the East Exit",
+   "note": "A basement kissaten that roasts its own beans. The counter has a large cup collection on the shelves behind it. It serves coffee, tea and cakes, and it takes no cards or IC cards.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "12:30",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Daily 12:30-18:00",
+   "closed": "Open every day (per Tabelog, updated 2026/09)",
+   "pay": "Cash only",
+   "src": "https://cafebon.crayonsite.net/ (official, address and phone only; hours there are not current) / https://tabelog.com/tokyo/A1304/A130401/13000735/",
+   "addr": "東京都新宿区新宿3-23-1 都里一ビル B1F",
+   "walk": 3,
+   "sta": "Shinjuku",
+   "lat": 35.692732,
+   "lng": 139.700778,
+   "groupNote": ""
+  },
+  {
+   "id": "rambling",
+   "en": "MEIKYOKU KOHI SHINJUKU RAMBLING",
+   "short": "Rambling",
+   "jp": "名曲･珈琲 新宿 らんぶる",
+   "genre": "Classic kissaten",
+   "tile": "名曲珈琲 らんぶる",
+   "group": "Station East & Sanchome",
+   "area": "Ground floor and basement 1, a short walk from Shinjuku-sanchome Station",
+   "note": "A kissaten that opened in December 1949. It has red velvet seats, a tiled floor and chandeliers, and it is known for playing classical music. Coffee, coffee floats and light food are on the menu.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:30",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Daily 9:30-23:00",
+   "closed": "Dec 31 to Jan 3",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC",
+   "src": "http://www.e-shinjuku.or.jp/archives/kamei/1037 (Shinjuku shop association page) / https://tabelog.com/tokyo/A1304/A130401/13000865/",
+   "addr": "東京都新宿区新宿3-31-3 1F・B1F",
+   "walk": 2,
+   "sta": "Shinjuku-sanchome",
+   "lat": 35.690598,
+   "lng": 139.703969,
+   "groupNote": ""
+  },
+  {
+   "id": "seibu",
+   "en": "COFFEE SEIBU HONTEN",
+   "short": "Coffee Seibu",
+   "jp": "珈琲西武 本店",
+   "genre": "Kissaten",
+   "tile": "珈琲西武 本店",
+   "group": "Station East & Sanchome",
+   "area": "2F of Hanamichi Tokyo Kabukicho, near Subnade Exit 13",
+   "note": "A kissaten with stained-glass panels and red booth seats. The shop moved to Kabukicho in October 2023. It serves coffee, fruit drinks and food, and the window display has food models.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "23:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon-Sat 11:00-23:30 (last order 22:00), Sun and holidays 11:00-23:00 (last order 21:30)",
+   "closed": "Not listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC, Rakuten Edy, nanaco, WAON, iD, QUICPay, PayPay",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13288884/ (Tabelog)",
+   "addr": "東京都新宿区歌舞伎町1-6-12 ハナミチTOKYO歌舞伎町 2F",
+   "walk": 5,
+   "sta": "Shinjuku",
+   "lat": 35.693933,
+   "lng": 139.703017,
+   "groupNote": ""
+  },
+  {
+   "id": "times",
+   "en": "COFFEE TIMES",
+   "short": "Coffee Times",
+   "jp": "珈琲 タイムス",
+   "genre": "Kissaten",
+   "tile": "珈琲 タイムス",
+   "group": "Station East & Sanchome",
+   "area": "Ground floor of the Times Building, about 1 minute from the Shinjuku Southeast Exit",
+   "note": "A kissaten with a brick floor, wood-and-leather chairs and chandeliers. The tables are patterned metal. Coffee, iced drinks and sandwiches are on the menu. It takes cash only.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "08:00",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "08:00",
+     "c": "23:30"
+    }
+   ],
+   "txt": "Sun-Thu 8:00-22:00, Fri-Sat 8:00-23:30",
+   "closed": "Open every day (a notice is posted for temporary closures)",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13059046/ (Tabelog)",
+   "addr": "東京都新宿区新宿3-35-11 タイムスビル 1F",
+   "walk": 2,
+   "sta": "Shinjuku",
+   "lat": 35.690229,
+   "lng": 139.702459,
+   "groupNote": ""
+  },
+  {
+   "id": "asc",
+   "en": "ALL SEASONS COFFEE SHINJUKU-SANCHOME",
+   "short": "All Seasons Coffee",
+   "jp": "ALL SEASONS COFFEE（オールシーズンズコーヒー）新宿三丁目店",
+   "genre": "Coffee stand and pastries",
+   "tile": "ALL SEASONS COFFEE",
+   "group": "Station East & Sanchome",
+   "area": "Ground floor of the Kotobuki Building, about 3 minutes from Shinjuku-sanchome Exit C8",
+   "note": "A small coffee shop with a counter and high stools. The menu lists hand-drip coffee, cold brew, lattes and pastries, and coffee beans are sold. Check the shop's Instagram for temporary changes to hours.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 9:00-19:00 (last order 18:30)",
+   "closed": "Not listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC, iD, QUICPay, PayPay",
+   "src": "http://allseasonscoffee.jp/ (official) / https://tabelog.com/tokyo/A1304/A130401/13187981/",
+   "addr": "東京都新宿区新宿2-7-7 寿ビル 1F",
+   "walk": 3,
+   "sta": "Shinjuku-sanchome",
+   "lat": 35.689805,
+   "lng": 139.707929,
+   "groupNote": ""
+  },
+  {
+   "id": "eagle",
+   "en": "SUNTORY LOUNGE EAGLE",
+   "short": "Eagle",
+   "jp": "サントリーラウンジ イーグル",
+   "genre": "Whisky lounge",
+   "tile": "イーグル",
+   "group": "Station East & Sanchome",
+   "area": "Basement 1 and 2 of the Sekine Building, behind Studio Alta, red sign at the street",
+   "note": "A basement lounge with a chandelier and a long wooden bar. The red Suntory sign marks the entrance on the street. Whisky is the main drink, and light food is also served.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "23:30"
+    }
+   ],
+   "txt": "Daily 17:00-23:30",
+   "closed": "Irregular. Ask the shop",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), PayPay, d Barai, Rakuten Pay, au PAY",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13000922/ (Tabelog)",
+   "addr": "東京都新宿区新宿3-24-11 セキネビル B1F・B2F",
+   "walk": 2,
+   "sta": "Shinjuku",
+   "lat": 35.692855,
+   "lng": 139.701565,
+   "groupNote": ""
+  },
+  {
+   "id": "tajimaya",
+   "en": "TAJIMAYA COFFEE HONTEN",
+   "short": "Tajimaya Coffee",
+   "jp": "但馬屋珈琲店 本店",
+   "genre": "Kissaten, hand-roasted coffee",
+   "tile": "但馬屋珈琲店 本店",
+   "group": "West Shinjuku",
+   "area": "Corner site at the edge of Omoide Yokocho, near the West Exit",
+   "note": "A kissaten at the corner of Omoide Yokocho. Its official site says the shop was founded in Shinjuku in 1945 and opened here in 1964. The staff make nel-drip coffee and serve it in cups from a large collection.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Daily 10:00-23:00",
+   "closed": "Not listed",
+   "pay": "Cash, Suica/transit IC and QUICPay (no credit cards)",
+   "src": "http://tajimaya-coffeeten.com/ (official, shop history; news dated 2026-11) / https://tabelog.com/tokyo/A1304/A130401/13000747/",
+   "addr": "東京都新宿区西新宿1-2-6 1F・2F",
+   "walk": 3,
+   "sta": "Shinjuku",
+   "lat": 35.692681,
+   "lng": 139.69972,
+   "groupNote": ""
+  },
+  {
+   "id": "peak",
+   "en": "PEAK LOUNGE & BAR, PARK HYATT TOKYO",
+   "short": "Peak Lounge",
+   "jp": "ピーク・ラウンジ（パークハイアット東京 41F）",
+   "genre": "Hotel lounge and bar",
+   "tile": "ピーク・ラウンジ",
+   "group": "West Shinjuku",
+   "area": "41F of Park Hyatt Tokyo, about 8 minutes from Tochomae Station",
+   "note": "A lounge and bar on the 41st floor of the hotel, with tall windows. The lounge serves drinks and food from noon, and the bar opens in the evening. Prices are high for a drink, and the Tabelog budget band is 10,000 to 14,999 yen.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "12:00",
+     "c": "23:30"
+    }
+   ],
+   "txt": "Lounge 12:00-22:00 (last order), bar 17:00-23:30 (drinks last order)",
+   "closed": "Not listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners, UnionPay), Suica/transit IC, iD, QUICPay, PayPay, Alipay, WeChat Pay",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13004207/ (Tabelog, hours updated 2026/06)",
+   "addr": "東京都新宿区西新宿3-7-1-2 パークハイアット東京 41F",
+   "walk": 8,
+   "sta": "Tochomae",
+   "lat": 35.686121,
+   "lng": 139.690414,
+   "groupNote": ""
+  },
+  {
+   "id": "jones",
+   "en": "THE JONES CAFE BAR",
+   "short": "The Jones",
+   "jp": "The Jones Cafe Bar（キンプトン新宿東京 1F）",
+   "genre": "Hotel cafe and wine bar",
+   "tile": "The Jones Cafe Bar",
+   "group": "West Shinjuku",
+   "area": "Ground floor of Kimpton Shinjuku Tokyo, about 10 minutes from the JR South Exit",
+   "note": "A cafe and wine bar on the ground floor of the hotel, with a counter and sofa seats. It serves coffee, soft drinks and alcohol, and breakfast starts at 8:00. It stays open to 22:00.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 7:00-22:00 (food from 8:00, last order 21:00)",
+   "closed": "Open every day",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC, PayPay",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13251761/ (Tabelog)",
+   "addr": "東京都新宿区西新宿3-4-7 キンプトン新宿東京 1F",
+   "walk": 10,
+   "sta": "Shinjuku",
+   "lat": 35.685493,
+   "lng": 139.692169,
+   "groupNote": ""
+  },
+  {
+   "id": "tokiya",
+   "en": "TOKIYA SHINJUKU ODAKYU HALC",
+   "short": "Tokiya",
+   "jp": "時屋 新宿小田急ハルク店",
+   "genre": "Japanese sweets cafe",
+   "tile": "時屋 新宿小田急ハルク店",
+   "group": "West Shinjuku",
+   "area": "Ground floor of Odakyu Halc, about 2 minutes from the JR West Exit",
+   "note": "A cafe that sells Japanese sweets such as dorayaki and serves them with matcha or coffee. The coffee float is on the menu. Seats are tables and chairs in a plain room.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Daily 11:00-20:00 (last order 19:30)",
+   "closed": "Irregular. Ask the shop",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC, Rakuten Edy, nanaco, WAON, iD, QUICPay",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13006696/ (Tabelog)",
+   "addr": "東京都新宿区西新宿1-5-1 新宿西口ハルク 1F",
+   "walk": 2,
+   "sta": "Shinjuku",
+   "lat": 35.692529,
+   "lng": 139.698283,
+   "groupNote": ""
+  },
+  {
+   "id": "bassett",
+   "en": "PAUL BASSETT SHINJUKU",
+   "short": "Paul Bassett",
+   "jp": "Paul Bassett 新宿",
+   "genre": "Espresso cafe",
+   "tile": "Paul Bassett 新宿",
+   "group": "West Shinjuku",
+   "area": "Basement 1 of Shinjuku Nomura Building, about 4 minutes from Nishi-Shinjuku Station",
+   "note": "An espresso cafe in an office tower basement. It serves espresso drinks and light food, and takeout drinks are accepted. It follows the building's holidays.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "07:30",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "09:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Mon-Fri 7:30-20:00, Sat-Sun and holidays 9:00-20:00 (last order 19:30)",
+   "closed": "Follows the building's holidays",
+   "pay": "Credit cards, Suica/transit IC, Rakuten Edy, nanaco, WAON, iD, QR payments",
+   "src": "https://tabelog.com/tokyo/A1304/A130401/13026041/ (Tabelog)",
+   "addr": "東京都新宿区西新宿1-26-2 新宿野村ビル B1F",
+   "walk": 4,
+   "sta": "Nishi-Shinjuku",
+   "lat": 35.692838,
+   "lng": 139.695113,
+   "groupNote": ""
+  }
+ ]
+}

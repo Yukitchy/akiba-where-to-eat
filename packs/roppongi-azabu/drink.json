@@ -1,0 +1,428 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Roppongi & Azabu",
+ "desc": "9 real cafes, tea rooms and hotel bars around Roppongi, Azabudai Hills and Azabu-juban, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "六本木",
+ "hero": [
+  [
+   "janu-bar",
+   0
+  ],
+  [
+   "ritz-lobby-lounge",
+   0
+  ],
+  [
+   "nanashian",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "ROPPONGI",
+   35.66289,
+   139.73168
+  ],
+  [
+   "AZABU-JUBAN",
+   35.6554,
+   139.7369
+  ],
+  [
+   "ROPPONGI-ITCHOME",
+   35.6644,
+   139.7389
+  ],
+  [
+   "KAMIYACHO",
+   35.6629,
+   139.7453
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.66289,
+    139.73168
+   ],
+   [
+    35.6644,
+    139.7389
+   ],
+   [
+    35.6629,
+    139.7453
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Roppongi & Midtown",
+  "note": "3 places within about 7 minutes on foot of Roppongi Station.",
+  "lg": "1-3 Roppongi & Midtown"
+ },
+ "g2": {
+  "name": "Azabudai Hills & Azabu-juban",
+  "note": "6 places in Azabudai Hills, Azabudai and Azabu-juban, about 1 to 8 minutes from the nearest station.",
+  "lg": "4-9 Azabudai Hills & Azabu-juban"
+ },
+ "hb": [
+  "3 in Roppongi",
+  "6 in Azabudai & Azabu-juban"
+ ],
+ "know": [
+  "Hotel bars have a table or cover charge and may ask for smart casual dress. Check before you go.",
+  "Janu Bar does not admit guests under 20. The legal drinking age in Japan is 20 and some places may ask for ID.",
+  "Several cafes stop serving in the early evening, so check the hours on each card.",
+  "Hours, addresses and payment were checked on official pages (Almond, Janu Tokyo, Nanashian, Pelican Cafe, the Ritz-Carlton booking page) and Tabelog (the rest) on 2026-12-04 and can change. Check the listing on the map before you go. checked on 2026-12-04"
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "almond-roppongi",
+   "en": "ALMOND ROPPONGI",
+   "short": "Almond",
+   "jp": "アマンド 六本木店",
+   "genre": "Cake shop & coffee shop",
+   "tile": "アマンド",
+   "group": "Roppongi & Midtown",
+   "area": "Roppongi crossing, 1F-2F, beside Roppongi Station exit 3",
+   "note": "A cake and coffee shop at the Roppongi crossing. Tabelog lists it as open since 1964 and the company says it was founded in 1946. The cafe is on the second floor, with cakes sold downstairs, and all seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Mon-Sat 10:00-22:00, Sun and holidays 10:00-21:00",
+   "closed": "No closing day listed (the official page says temporary changes go in its News section)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex), Suica/transit IC cards, PayPay",
+   "src": "http://www.roppongi-almond.jp/shop.html (official, checked) / https://tabelog.com/tokyo/A1307/A130701/13012965/",
+   "addr": "東京都港区六本木6-1-26 天城ビル1F・2F",
+   "walk": 1,
+   "sta": "Roppongi",
+   "lat": 35.66296,
+   "lng": 139.73222,
+   "groupNote": ""
+  },
+  {
+   "id": "ritz-lobby-lounge",
+   "en": "THE LOBBY LOUNGE, THE RITZ-CARLTON TOKYO",
+   "short": "Ritz-Carlton Lobby Lounge",
+   "jp": "ザ・ロビーラウンジ ザ・リッツ・カールトン東京",
+   "genre": "Hotel lounge",
+   "tile": "ロビーラウンジ",
+   "group": "Roppongi & Midtown",
+   "area": "45F of the Ritz-Carlton, Tokyo, in Tokyo Midtown (connected to Roppongi Station)",
+   "note": "The lounge of a hotel on the 45th floor of Tokyo Midtown, with floor-to-ceiling windows. The venue says afternoon tea runs 12:00-17:00 and is limited to two hours. Seating-only bookings are not taken for the lounge. Tabelog lists a 16% service charge.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Sun-Thu 11:00-22:00, Fri-Sat 11:00-23:00. Afternoon tea 12:00-17:00",
+   "closed": "Open daily",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners)",
+   "src": "https://www.tablecheck.com/en/shops/ritzcarlton-tokyo-thelobbylounge-bar/reserve (venue booking page, checked) / https://tabelog.com/tokyo/A1307/A130701/13037931/",
+   "addr": "東京都港区赤坂9-7-1 ミッドタウン・タワー45F ザ・リッツ・カールトン東京",
+   "walk": 3,
+   "sta": "Roppongi",
+   "lat": 35.66644,
+   "lng": 139.73144,
+   "groupNote": ""
+  },
+  {
+   "id": "verve-roppongi",
+   "en": "VERVE COFFEE ROASTERS ROPPONGI",
+   "short": "Verve Roppongi",
+   "jp": "ヴァーヴ コーヒー ロースターズ 六本木",
+   "genre": "Specialty coffee",
+   "tile": "ヴァーヴ",
+   "group": "Roppongi & Midtown",
+   "area": "Roppongi 5-chome, a few blocks east of Roppongi Crossing",
+   "note": "A branch of a specialty coffee roaster. Tabelog photos show a window counter with stools, a pour-over bar and latte art in stoneware cups. Tabelog lists hours updated in June 2026.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 7:00-21:00",
+   "closed": "No closing day listed",
+   "pay": "Credit cards, Suica/transit IC cards, PayPay",
+   "src": "https://tabelog.com/tokyo/A1307/A130701/13244766/ (Tabelog only; the Verve site blocked automated access)",
+   "addr": "東京都港区六本木5-16-7",
+   "walk": 7,
+   "sta": "Roppongi",
+   "lat": 35.66148,
+   "lng": 139.73625,
+   "groupNote": ""
+  },
+  {
+   "id": "janu-bar",
+   "en": "JANU BAR",
+   "short": "Janu Bar",
+   "jp": "ジャヌ バー",
+   "genre": "Hotel bar",
+   "tile": "ジャヌ バー",
+   "group": "Azabudai Hills & Azabu-juban",
+   "area": "5F of Janu Tokyo, Azabudai Hills",
+   "note": "The bar of Janu Tokyo, which opened in 2024. The official page says it has a cocktail menu inspired by ten Tokyo districts, plus whisky, wine and classics. A DJ plays on Fridays and Saturdays from 20:00 to 23:00, and guests under 20 are not admitted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Daily 17:00-24:00 (last order food 23:00, drinks 23:30)",
+   "closed": "Open daily; walk-ins welcome",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), Suica/transit IC cards",
+   "src": "https://www.janu.com/janu-tokyo/janu-bar/ (official, checked) / https://tabelog.com/tokyo/A1307/A130701/13294461/",
+   "addr": "東京都港区麻布台1-2-2 ジャヌ東京 5F",
+   "walk": 7,
+   "sta": "Roppongi-itchome",
+   "lat": 35.66226,
+   "lng": 139.74055,
+   "groupNote": ""
+  },
+  {
+   "id": "nanashian",
+   "en": "KISSA NANASHIAN",
+   "short": "Nanashian",
+   "jp": "喫茶 nanashian",
+   "genre": "Tea specialist kissaten",
+   "tile": "nanashian",
+   "group": "Azabudai Hills & Azabu-juban",
+   "area": "Azabudai 3-chome, basement floor; about 1 minute from Azabudai Hills Tower Plaza",
+   "note": "A tea specialist and kissaten. The official site says it is certified by the Japan Tea Association and sells leaves in the shop and online. Tabelog photos show black tea in patterned cups, desserts in glass and a navy-blue room hung with framed pictures.",
+   "hours": [
+    {
+     "d": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Tue-Sat 10:00-22:00 (last order 21:00), Sun 10:00-20:00 (last order 19:00)",
+   "closed": "Mondays (if Monday is a holiday, open and closed the next Tuesday)",
+   "pay": "Credit cards, Suica/transit IC cards, PayPay, Alipay, WeChat Pay",
+   "src": "https://nanashian.co.jp/ (official, checked; December notice confirms normal hours) / https://tabelog.com/tokyo/A1307/A130701/13305324/",
+   "addr": "東京都港区麻布台3-4-14 麻布台マンション B101",
+   "walk": 8,
+   "sta": "Roppongi-itchome",
+   "lat": 35.66033,
+   "lng": 139.73918,
+   "groupNote": ""
+  },
+  {
+   "id": "pelican-cafe-azabudai",
+   "en": "PELICAN CAFE AZABUDAI HILLS",
+   "short": "Pelican Cafe",
+   "jp": "ペリカンカフェ 麻布台ヒルズ店",
+   "genre": "Cafe",
+   "tile": "ペリカンカフェ",
+   "group": "Azabudai Hills & Azabu-juban",
+   "area": "1F of Tower Plaza, Azabudai Hills",
+   "note": "The Azabudai Hills branch of a cafe from the Asakusa bread maker Pan no Pelican. The official page lists a lunch and grand menu from 11:00-17:00 and an aperitivo time from 17:00-19:30. Tabelog photos show toast sandwiches and drip coffee.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "08:30",
+     "c": "19:30"
+    }
+   ],
+   "txt": "Daily 8:30-19:30 (last order); lunch 11:00-17:00, aperitivo 17:00-19:30",
+   "closed": "Irregular. Closed Dec 31-Jan 3 (official notice); Dec 30 close at 18:00",
+   "pay": "Credit cards, Suica/transit IC cards, PayPay, d Barai, Rakuten Pay",
+   "src": "https://azabudai.pelicancafe.jp (official, checked) / https://tabelog.com/tokyo/A1307/A130701/13291683/",
+   "addr": "東京都港区麻布台1-3-1 麻布台ヒルズ 森JPタワー・タワープラザ1F",
+   "walk": 7,
+   "sta": "Roppongi-itchome",
+   "lat": 35.66073,
+   "lng": 139.74037,
+   "groupNote": ""
+  },
+  {
+   "id": "arabica-azabudai",
+   "en": "% ARABICA TOKYO AZABUDAI HILLS 4F",
+   "short": "% Arabica",
+   "jp": "アラビカ東京 麻布台ヒルズ4F店",
+   "genre": "Coffee stand",
+   "tile": "% ARABICA",
+   "group": "Azabudai Hills & Azabu-juban",
+   "area": "4F of Tower Plaza, Azabudai Hills",
+   "note": "A branch of a Kyoto-born coffee brand, on the fourth floor of Azabudai Hills Tower Plaza. The official store list confirms the branch. Tabelog photos show a round bar with the logo and lattes in paper cups.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Daily 11:00-20:00",
+   "closed": "No closing day listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB), Suica/transit IC cards, QR payments",
+   "src": "https://arabica.coffee/locations/ (official store list, branch confirmed; hours not shown) / https://tabelog.com/tokyo/A1307/A130701/13291787/ (hours, Tabelog)",
+   "addr": "東京都港区麻布台1-3-1 麻布台ヒルズ タワープラザ4F",
+   "walk": 7,
+   "sta": "Roppongi-itchome",
+   "lat": 35.66125,
+   "lng": 139.74034,
+   "groupNote": ""
+  },
+  {
+   "id": "hisaya-lounge",
+   "en": "SABO HISAYA LOUNGE AZABU-JUBAN",
+   "short": "Hisaya Lounge",
+   "jp": "茶房 HISAYA LOUNGE 東京麻布十番店",
+   "genre": "Chestnut cafe",
+   "tile": "HISAYA",
+   "group": "Azabudai Hills & Azabu-juban",
+   "area": "Azabu-juban 2-chome; 2F salon above a chestnut shop",
+   "note": "The Tokyo shop of Hisaya, a roasted-chestnut specialist from Kyoto. The official page says the first floor sells sweets, and press coverage describes a second-floor salon serving Mont Blanc, parfaits and green tea.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 11:00-19:00",
+   "closed": "No closing day listed",
+   "pay": "Credit cards, iD, QUICPay, PayPay, Alipay, WeChat Pay",
+   "src": "https://kyo-yakiguri.com/hisaya-kyoto/ (official, address and shop checked; hours not shown) / https://tabelog.com/tokyo/A1307/A130702/13263500/ (hours, Tabelog)",
+   "addr": "東京都港区麻布十番2-4-8",
+   "walk": 3,
+   "sta": "Azabu-juban",
+   "lat": 35.65584,
+   "lng": 139.73485,
+   "groupNote": ""
+  },
+  {
+   "id": "oslo-coffee-azabu-juban",
+   "en": "OSLO COFFEE AZABU-JUBAN",
+   "short": "Oslo Coffee",
+   "jp": "オスロ コーヒー 麻布十番店",
+   "genre": "Cafe",
+   "tile": "オスロコーヒー",
+   "group": "Azabudai Hills & Azabu-juban",
+   "area": "Azabu-juban 2-chome, ground floor near the station",
+   "note": "A coffee shop with a counter for cakes and a blue-and-wood front. The official site describes two specialty coffees and a Nordic-ingredient food menu. Tabelog opened the branch in September 2015.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:30",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 7:30-22:00",
+   "closed": "No closing day listed",
+   "pay": "Credit cards, Suica/transit IC cards, Rakuten Edy, iD, QR payments",
+   "src": "http://www.oslo-coffee.com/shop.html (official, branch address checked; hours not shown) / https://tabelog.com/tokyo/A1307/A130702/13187074/ (hours, Tabelog)",
+   "addr": "東京都港区麻布十番2-1-8 グランドメゾン麻布十番館1F",
+   "walk": 1,
+   "sta": "Azabu-juban",
+   "lat": 35.6554,
+   "lng": 139.73669,
+   "groupNote": ""
+  }
+ ]
+}

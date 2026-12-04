@@ -1,0 +1,444 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Harajuku and Omotesando",
+ "desc": "10 real cafes, tea rooms and coffee roasteries around Omotesando, Minami-Aoyama and Harajuku, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "原宿表参道",
+ "hero": [
+  [
+   "cafe-kitsune-aoyama",
+   0
+  ],
+  [
+   "blue-bottle-aoyama",
+   0
+  ],
+  [
+   "nezucafe",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "OMOTESANDO",
+   35.6653,
+   139.7125
+  ],
+  [
+   "MEIJI-JINGUMAE",
+   35.6702,
+   139.7036
+  ],
+  [
+   "HARAJUKU",
+   35.6702,
+   139.7027
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.6702,
+    139.7027
+   ],
+   [
+    35.6695,
+    139.7032
+   ],
+   [
+    35.6638,
+    139.7011
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Omotesando & Minami-Aoyama",
+  "note": "7 places around Omotesando Station and Aoyama-dori, about 2 to 8 minutes on foot.",
+  "lg": "1-7 Omotesando & Minami-Aoyama"
+ },
+ "g2": {
+  "name": "Harajuku & Cat Street",
+  "note": "3 places towards Harajuku and Meiji-jingumae.",
+  "lg": "8-10 Harajuku & Cat Street"
+ },
+ "hb": [
+  "7 around Omotesando",
+  "3 towards Harajuku"
+ ],
+ "know": [
+  "Many cafes here close in the early evening. Check the closing time on each card.",
+  "NEZUCAFE is open only to people who have bought a museum ticket, and closes on Mondays. Omotesando Chachanoma is open Thursday to Sunday only.",
+  "Payment methods are not listed on most official pages, so the cards say so. Carry some cash and a transit IC card.",
+  "Hours and addresses were checked on official pages on 2026-12-04, except Omotesando Chaya, which uses the shop page on Tabelog. Check again before you go. checked on 2026-12-04"
+ ],
+ "credit": "Shop photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "afm-green-house",
+   "en": "AOYAMA FLOWER MARKET GREEN HOUSE",
+   "short": "Flower Market Tea House",
+   "jp": "青山フラワーマーケット ティーハウス GREEN HOUSE",
+   "genre": "Flower cafe",
+   "tile": "青山フラワーマーケット ティーハウス GREEN HOUSE",
+   "group": "Omotesando & Minami-Aoyama",
+   "area": "Ground floor of Glasseria Aoyama",
+   "note": "A greenhouse-style cafe from a flower shop chain, with plants and flowers throughout the room. The menu includes flower parfaits and tea. Seat reservations are not taken.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "08:30",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Daily 8:30-20:00 (L.O. food 19:00, drink 19:30)",
+   "closed": "Not stated on the official page",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://afm-teahouse.com/aoyama (official) / https://tabelog.com/tokyo/A1306/A130602/13271007/ (photos)",
+   "addr": "東京都港区南青山5-4-41 グラッセリア青山1階",
+   "walk": 6,
+   "sta": "Omotesando",
+   "lat": 35.662231,
+   "lng": 139.714432,
+   "groupNote": ""
+  },
+  {
+   "id": "blue-bottle-aoyama",
+   "en": "BLUE BOTTLE COFFEE AOYAMA CAFE",
+   "short": "Blue Bottle Aoyama",
+   "jp": "ブルーボトルコーヒー 青山カフェ",
+   "genre": "Specialty coffee cafe",
+   "tile": "ブルーボトルコーヒー 青山カフェ",
+   "group": "Omotesando & Minami-Aoyama",
+   "area": "2nd floor of the Masuda Building, a short walk from Omotesando Station",
+   "note": "A Blue Bottle cafe with 62 seats and Wi-Fi, serving drip coffee, espresso drinks and light food. The official page lists menus in Japanese, English, Chinese and Korean.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "08:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 8:00-19:00",
+   "closed": "Not stated on the official page",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://store.bluebottlecoffee.jp/pages/aoyama (official) / https://tabelog.com/tokyo/A1306/A130602/13179495/ (photos)",
+   "addr": "東京都港区南青山3-13-14 増田ビル2F",
+   "walk": 2,
+   "sta": "Omotesando",
+   "lat": 35.665565,
+   "lng": 139.713745,
+   "groupNote": ""
+  },
+  {
+   "id": "cafe-kitsune-aoyama",
+   "en": "CAFE KITSUNE AOYAMA",
+   "short": "Cafe Kitsune",
+   "jp": "カフェ キツネ アオヤマ",
+   "genre": "Fashion-brand cafe",
+   "tile": "カフェ キツネ アオヤマ",
+   "group": "Omotesando & Minami-Aoyama",
+   "area": "Minami-Aoyama, a few minutes east of Omotesando Station",
+   "note": "The cafe of the Paris and Tokyo label Maison Kitsune, with coffee, hot chocolate and seasonal drinks served in fox-logo cups. The Aoyama shop has a terrace and plant-filled interior.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 9:00-19:00",
+   "closed": "Irregular",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://maisonkitsune.com/us/storelocator-cafekitsune-aoyama (official) / https://tabelog.com/tokyo/A1306/A130602/13240776/ (photos)",
+   "addr": "東京都港区南青山3-15-9",
+   "walk": 4,
+   "sta": "Omotesando",
+   "lat": 35.664959,
+   "lng": 139.715393,
+   "groupNote": ""
+  },
+  {
+   "id": "lattest-omotesando",
+   "en": "LATTEST OMOTESANDO ESPRESSO BAR",
+   "short": "Lattest",
+   "jp": "ラテスト 表参道エスプレッソバー",
+   "genre": "Espresso bar",
+   "tile": "ラテスト 表参道エスプレッソバー",
+   "group": "Omotesando & Minami-Aoyama",
+   "area": "Jingumae 3-chome, on a side street near Omotesando",
+   "note": "A small espresso bar with a long wooden counter and a few seats inside. It is known for its iced coffee drinks, and the cafe page of the official site lists the Omotesando shop at 10:00-19:00.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 10:00-19:00",
+   "closed": "Not stated on the official page",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://lattest.jp/cafe.php (official) / https://tabelog.com/tokyo/A1306/A130602/13137443/ (photos)",
+   "addr": "東京都渋谷区神宮前3-5-2",
+   "walk": 6,
+   "sta": "Omotesando",
+   "lat": 35.6689,
+   "lng": 139.712463,
+   "groupNote": ""
+  },
+  {
+   "id": "nezucafe",
+   "en": "NEZUCAFE (NEZU MUSEUM)",
+   "short": "NEZUCAFE",
+   "jp": "NEZUCAFÉ",
+   "genre": "Museum cafe",
+   "tile": "NEZUCAFÉ",
+   "group": "Omotesando & Minami-Aoyama",
+   "area": "Inside Nezu Museum, about 8 minutes from Omotesando Station",
+   "note": "A glass-walled cafe with 43 seats looking onto the museum garden. It is open only to people who have entered the museum, and seats cannot be reserved. Food and drink last orders are earlier than closing time.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "16:30"
+    }
+   ],
+   "txt": "Tue-Sun 10:00-16:30 (L.O. food 15:00, drink 16:00)",
+   "closed": "Mondays (next day if Monday is a holiday), exhibition changeover periods, New Year holidays",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://www.nezu-muse.or.jp/jp/visit/cafe/ (official) / https://tabelog.com/tokyo/A1306/A130602/13098099/ (photos)",
+   "addr": "東京都港区南青山6-5-1",
+   "walk": 9,
+   "sta": "Omotesando",
+   "lat": 35.661983,
+   "lng": 139.717346,
+   "groupNote": ""
+  },
+  {
+   "id": "sakurai-tea",
+   "en": "SAKURAI JAPANESE TEA EXPERIENCE",
+   "short": "Sakurai Tea",
+   "jp": "櫻井焙茶研究所",
+   "genre": "Japanese tea salon",
+   "tile": "櫻井焙茶研究所",
+   "group": "Omotesando & Minami-Aoyama",
+   "area": "5th floor of SPIRAL, near Omotesando Station",
+   "note": "A Japanese tea salon and shop on the 5th floor of SPIRAL, run by a tea company. The official page says the tea room stays open until 23:00 on weekdays (last order 21:30). Reservations are handled through the official site.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Weekdays 11:00-19:00 (tea room until 23:00, L.O. 21:30), Sat, Sun, holidays 11:00-20:00 (L.O. 19:00)",
+   "closed": "Not stated on the official page",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://sakurai-tea.jp/access/ (official) / https://tabelog.com/tokyo/A1306/A130602/13197815/ (photos)",
+   "addr": "東京都港区南青山5-6-23 スパイラル5階",
+   "walk": 3,
+   "sta": "Omotesando",
+   "lat": 35.663567,
+   "lng": 139.711945,
+   "groupNote": ""
+  },
+  {
+   "id": "spiral-cafe",
+   "en": "SPIRAL CAFE AOYAMA",
+   "short": "Spiral Cafe",
+   "jp": "スパイラルカフェ 青山",
+   "genre": "Gallery building cafe",
+   "tile": "スパイラルカフェ 青山",
+   "group": "Omotesando & Minami-Aoyama",
+   "area": "Inside the SPIRAL building on Aoyama-dori",
+   "note": "A large cafe on the ground floor of the SPIRAL cultural complex, with a dark marble interior. It serves pasta, cakes and drinks. Hours can change during events held in the building.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 11:00-21:00 (may change during events)",
+   "closed": "Follows the SPIRAL building holidays",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://www.spiral.co.jp/shoplist/spiral-cafe-aoyama (official) / https://tabelog.com/tokyo/A1306/A130602/13002099/ (photos)",
+   "addr": "東京都港区南青山5-6-23 スパイラル1F",
+   "walk": 3,
+   "sta": "Omotesando",
+   "lat": 35.663567,
+   "lng": 139.711945,
+   "groupNote": ""
+  },
+  {
+   "id": "omotesando-chachanoma",
+   "en": "OMOTESANDO CHACHANOMA",
+   "short": "Chachanoma",
+   "jp": "表参道 茶茶の間",
+   "genre": "Japanese tea room",
+   "tile": "表参道 茶茶の間",
+   "group": "Harajuku & Cat Street",
+   "area": "Jingumae 5-chome, a short walk from Omotesando Station",
+   "note": "A Japanese tea room and tea shop that is open only Thursday to Sunday. The tea room takes last orders at 16:00 and takeaway at 16:30. The official page says some days are closed or shortened, and points to its social media.",
+   "hours": [
+    {
+     "d": [
+      0,
+      4,
+      5,
+      6
+     ],
+     "o": "13:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Thu-Sun: shop 13:00-17:00, tea room L.O. 16:00, takeaway L.O. 16:30",
+   "closed": "Mon-Wed, and some other days (see the official social media)",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://chachanoma.com/ (official) / https://tabelog.com/tokyo/A1306/A130601/13043546/ (photos)",
+   "addr": "東京都渋谷区神宮前5-13-14",
+   "walk": 8,
+   "sta": "Omotesando",
+   "lat": 35.66629,
+   "lng": 139.706909,
+   "groupNote": ""
+  },
+  {
+   "id": "omotesando-chaya",
+   "en": "OMOTESANDO CHAYA",
+   "short": "Omotesando Chaya",
+   "jp": "表参道茶屋",
+   "genre": "Japanese sweets cafe",
+   "tile": "表参道茶屋",
+   "group": "Harajuku & Cat Street",
+   "area": "Basement of a building near Harajuku Station, Jingumae 6-chome",
+   "note": "A Japanese sweets cafe with a table-order buffet style, 40 seats and no smoking. Same-day reservations are not taken, and walk-in seats are available. Reservations are by Tabelog web booking or phone.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 11:00-19:00 (L.O. 18:30)",
+   "closed": "Not stated on the shop page",
+   "pay": "VISA, Mastercard, AMEX, Diners, JCB",
+   "src": "https://omotesandoucyaya.foodre.jp/ (shop page on Tabelog, listed by the shop; no separate official site found) / https://tabelog.com/tokyo/A1306/A130601/13261453/",
+   "addr": "東京都渋谷区神宮前6-3-9 井門ビル B1F",
+   "walk": 5,
+   "sta": "Meiji-jingumae",
+   "lat": 35.668018,
+   "lng": 139.706039,
+   "groupNote": ""
+  },
+  {
+   "id": "the-roastery-nozy",
+   "en": "THE ROASTERY BY NOZY COFFEE",
+   "short": "The Roastery",
+   "jp": "ザ ロースタリー バイ ノージーコーヒー",
+   "genre": "Coffee roastery cafe",
+   "tile": "ザ ロースタリー バイ ノージーコーヒー",
+   "group": "Harajuku & Cat Street",
+   "area": "Jingumae 5-chome, between Harajuku and Shibuya",
+   "note": "A coffee roastery and cafe with an outdoor seating area. The menu includes cold brew coffee and coffee beer. The official page gives Meiji-jingumae Exit 7 as the nearest exit.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 10:00-21:00",
+   "closed": "Not stated on the official page",
+   "pay": "Not listed on the official page. Ask at the shop.",
+   "src": "https://nozy-coffee.jp/shop/ (official) / https://tabelog.com/tokyo/A1303/A130301/13161140/ (photos)",
+   "addr": "東京都渋谷区神宮前5-17-13",
+   "walk": 9,
+   "sta": "Meiji-jingumae",
+   "lat": 35.665409,
+   "lng": 139.705017,
+   "groupNote": ""
+  }
+ ]
+}

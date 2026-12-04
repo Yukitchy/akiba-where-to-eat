@@ -1,0 +1,455 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Hakone",
+ "desc": "10 places to shop in Hakone: yosegi marquetry, kamaboko, black eggs, museum shops in Gora and Sengokuhara, and a station shop in Hakone-Yumoto, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "箱根",
+ "hero": [
+  [
+   "hakone-oam-museum-shop",
+   1
+  ],
+  [
+   "hakone-glass-forest-shop",
+   0
+  ],
+  [
+   "yosegi-uchihara",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "HAKONE-YUMOTO",
+   35.2332,
+   139.1035
+  ],
+  [
+   "CHOKOKU-NO-MORI",
+   35.2464,
+   139.0509
+  ],
+  [
+   "GORA",
+   35.2507,
+   139.0482
+  ],
+  [
+   "KAZAMATSURI",
+   35.2462,
+   139.1295
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.2462,
+    139.1295
+   ],
+   [
+    35.2332,
+    139.1035
+   ],
+   [
+    35.2413,
+    139.0587
+   ],
+   [
+    35.2507,
+    139.0482
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Hakone-Yumoto & Kazamatsuri",
+  "note": "3 places around Hakone-Yumoto Station and one stop before it. Easy to visit on the way in or out.",
+  "lg": "1-3 Hakone-Yumoto & Kazamatsuri"
+ },
+ "g2": {
+  "name": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+  "note": "7 places up the mountain: museum shops, Owakudani, Lake Ashi and Hakone Pass. These are far apart, so plan by bus, ropeway or car.",
+  "lg": "4-10 Gora, Sengokuhara & Lake Ashi"
+ },
+ "hb": [
+  "3 near Hakone-Yumoto",
+  "7 up the mountain"
+ ],
+ "know": [
+  "Hakone is wide. The Yumoto shops are near the train. The others are spread across Gora, Sengokuhara, Owakudani and Lake Ashi, and need a bus, ropeway or car.",
+  "For places in the second group the minutes shown are on foot from the nearest bus stop or shuttle stop. The ride to get there is written under each name.",
+  "Several shops sit inside museums. Pola Museum shop is for museum visitors only, while the Lalique shop can be used without a museum ticket (per each official site).",
+  "Michi-no-Eki Hakone-toge is checked on the Hakone Tourist Association page, not on its own site. Hours were checked on official pages on 2026-12-04 and can change. Check on the day, as Owakudani and mountain roads can close in bad weather.",
+  "checked on 2026-12-04"
+ ],
+ "credit": "Photos: official sites of the Hakone Open-Air Museum, Pola Museum of Art, Hakone Glass Forest Museum, Lalique Museum Hakone, Suzuhiro, Hakone Navi (Kagosei shop photo), Owakudani Kurotamago-kan, Yosegi Uchihara and the Hakone Tourist Association; Wikimedia Commons: Hakone-Yumoto Station (663highland, CC BY 2.5). The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "hakone-no-ichi",
+   "en": "HAKONE NO ICHI",
+   "short": "Hakone no Ichi",
+   "jp": "箱根の市",
+   "genre": "Station souvenir shop",
+   "tile": "HAKONE NO ICHI",
+   "group": "Hakone-Yumoto & Kazamatsuri",
+   "area": "Inside Hakone-Yumoto Station, right after the ticket gates",
+   "note": "A souvenir shop inside Hakone-Yumoto Station, listed by the Hakone Tozan group's own travel site. It sells sweets and gifts from the area. It is the easiest place to buy something just before you take the train.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Daily 9:00–20:00",
+   "closed": "None listed",
+   "src": "https://www.hakonenavi.jp/ourbrand/hakonenoichi/",
+   "addr": "神奈川県足柄下郡箱根町湯本707 箱根湯本駅構内",
+   "walk": 1,
+   "sta": "Hakone-Yumoto",
+   "lat": 35.23319,
+   "lng": 139.10346,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "kagosei-yumoto-mitsuki",
+   "en": "KAGOSEI HAKONE-YUMOTO MITSUKI",
+   "short": "Kagosei Mitsuki",
+   "jp": "小田原 籠清 箱根湯本みつき店",
+   "genre": "Kamaboko (fish cake) shop",
+   "tile": "KAGOSEI",
+   "group": "Hakone-Yumoto & Kazamatsuri",
+   "area": "2 minutes on foot from Hakone-Yumoto Station, linked by a pedestrian deck",
+   "note": "A kamaboko maker's branch with a fry workshop on the 1st floor that sells fish cakes fresh from the fryer. The 2nd floor is a large shop with kamaboko, datemaki, dried fish and local sweets and sake. Closed on Wednesdays.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "o": "09:00",
+     "c": "18:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "09:00",
+     "c": "18:30"
+    }
+   ],
+   "txt": "9:00–18:00 (Sat, Sun and holidays until 18:30)",
+   "closed": "Wednesday",
+   "src": "http://www.kagosei.co.jp/shoplist/07_mitsuki.html",
+   "addr": "神奈川県足柄下郡箱根町湯本702",
+   "walk": 2,
+   "sta": "Hakone-Yumoto",
+   "lat": 35.2329,
+   "lng": 139.103,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "suzuhiro-kamaboko-no-sato",
+   "en": "SUZUHIRO KAMABOKO NO SATO",
+   "short": "Suzuhiro Kamaboko no Sato",
+   "jp": "鈴廣かまぼこの里",
+   "genre": "Kamaboko shops and museum",
+   "tile": "SUZUHIRO",
+   "group": "Hakone-Yumoto & Kazamatsuri",
+   "area": "Kazamatsuri, Odawara. The Hakone Tozan line station is connected to the site, a few stops before Hakone-Yumoto",
+   "note": "A group of shops by Kazamatsuri Station that the official site calls the gateway to Hakone. The main Suzuhiro shop and the Suzunari market sell kamaboko, dried fish, fried fish cakes and local craft goods. There is also a free kamaboko museum on site.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Main shop and market 9:00–18:00; museum 9:00–17:30",
+   "closed": "Jan 1 and inspection days; open all year otherwise",
+   "src": "https://www.kamaboko.com/sato/hours/",
+   "addr": "神奈川県小田原市風祭245",
+   "walk": 1,
+   "sta": "Kazamatsuri",
+   "lat": 35.24591,
+   "lng": 139.12984,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "hakone-oam-museum-shop",
+   "en": "HAKONE OPEN-AIR MUSEUM SHOP",
+   "short": "Open-Air Museum Shop",
+   "jp": "彫刻の森美術館 ミュージアムショップ",
+   "genre": "Museum shop",
+   "tile": "OPEN-AIR MUSEUM",
+   "group": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+   "area": "Inside the Hakone Open-Air Museum, 2 minutes on foot from Chokoku-no-Mori Station",
+   "note": "The museum shop sells original museum goods and Hakone souvenirs. The museum is an outdoor sculpture park, and the official site lists the shop under its restaurants and shops page. The shop hours match the museum's.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Daily 9:00–17:00",
+   "closed": "Open all year",
+   "src": "https://www.hakone-oam.or.jp/restaurantsandshops/",
+   "addr": "神奈川県足柄下郡箱根町二ノ平1121",
+   "walk": 2,
+   "sta": "Chokoku-no-Mori",
+   "lat": 35.24428,
+   "lng": 139.05208,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "pola-museum-shop",
+   "en": "POLA MUSEUM OF ART SHOP",
+   "short": "Pola Museum Shop",
+   "jp": "ポーラ美術館 ミュージアムショップ",
+   "genre": "Museum shop",
+   "tile": "POLA MUSEUM",
+   "group": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+   "area": "Inside Pola Museum of Art in Sengokuhara. Free shuttle bus from Gora Station, about 8 minutes",
+   "note": "The shop carries over 200 original goods from postcards to mugs, plus museum goods themed on famous paintings. The official site says it is for museum visitors only. Hours follow the museum's opening hours.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Daily 9:00–17:00 (museum last entry 16:30)",
+   "closed": "Open all year; short closures for exhibition changes",
+   "src": "https://www.polamuseum.or.jp/shop/museum-shop/",
+   "addr": "神奈川県足柄下郡箱根町仙石原小塚山1285",
+   "walk": 1,
+   "sta": "Gora (free shuttle)",
+   "lat": 35.25665,
+   "lng": 139.0212,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "hakone-glass-forest-shop",
+   "en": "HAKONE GLASS FOREST MUSEUM SHOP",
+   "short": "Glass Forest Shop",
+   "jp": "箱根ガラスの森美術館 ミュージアムショップ",
+   "genre": "Glass museum shop",
+   "tile": "GLASS FOREST",
+   "group": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+   "area": "Inside Hakone Glass Forest Museum in Sengokuhara, on Route 138",
+   "note": "An art-inspired shop around a courtyard, with Venetian glass and about 100,000 glass items from around the world, according to the museum. The museum is closed for 11 days from the day after Coming-of-Age Day in January.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "17:30"
+    }
+   ],
+   "txt": "Daily 10:00–17:30 (last entry 17:00)",
+   "closed": "11 days from the day after Coming-of-Age Day (January)",
+   "src": "https://www.hakone-garasunomori.jp/",
+   "addr": "神奈川県足柄下郡箱根町仙石原940-48",
+   "walk": 1,
+   "sta": "Hakone Glass Forest bus stop",
+   "lat": 35.26618,
+   "lng": 139.01767,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "lalique-museum-shop",
+   "en": "LALIQUE MUSEUM HAKONE SHOP",
+   "short": "Lalique Museum Shop",
+   "jp": "箱根ラリック美術館 ミュージアムショップ",
+   "genre": "Museum shop",
+   "tile": "LALIQUE",
+   "group": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+   "area": "In Sengokuhara. Nearest stops: Sengoku Annaijo-mae, Hakone Sengoku Annaijo and the Lalique Museum stop of the sightseeing loop bus",
+   "note": "The official FAQ says the museum shop and the Orient Express car can be used without buying a museum ticket. The museum shows works by the glass artist René Lalique. Hours below are for the museum, because the shop's own hours are not listed.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "16:00"
+    }
+   ],
+   "txt": "Museum 9:00–16:00 (shop hours not listed separately)",
+   "closed": "11 days from the day after Coming-of-Age Day (January)",
+   "src": "https://www.lalique-museum.com/about_use/",
+   "addr": "神奈川県足柄下郡箱根町仙石原186-1",
+   "walk": 1,
+   "sta": "Lalique Museum bus stop",
+   "lat": 35.27054,
+   "lng": 139.00956,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "owakudani-kurotamago-kan",
+   "en": "OWAKUDANI KUROTAMAGO-KAN",
+   "short": "Kurotamago-kan",
+   "jp": "大涌谷くろたまご館 くろたまSHOP",
+   "genre": "Souvenir shop (black eggs)",
+   "tile": "KUROTAMAGO",
+   "group": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+   "area": "At Owakudani, beside the ropeway station",
+   "note": "The Owakudani shop sells the local black eggs, which are boiled in the hot springs there, and limited goods found only at Owakudani. The official site says black eggs can sell out. Only fast food is served at the on-site cafe at the moment.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "16:30"
+    }
+   ],
+   "txt": "Shop 9:00–16:30; black eggs 9:00–16:40 (varies by season)",
+   "closed": "Not listed",
+   "src": "https://owakudani.com/",
+   "addr": "神奈川県足柄下郡箱根町仙石原1251",
+   "walk": 1,
+   "sta": "Owakudani",
+   "lat": 35.2437,
+   "lng": 139.0198,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "yosegi-uchihara",
+   "en": "YOSEGI UCHIHARA",
+   "short": "Yosegi Uchihara",
+   "jp": "寄木細工 うちはら",
+   "genre": "Yosegi (marquetry) craft shop",
+   "tile": "UCHIHARA",
+   "group": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+   "area": "Right by Hakone-machi Port (Lake Ashi pirate ship stop) and the Hakone-machi bus stop",
+   "note": "A shop for Hakone yosegi, the traditional wood marquetry, with an online shop and a maker page. The official page lists reduced December hours and several closing days. Check the calendar on the official site before you go.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "16:00"
+    }
+   ],
+   "txt": "Dec 2026: 11:00–16:00",
+   "closed": "Dec 2026: every Wed and Thu, plus Dec 28, 29, 31 and Jan 1",
+   "src": "https://yosegi-uchihara.com/",
+   "addr": "神奈川県足柄下郡箱根町箱根165",
+   "walk": 1,
+   "sta": "Hakone-machi",
+   "lat": 35.1895,
+   "lng": 139.0253,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  },
+  {
+   "id": "michi-no-eki-hakone-toge",
+   "en": "MICHI-NO-EKI HAKONE-TOGE",
+   "short": "Michi-no-Eki Hakone-toge",
+   "jp": "道の駅 箱根峠",
+   "genre": "Roadside station shop",
+   "tile": "MICHI-NO-EKI",
+   "group": "Gora, Sengokuhara, Owakudani & Lake Ashi",
+   "area": "On Route 1 at Hakone Pass, above Lake Ashi. Mainly reached by car",
+   "note": "A roadside station on Route 1 with a rest area, shop and light meals such as soba and udon, with a view of Lake Ashi. The restroom and rest corner are open around the clock. Hours below are for the shop.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Shop 9:00–17:00 (cafeteria until 16:00); restroom 24 hours",
+   "closed": "Open all year (hours may change with the weather)",
+   "src": "https://www.hakone.or.jp/501",
+   "addr": "神奈川県足柄下郡箱根町箱根381-22",
+   "walk": 1,
+   "sta": "Hakone-toge (Route 1)",
+   "lat": 35.18663,
+   "lng": 139.01574,
+   "groupNote": "",
+   "pay": "Each shop sets its own payment methods. See the official site."
+  }
+ ]
+}

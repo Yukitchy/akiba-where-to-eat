@@ -1,0 +1,520 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Shibuya",
+ "desc": "11 real cafes, kissaten and bars around Shibuya Station, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "渋谷",
+ "hero": [
+  [
+   "hato",
+   0
+  ],
+  [
+   "meikyoku-lion",
+   0
+  ],
+  [
+   "bellovisto",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "SHIBUYA",
+   35.65902,
+   139.70045
+  ],
+  [
+   "SHINSEN",
+   35.65682,
+   139.69423
+  ],
+  [
+   "OMOTESANDO",
+   35.66522,
+   139.71234
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.654,
+    139.701
+   ],
+   [
+    35.65902,
+    139.70045
+   ],
+   [
+    35.6705,
+    139.704
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Station side and Dogenzaka",
+  "note": "6 places within about 5 minutes on foot of Shibuya Station, around Dogenzaka and the Cerulean Tower.",
+  "lg": "1-6 Station side"
+ },
+ "g2": {
+  "name": "A bit further out",
+  "note": "5 places about 6 to 10 minutes on foot, towards Jinnan, Shoto and Kamiyamacho.",
+  "lg": "7-11 Further out"
+ },
+ "hb": [
+  "6 near the station",
+  "5 a bit further"
+ ],
+ "know": [
+  "Several kissaten here take cash only, and some allow smoking. Check each card.",
+  "Meikyoku Kissa Lion keeps the room silent. No talking, photos or phone use inside.",
+  "Hotel bars and some bars may add a table or service charge.",
+  "The legal drinking age in Japan is 20. Some places may ask for ID.",
+  "Hours, addresses and payment were checked on Tabelog and official pages on 2026-12-04 and can change. Check the listing on the map before you go. (checked on 2026-12-04)"
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. Hotel bar photos include promotional images from the venues. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "hato",
+   "en": "CHATEI HATO",
+   "short": "Chatei Hato",
+   "jp": "茶亭 羽當",
+   "genre": "Kissaten (coffee house)",
+   "group": "Station side and Dogenzaka",
+   "area": "Second floor of the Futaba Building, about 3 minutes on foot from the Shibuya Station east exit",
+   "note": "A kissaten that opened in 1989, with about 50 seats and a counter where cups are chosen from the shelves behind it. Coffee is the main order, with tea and cake. It is non-smoking inside, with a smoking room by the entrance.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Every day 11:00-23:00 (last order 22:00)",
+   "closed": "No regular holiday listed",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1303/A130301/13001169/ (Tabelog, edited 2026-02; no official site found)",
+   "addr": "東京都渋谷区渋谷1-15-19 二葉ビル 2F",
+   "walk": 3,
+   "sta": "Shibuya",
+   "lat": 35.660469,
+   "lng": 139.702784,
+   "tile": "茶亭 羽當",
+   "groupNote": ""
+  },
+  {
+   "id": "meikyoku-lion",
+   "en": "MEIKYOKU KISSA LION",
+   "short": "Lion",
+   "jp": "名曲喫茶ライオン",
+   "genre": "Classical music kissaten",
+   "group": "Station side and Dogenzaka",
+   "area": "Hyakkenten, Dogenzaka. About 4 minutes on foot from the Keio Inokashira Line west exit",
+   "note": "A classical music kissaten founded in 1926. Records play through large speakers and the room is kept quiet. The signage says no photos inside, no talking and no phone use. It has about 70 seats, all non-smoking.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "13:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Every day 13:00-20:00",
+   "closed": "Not listed. Check before you go",
+   "pay": "Cash only",
+   "src": "http://lion.main.jp/ (official site; hours not shown on its pages) / https://tabelog.com/tokyo/A1303/A130301/13001723/ (Tabelog, edited 2026-02)",
+   "addr": "東京都渋谷区道玄坂2-19-13",
+   "walk": 5,
+   "sta": "Shibuya",
+   "lat": 35.659271,
+   "lng": 139.696372,
+   "tile": "名曲喫茶ライオン",
+   "groupNote": ""
+  },
+  {
+   "id": "kissa-metro",
+   "en": "KISSA METRO",
+   "short": "Kissa Metro",
+   "jp": "喫茶メトロ",
+   "genre": "Retro kissaten",
+   "group": "Station side and Dogenzaka",
+   "area": "Basement floor of the Dogenzaka Center Building, about 5 minutes on foot from the Hachiko exit",
+   "note": "A basement kissaten that opened in 2025 in a retro Showa style, run by the company behind Udagawa Cafe. It serves coffee with cakes and light food. The cups carry the Metro logo.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "10:30",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "08:30",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon-Fri 10:30-23:00, Sat-Sun and holidays 8:30-23:00 (last order 22:30)",
+   "closed": "Not listed",
+   "pay": "Credit cards, e-money and QR payments accepted",
+   "src": "https://www.udagawacafe.com/metro/ (official, checked) / https://tabelog.com/tokyo/A1303/A130301/13310965/",
+   "addr": "東京都渋谷区道玄坂2-29-8 道玄坂センタービル B1F",
+   "walk": 5,
+   "sta": "Shibuya",
+   "lat": 35.659263,
+   "lng": 139.697967,
+   "tile": "喫茶メトロ",
+   "groupNote": ""
+  },
+  {
+   "id": "mikkeller-tokyo",
+   "en": "MIKKELLER TOKYO",
+   "short": "Mikkeller Tokyo",
+   "jp": "ミッケラー トウキョウ",
+   "genre": "Craft beer bar",
+   "group": "Station side and Dogenzaka",
+   "area": "Ground floor of the Nakamura Building, Dogenzaka. About 5 minutes on foot from the Keio Inokashira Line west exit",
+   "note": "A craft beer bar from the Copenhagen brewery Mikkeller, with a chalkboard list of taps. It has about 40 seats including the counter and high tables. All seats are non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "16:00",
+     "c": "24:00"
+    },
+    {
+     "d": [
+      5
+     ],
+     "o": "16:00",
+     "c": "25:30"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "14:00",
+     "c": "25:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "14:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Mon-Thu 16:00-24:00, Fri 16:00-1:30, Sat 14:00-1:30, Sun 14:00-24:00",
+   "closed": "Not listed",
+   "pay": "Credit cards, transit IC cards (Suica etc.)",
+   "src": "https://tabelog.com/tokyo/A1303/A130301/13208803/ (Tabelog, edited 2026-11)",
+   "addr": "東京都渋谷区道玄坂2-19-11 中村ビル 1F",
+   "walk": 5,
+   "sta": "Shibuya",
+   "lat": 35.659473,
+   "lng": 139.696031,
+   "tile": "ミッケラー トウキョウ",
+   "groupNote": ""
+  },
+  {
+   "id": "bellovisto",
+   "en": "TOWERS BAR BELLOVISTO",
+   "short": "Bellovisto",
+   "jp": "タワーズバー ベロビスト",
+   "genre": "Hotel sky bar",
+   "group": "Station side and Dogenzaka",
+   "area": "40th floor of the Cerulean Tower Tokyu Hotel, about 5 minutes on foot from Shibuya Station",
+   "note": "The bar on the 40th floor of the Cerulean Tower Tokyu Hotel, with windows facing the city and a piano in the room. It serves cocktails, whisky and light food. Weekends open early, from 13:30.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "16:00",
+     "c": "24:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "13:30",
+     "c": "24:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "13:30",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon-Fri 16:00-24:00 (last order 23:30), Sat 13:30-24:00 (23:30), Sun and holidays 13:30-23:00 (22:00)",
+   "closed": "Open every day",
+   "pay": "Credit cards, transit IC cards, PayPay",
+   "src": "https://www.tokyuhotels.co.jp/cerulean-h/restaurant/bellovisto/index.html (official) / https://tabelog.com/tokyo/A1303/A130301/13001906/",
+   "addr": "東京都渋谷区桜丘町26-1 セルリアンタワー東急ホテル 40F",
+   "walk": 5,
+   "sta": "Shibuya",
+   "lat": 35.656418,
+   "lng": 139.699363,
+   "tile": "タワーズバー ベロビスト",
+   "groupNote": ""
+  },
+  {
+   "id": "zabou",
+   "en": "GARDEN LOUNGE ZABOU",
+   "short": "Garden Lounge Zabou",
+   "jp": "ガーデンラウンジ 坐忘",
+   "genre": "Hotel lounge",
+   "group": "Station side and Dogenzaka",
+   "area": "Lobby floor of the Cerulean Tower Tokyu Hotel, about 5 minutes on foot from Shibuya Station",
+   "note": "The lobby-level lounge of the Cerulean Tower Tokyu Hotel, with tall windows onto a small garden. It serves tea, coffee and cake all day. Reservations are taken for afternoon tea only.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Every day 10:00-22:00 (last order 21:30)",
+   "closed": "Open every day",
+   "pay": "Credit cards, transit IC cards, PayPay",
+   "src": "https://www.tokyuhotels.co.jp/cerulean-h/restaurant/zabou/index.html (official) / https://tabelog.com/tokyo/A1303/A130301/13012588/ (Tabelog, check the current menu)",
+   "addr": "東京都渋谷区桜丘町26-1 セルリアンタワー東急ホテル LBF",
+   "walk": 5,
+   "sta": "Shibuya",
+   "lat": 35.656296,
+   "lng": 139.699781,
+   "tile": "ガーデンラウンジ 坐忘",
+   "groupNote": ""
+  },
+  {
+   "id": "satella",
+   "en": "KISSA SATELLA",
+   "short": "Kissa Satella",
+   "jp": "喫茶サテラ",
+   "genre": "Kissaten (coffee house)",
+   "group": "A bit further out",
+   "area": "Ground floor of the Aoyama Seven Heights, on a side street between Shibuya and Omotesando",
+   "note": "A small dark-wood kissaten that opened in 2020, with a long counter and a few tables. It serves coffee and latte art drinks. Hours can change, and the shop posts notices on Instagram.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Every day 10:00-22:00 (last order 21:30)",
+   "closed": "Irregular holidays",
+   "pay": "Credit cards, transit IC cards, QR payments",
+   "src": "https://satella.coffee/ (official, no hours on the page) / https://tabelog.com/tokyo/A1303/A130301/13253683/",
+   "addr": "東京都渋谷区渋谷1-7-5 青山セブンハイツ 1F",
+   "walk": 6,
+   "sta": "Shibuya",
+   "lat": 35.660679,
+   "lng": 139.70632,
+   "tile": "喫茶サテラ",
+   "groupNote": ""
+  },
+  {
+   "id": "streamer-shibuya",
+   "en": "STREAMER COFFEE COMPANY SHIBUYA",
+   "short": "Streamer Coffee",
+   "jp": "ストリーマー コーヒーカンパニー 渋谷",
+   "genre": "Specialty coffee",
+   "group": "A bit further out",
+   "area": "Near the Shibuya Station east side, with a few seats outside. About 7 minutes on foot",
+   "note": "The Shibuya shop of a Tokyo coffee company known for latte art. It has about 56 seats including a counter and a terrace. Pets are welcome.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "08:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Every day 8:00-20:00",
+   "closed": "Irregular holidays",
+   "pay": "Credit cards, transit IC cards, PayPay",
+   "src": "https://streamer.coffee/store/shibuya/ (official) / https://tabelog.com/tokyo/A1303/A130301/13109635/ (hours from Tabelog)",
+   "addr": "東京都渋谷区渋谷1-20-28 宮川ビル 1F",
+   "walk": 7,
+   "sta": "Shibuya",
+   "lat": 35.663463,
+   "lng": 139.703939,
+   "tile": "ストリーマー コーヒーカンパニー 渋谷",
+   "groupNote": ""
+  },
+  {
+   "id": "sg-club",
+   "en": "THE SG CLUB",
+   "short": "The SG Club",
+   "jp": "ザ・エスジー・クラブ",
+   "genre": "Cocktail bar",
+   "group": "A bit further out",
+   "area": "Jinnan, about 8 minutes on foot from Shibuya Station. Separate bars on the ground floor and basement",
+   "note": "A cocktail bar in Jinnan with a ground-floor bar called Guzzle and a basement bar called Sip. The upper floors are members-only or by reservation. Check before going for the New Year holidays.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "18:00",
+     "c": "25:00"
+    }
+   ],
+   "txt": "Guzzle and Sip 18:00-1:00. The 2nd floor is members-only and the 3rd floor is by reservation",
+   "closed": "4th Monday of the month",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners)",
+   "src": "https://tabelog.com/tokyo/A1303/A130301/13222869/ (Tabelog, edited 2026-09; the shop posts holiday notices on Instagram)",
+   "addr": "東京都渋谷区神南1-7-8",
+   "walk": 8,
+   "sta": "Shibuya",
+   "lat": 35.664251,
+   "lng": 139.69924,
+   "tile": "ザ・エスジー・クラブ",
+   "groupNote": ""
+  },
+  {
+   "id": "charmant",
+   "en": "CHARMANT HONTEN",
+   "short": "Charmant",
+   "jp": "シャルマン 本店",
+   "genre": "Siphon coffee kissaten",
+   "group": "A bit further out",
+   "area": "Shoto, a quiet residential area about 8 minutes on foot from Shibuya Station",
+   "note": "A siphon coffee kissaten in Shoto with a coffee mill and bean display at the back of the room. It also serves sandwiches. There is a smoking section, so check the seat when you go in.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Every day 11:00-19:00",
+   "closed": "Not listed. Check before you go",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1303/A130301/13086674/ (Tabelog; no official site found)",
+   "addr": "東京都渋谷区松濤1-29-3",
+   "walk": 8,
+   "sta": "Shibuya",
+   "lat": 35.659944,
+   "lng": 139.695043,
+   "tile": "シャルマン 本店",
+   "groupNote": ""
+  },
+  {
+   "id": "swing",
+   "en": "SHIBUYA SWING",
+   "short": "Shibuya Swing",
+   "jp": "渋谷 Swing",
+   "genre": "Jazz kissaten",
+   "group": "A bit further out",
+   "area": "4B of the Villa Metropolis, Kamiyamacho. About 10 minutes on foot from Shinsen Station",
+   "note": "A small jazz kissaten of 16 seats that plays records from before hard bop to easy listening. It serves coffee and drinks. All seats allow smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      5,
+      6
+     ],
+     "o": "12:00",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Mon-Wed, Fri-Sat 12:00-23:00, Sun and holidays 11:00-20:00",
+   "closed": "Thursdays, and the 2nd, 4th and 5th Sundays",
+   "pay": "Amex only",
+   "src": "http://www.shibuya-swing.com/ (official) / https://tabelog.com/tokyo/A1303/A130301/13184706/",
+   "addr": "東京都渋谷区神山町16-4 ヴィラメトロポリス 4B",
+   "walk": 10,
+   "sta": "Shinsen",
+   "lat": 35.6632,
+   "lng": 139.694117,
+   "tile": "渋谷 Swing",
+   "groupNote": ""
+  }
+ ]
+}

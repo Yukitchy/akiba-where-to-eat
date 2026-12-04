@@ -1,0 +1,454 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Yanaka and Ueno",
+ "desc": "10 real places to shop around Ueno and Yanaka: a department store, a discount store, Ameyoko sweets, museum shops, an old paper shop and small craft and candy shops in Yanaka, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "谷中上野",
+ "hero": [
+  [
+   "matsuzakaya-ueno",
+   0
+  ],
+  [
+   "nikinokashi-bickan",
+   0
+  ],
+  [
+   "isetatsu-yanaka",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "UENO",
+   35.7141,
+   139.7774
+  ],
+  [
+   "OKACHIMACHI",
+   35.7075,
+   139.7746
+  ],
+  [
+   "NIPPORI",
+   35.7281,
+   139.7708
+  ],
+  [
+   "SENDAGI",
+   35.7273,
+   139.7629
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.7075,
+    139.7746
+   ],
+   [
+    35.7141,
+    139.7774
+   ],
+   [
+    35.7281,
+    139.7708
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Ueno",
+  "note": "6 places around Ueno Park, Ameyoko and Okachimachi, within about 10 minutes on foot of the stations.",
+  "lg": "1-6 Ueno"
+ },
+ "g2": {
+  "name": "Yanaka",
+  "note": "4 places near Yanaka Ginza and Sansaki-zaka, about 5 minutes on foot from Nippori or Sendagi Station.",
+  "lg": "7-10 Yanaka"
+ },
+ "hb": [
+  "6 around Ueno",
+  "4 in Yanaka"
+ ],
+ "know": [
+  "Ueno has the department store, a discount store, Ameyoko sweets and the museum shops. Yanaka has small old shops, so take cash.",
+  "Museum shops follow the museum hours. Tokyo National Museum is closed on Dec 15 and Dec 26-31, and only the Horyuji Gallery and Kuroda Memorial Hall are open Dec 22-25. The Western Art and Nature and Science museums are closed Dec 28 to Jan 1.",
+  "Yanaka Ginza itself is not listed because each shop there sets its own hours. Goto no Ame, Midoriya and Amehiko hours come from the street association's shop list. Many small shops also close on irregular days, so check before a long walk. Isetatsu hours come from travel guides, not its own site.",
+  "Photos of the three museum shops and Matsuzakaya show the building outside, not the shop. Takeya's photo is also an exterior. Walking times for Yanaka and Nikinokashi are estimates from the map.",
+  "Hours, addresses and notes were checked on official pages; checked on 2026-12-04 and can change. Check the listing on the map before you go."
+ ],
+ "credit": "Photos: Wikimedia Commons: Matsuzakaya Ueno (Yosei-shoshi, CC0), Tokyo National Museum (Wiiii, CC BY-SA 3.0), National Museum of Nature and Science (CC BY 4.0). Official sites: Nikinokashi, Takeya, Yanaka Ginza shopping street association, Isetatsu, National Museum of Western Art. The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "matsuzakaya-ueno",
+   "en": "MATSUZAKAYA UENO",
+   "short": "Matsuzakaya Ueno",
+   "jp": "松坂屋上野店",
+   "genre": "Department store",
+   "tile": "松坂屋",
+   "group": "Ueno",
+   "area": "Ueno-Hirokoji, 2 minutes on foot from JR Okachimachi Station",
+   "note": "A department store in Ueno-Hirokoji with food and daily goods on the basement and first floors. The official page lists a tax-free counter on the mezzanine floor. Open every day on the hours page, and a good rainy-day stop between Ueno and Okachimachi. The photo shows the building exterior, not the shop inside.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "B1F–1F 10:00–20:00; 2F 10:00–19:00; 3F–8F 10:00–18:30 (tax-free counter 10:00–20:00; some shops differ)",
+   "closed": "No regular closing day listed on the hours page",
+   "pay": "Not stated on the hours page. Ask at the store.",
+   "src": "https://www.matsuzakaya.co.jp/ueno/hours.html",
+   "addr": "東京都台東区上野3丁目29番5号",
+   "walk": 2,
+   "sta": "Okachimachi",
+   "lat": 35.7079,
+   "lng": 139.7728,
+   "groupNote": ""
+  },
+  {
+   "id": "tnm-museum-shop",
+   "en": "TOKYO NATIONAL MUSEUM SHOP",
+   "short": "Tokyo National Museum Shop",
+   "jp": "東京国立博物館 ミュージアムショップ",
+   "genre": "Museum shop",
+   "tile": "トーハク",
+   "group": "Ueno",
+   "area": "Honkan 1F, Toyokan 1F and Main Gate Plaza inside the museum grounds",
+   "note": "Museum shops in the Tokyo National Museum with art, archaeology and history books (about 4,500 titles), exhibition catalogs, postcards, stationery and goods based on the collection. Shop hours follow the museum; the Main Gate Plaza shop closes at 17:00 even on late-opening days. The photo shows the building exterior, not the shop inside.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "o": "09:30",
+     "c": "17:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "09:30",
+     "c": "20:00"
+    }
+   ],
+   "txt": "9:30–17:00; Fri and Sat 9:30–20:00 (Main Gate Plaza shop until 17:00)",
+   "closed": "Mondays; Dec 15; Dec 26–31 (see know note)",
+   "pay": "Not stated on the page. Ask at the store.",
+   "src": "https://www.tnm.jp/modules/r_free_page/index.php?id=125",
+   "addr": "東京都台東区上野公園13-9 東京国立博物館内",
+   "walk": 10,
+   "sta": "Ueno",
+   "lat": 35.71895,
+   "lng": 139.7764,
+   "groupNote": ""
+  },
+  {
+   "id": "nmwa-museum-shop",
+   "en": "NATIONAL MUSEUM OF WESTERN ART SHOP",
+   "short": "NMWA Museum Shop",
+   "jp": "国立西洋美術館 ミュージアムショップ",
+   "genre": "Museum shop",
+   "tile": "西美",
+   "group": "Ueno",
+   "area": "Inside the National Museum of Western Art, Ueno Park; no museum ticket needed",
+   "note": "A museum shop with goods based on the collection, including Monet's Water Lilies, the collection catalog, past exhibition catalogs and about 2,000 book titles. The official page says you can enter the shop without a museum ticket. Suica and credit cards are accepted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "o": "09:30",
+     "c": "17:30"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "09:30",
+     "c": "20:00"
+    }
+   ],
+   "txt": "9:30–17:30; Fri and Sat 9:30–20:00",
+   "closed": "Mondays (next weekday if a holiday); Dec 28–Jan 1",
+   "pay": "Suica e-money and credit cards",
+   "src": "https://www.nmwa.go.jp/jp/shop-eat/",
+   "addr": "東京都台東区上野公園7-7",
+   "walk": 1,
+   "sta": "Ueno",
+   "lat": 35.71545,
+   "lng": 139.7762,
+   "groupNote": ""
+  },
+  {
+   "id": "kahaku-museum-shop",
+   "en": "NATIONAL MUSEUM OF NATURE AND SCIENCE SHOP",
+   "short": "Nature and Science Museum Shop",
+   "jp": "国立科学博物館 ミュージアムショップ",
+   "genre": "Museum shop",
+   "tile": "科博",
+   "group": "Ueno",
+   "area": "Japan Gallery basement 1F, 5 minutes on foot from JR Ueno Station Park Exit",
+   "note": "A museum shop on the first basement floor of the Japan Gallery with science books, teaching materials and gifts. You can use the shop alone: ask for a shop ticket (valid 30 minutes) at the General Information Desk. The site notes longer hours in summer and Golden Week. The photo shows the building exterior, not the shop inside.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:30",
+     "c": "17:00"
+    }
+   ],
+   "txt": "From 9:30 until the museum closes (museum 9:00–17:00)",
+   "closed": "Mondays (Tuesday if Sunday or Monday is a holiday); Dec 28–Jan 1",
+   "pay": "Not stated on the page. Ask at the store.",
+   "src": "https://www.kahaku.go.jp/riyou/kannai-guide/shop.html",
+   "addr": "東京都台東区上野7-20 国立科学博物館 日本館地下1階",
+   "walk": 5,
+   "sta": "Ueno",
+   "lat": 35.7162,
+   "lng": 139.7768,
+   "groupNote": ""
+  },
+  {
+   "id": "nikinokashi-bickan",
+   "en": "NIKINOKASHI BIC-KAN",
+   "short": "Nikinokashi Bic-kan",
+   "jp": "二木の菓子 ビック館",
+   "genre": "Candy and snack shop",
+   "tile": "二木の菓子",
+   "group": "Ueno",
+   "area": "Ameyoko street, Ueno 4-chome; tax-free shop per the official page",
+   "note": "A large Ameyoko shop for candy, old-style sweets, rice crackers, nuts, imported sweets and snacks, plus some food items. The official page lists it as tax-free and says nationwide shipping is available for a fee.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "10:00-20:00 (normal hours since Aug 1, 2023; year-end hours differ)",
+   "closed": "Not listed on the official page",
+   "pay": "PayPay is accepted at Nikinokashi stores per the official site; other methods not checked.",
+   "src": "http://www.nikinokashi.co.jp/shoplist/bickan/",
+   "addr": "東京都台東区上野4-6-1",
+   "walk": 5,
+   "sta": "Okachimachi",
+   "lat": 35.7085,
+   "lng": 139.7743,
+   "groupNote": ""
+  },
+  {
+   "id": "takeya-okachimachi",
+   "en": "TAKEYA 1",
+   "short": "Takeya Okachimachi",
+   "jp": "多慶屋 御徒町本店",
+   "genre": "Discount store",
+   "tile": "多慶屋",
+   "group": "Ueno",
+   "area": "Showa-dori side, 2-3 minutes on foot from JR Okachimachi Station North Exit",
+   "note": "A multi-floor discount store near Okachimachi. The official FAQ says TAKEYA 1 has no regular closing day, and that its basement floors hold a Summit supermarket and the 4th floor a DAISO. The official site also has a page for foreign customers. The photo shows the building exterior, not the shop inside.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "TAKEYA 1 floors 1F-3F 9:00-23:00; Summit B1-B2 9:00-23:00; DAISO 4F 9:00-21:00; TAKEYA 3 10:00-19:00",
+   "closed": "No regular closing day (New Year and temporary closures are announced in store and on the site)",
+   "pay": "Not stated on the FAQ. Ask at the store.",
+   "src": "https://www.takeya.co.jp/shop/faq/",
+   "addr": "東京都台東区台東4-12-1",
+   "walk": 3,
+   "sta": "Okachimachi",
+   "lat": 35.7068,
+   "lng": 139.7769,
+   "groupNote": ""
+  },
+  {
+   "id": "isetatsu-yanaka",
+   "en": "ISETATSU YANAKA MAIN STORE",
+   "short": "Isetatsu Yanaka",
+   "jp": "菊寿堂いせ辰 谷中本店",
+   "genre": "Chiyogami paper shop",
+   "tile": "いせ辰",
+   "group": "Yanaka",
+   "area": "Sansaki-zaka, Yanaka; 5 minutes on foot from Sendagi Station Dangozaka exit",
+   "note": "A paper shop founded in 1864 that sells Edo chiyogami (woodblock-printed patterned paper), toy prints and Japanese stationery. The official page lists it as open every day. Good for small paper gifts that fit in a suitcase.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "10:00–18:00 (hours from rurubu and serai.jp; the official site lists only the closing day)",
+   "closed": "Open every day of the year (official)",
+   "pay": "Not stated. Ask at the store.",
+   "src": "https://www.isetatsu.com/",
+   "addr": "東京都台東区谷中2-18-9",
+   "walk": 5,
+   "sta": "Sendagi",
+   "lat": 35.72725,
+   "lng": 139.76585,
+   "groupNote": ""
+  },
+  {
+   "id": "goto-no-ame",
+   "en": "GOTO NO AME",
+   "short": "Goto no Ame",
+   "jp": "後藤の飴",
+   "genre": "Candy shop",
+   "tile": "後藤の飴",
+   "group": "Yanaka",
+   "area": "Yanaka Ginza, Nippori side",
+   "note": "A homemade candy shop founded in 1922. The official page lists ginger, honey, matcha and yuzu candy, plus old-style sweets such as karinto and rice crackers. Karinto and fried mochi arrive on weekends.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "18:00"
+    }
+   ],
+   "txt": "10:30–18:00",
+   "closed": "Wednesdays; temporary closures possible",
+   "pay": "Cash (no cards listed)",
+   "src": "https://yanakaginza.jimdofree.com/谷中ぎんざ店舗一覧/後藤の飴/",
+   "addr": "東京都荒川区西日暮里3-15-1",
+   "walk": 5,
+   "sta": "Nippori",
+   "lat": 35.7283,
+   "lng": 139.7678,
+   "groupNote": ""
+  },
+  {
+   "id": "midoriya-bamboo",
+   "en": "TAKEKOGEI MIDORIYA",
+   "short": "Midoriya Bamboo Craft",
+   "jp": "竹工芸 翠屋",
+   "genre": "Bamboo craft",
+   "tile": "翠屋",
+   "group": "Yanaka",
+   "area": "Yanaka Ginza, Nippori side",
+   "note": "A bamboo craft shop founded in 1908 and run by the third generation. The official page lists flower baskets, chopsticks, coasters and bookmarks, including pieces made of soot bamboo from old thatched roofs. All items are handmade one-offs.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "11:00–18:00",
+   "closed": "Mondays",
+   "pay": "Cash (no cards listed)",
+   "src": "https://yanakaginza.jimdofree.com/谷中ぎんざ店舗一覧/竹工芸翠屋/",
+   "addr": "東京都荒川区西日暮里3-13-3",
+   "walk": 5,
+   "sta": "Nippori",
+   "lat": 35.72815,
+   "lng": 139.7677,
+   "groupNote": ""
+  },
+  {
+   "id": "edo-mingei-amehiko",
+   "en": "EDO MINGEI AMEHIKO",
+   "short": "Edo Mingei Amehiko",
+   "jp": "江戸民芸 雨彦",
+   "genre": "Folk crafts and toys",
+   "tile": "雨彦",
+   "group": "Yanaka",
+   "area": "Yanaka Ginza",
+   "note": "A folk craft shop with crafts, traditional toys, karuta cards and good-luck charms. The official page lists seasonal items such as hina dolls, wind chimes and New Year decorations. Credit cards are not accepted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "10:00–18:00",
+   "closed": "Tuesdays",
+   "pay": "Cash only",
+   "src": "https://yanakaginza.com/谷中ぎんざ店舗一覧/雨彦/",
+   "addr": "東京都台東区谷中3-11-14",
+   "walk": 5,
+   "sta": "Nippori",
+   "lat": 35.7278,
+   "lng": 139.7685,
+   "groupNote": ""
+  }
+ ]
+}

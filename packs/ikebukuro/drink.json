@@ -1,0 +1,472 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Ikebukuro",
+ "desc": "10 real cafes, kissaten, bars and one tea room around Ikebukuro Station, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "池袋",
+ "hero": [
+  [
+   "fukuro",
+   0
+  ],
+  [
+   "momobukuro",
+   0
+  ],
+  [
+   "mermaid",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "IKEBUKURO",
+   35.72976,
+   139.71094
+  ],
+  [
+   "HIGASHI-IKEBUKURO",
+   35.72837,
+   139.71569
+  ],
+  [
+   "KANAME-CHO",
+   35.7336,
+   139.7062
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.7213,
+    139.7066
+   ],
+   [
+    35.72976,
+    139.71094
+   ],
+   [
+    35.7314,
+    139.7285
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "West & North of the station",
+  "note": "6 places within about 5 minutes on foot of Ikebukuro Station, on the west and north sides.",
+  "lg": "1-6 West & North"
+ },
+ "g2": {
+  "name": "East of the station",
+  "note": "4 places on the east side, about 2 to 4 minutes on foot from the station.",
+  "lg": "7-10 East"
+ },
+ "hb": [
+  "6 west and north",
+  "4 east"
+ ],
+ "know": [
+  "Ikebukuro is a large station with many exits. Use the exit named on each card.",
+  "Jiyu Gakuen Myonichikan serves tea only to visitors who buy the tour ticket with tea, and it is closed on Mondays. Check its visiting calendar for the day.",
+  "Several places stay open past midnight. The legal drinking age in Japan is 20, and some places may ask for ID.",
+  "For Hakushaku the official page lists a 7:00 opening, while Tabelog lists 8:00. Check the sign at the door.",
+  "Hours, addresses and payment were checked on official pages or official social accounts where available. Coffee-tei and Kura have no official page we could read, so Tabelog is used. Checked on 2026-12-04."
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "fukuro",
+   "en": "FUKUROSHOSABO",
+   "short": "Fukuroshosabo",
+   "jp": "本と珈琲 梟書茶房",
+   "genre": "Book cafe",
+   "tile": "本と珈琲 梟書茶房",
+   "area": "4th floor of Esola Ikebukuro, a building connected to Ikebukuro Station on the Tokyo Metro Yurakucho Line",
+   "note": "A cafe run by Doutor Coffee on the 4th floor of Esola Ikebukuro, where books are sold in the same space. The Tabelog listing shows a weekday-only lunch from 10:30 to 15:00. The official page says reservations are not accepted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 10:30-22:00 (last order 21:30)",
+   "closed": "Follows the closed days of Esola Ikebukuro",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex), IC cards and QR payments",
+   "src": "https://www.doutor.co.jp/fukuro/ (official) / https://tabelog.com/tokyo/A1305/A130501/13210443/ (Tabelog, payment only)",
+   "addr": "東京都豊島区西池袋1-12-1 Esola池袋 4F",
+   "walk": 3,
+   "sta": "Ikebukuro",
+   "lat": 35.729756,
+   "lng": 139.709703,
+   "group": "West & North of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "hakushaku",
+   "en": "COFFEE SENMONKAN HAKUSHAKU IKEBUKURO KITAGUCHI",
+   "short": "Hakushaku",
+   "jp": "珈琲専門館 伯爵 池袋北口店",
+   "genre": "Retro kissaten",
+   "tile": "珈琲専門館 伯爵 池袋北口店",
+   "area": "2nd floor of Hotel Sun City Ikebukuro, about 1 minute from the north exit of Ikebukuro Station",
+   "note": "A classic coffee shop run by a Tokyo coffee company, with red velvet chairs and a stained glass ceiling in the photos. The official page lists coffee, tea and cream soda. All seats are non-smoking, with a separate smoking booth.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Daily 7:00-23:00 (food last order 22:00, drinks 22:30)",
+   "closed": "No regular closing day",
+   "pay": "Cash, PayPay, LINE Pay and Alipay (no credit cards)",
+   "src": "https://kanou.co.jp/ikebukurokita (official) / https://tabelog.com/tokyo/A1305/A130501/13022885/ (Tabelog, photos; Tabelog lists 8:00 opening, the official page is used here)",
+   "addr": "東京都豊島区西池袋1-29-1 ホテルサンシティ池袋 2F",
+   "walk": 1,
+   "sta": "Ikebukuro",
+   "lat": 35.731763,
+   "lng": 139.711163,
+   "group": "West & North of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "kura",
+   "en": "SUMIBI-YAKI COFFEE KURA",
+   "short": "Kura",
+   "jp": "炭火焼珈琲 蔵",
+   "genre": "Kissaten",
+   "tile": "炭火焼珈琲 蔵",
+   "area": "Near the north and west exits of Ikebukuro Station, about 3 minutes on foot",
+   "note": "A coffee shop that roasts its beans over charcoal. The photos show cups served in blue and white china and coffee dripped by hand at the counter. It is open from morning to late evening.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "23:30"
+    }
+   ],
+   "txt": "Daily 9:00-23:30 (drinks last order 23:00)",
+   "closed": "January 1 and 2 only",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex), IC cards",
+   "src": "https://tabelog.com/tokyo/A1305/A130501/13089625/ (Tabelog; no official site found) / https://www.hotpepper.jp/strJ004660987/ (same hours)",
+   "addr": "東京都豊島区西池袋1-39-1",
+   "walk": 4,
+   "sta": "Ikebukuro",
+   "lat": 35.732719,
+   "lng": 139.709812,
+   "group": "West & North of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "libre",
+   "en": "BAR LIBRE",
+   "short": "Bar Libre",
+   "jp": "Bar LIBRE",
+   "genre": "Cocktail bar",
+   "tile": "Bar LIBRE",
+   "area": "Basement of the Somaya Building, 1 minute on foot from exit 1b of the Metro station",
+   "note": "A bar in the basement of a building near the west side of the station. The official page also advertises a bartender academy run by working bartenders. The photos show a long wooden counter and cocktails.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "25:00"
+    }
+   ],
+   "txt": "Daily 17:00-1:00",
+   "closed": "Year-end holidays only",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), IC cards",
+   "src": "https://www.instagram.com/barlibre_ikebukuro (official SNS: hours) / https://bar-libre.jp/ (official: address) / https://tabelog.com/tokyo/A1305/A130501/13131597/ (Tabelog: closed days and payment)",
+   "addr": "東京都豊島区西池袋3-25-8 相馬屋ビル B1F",
+   "walk": 3,
+   "sta": "Ikebukuro",
+   "lat": 35.730254,
+   "lng": 139.707478,
+   "group": "West & North of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "momobukuro",
+   "en": "YORU PARFAIT MOMOBUKURO",
+   "short": "Momobukuro",
+   "jp": "夜パフェ専門店 モモブクロ",
+   "genre": "Night parfait",
+   "tile": "夜パフェ専門店 モモブクロ",
+   "area": "Basement 1 of the Natori Building, about 3 minutes on foot from Ikebukuro Station",
+   "note": "A parfait shop that opens in the afternoon and evening and stays open until after midnight. The official page links it to the Sapporo habit of eating parfait after drinking. Children under school age may enter until 20:00 and guests under 20 until 22:00.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "17:00",
+     "c": "24:00"
+    },
+    {
+     "d": [
+      5
+     ],
+     "o": "17:00",
+     "c": "25:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "15:00",
+     "c": "25:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "15:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Mon-Thu 17:00-24:00, Fri 17:00-1:00, Sat 15:00-1:00, Sun 15:00-24:00 (last order 30 min before closing)",
+   "closed": "No regular closing day",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners, UnionPay), IC cards",
+   "src": "https://yoru-parfait-gaku.com/parfait/shop-info (official) / https://tabelog.com/tokyo/A1305/A130501/13235689/ (Tabelog, payment and photos)",
+   "addr": "東京都豊島区西池袋1-40-5 名取ビル B1F",
+   "walk": 3,
+   "sta": "Ikebukuro",
+   "lat": 35.732907,
+   "lng": 139.710029,
+   "group": "West & North of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "myonichikan",
+   "en": "JIYU GAKUEN MYONICHIKAN",
+   "short": "Myonichikan",
+   "jp": "自由学園明日館",
+   "genre": "Tea in a heritage building",
+   "tile": "自由学園明日館",
+   "area": "Nishi-Ikebukuro 2-chome, a short walk west of Ikebukuro Station",
+   "note": "A building designated as a National Important Cultural Property, designed by Frank Lloyd Wright. Coffee or tea with baked sweets is served only to visitors who buy the tour ticket with tea (1,000 yen). It is not a regular cafe, so check the visiting calendar for each day.",
+   "hours": [
+    {
+     "d": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      0
+     ],
+     "o": "10:00",
+     "c": "16:00"
+    }
+   ],
+   "txt": "Tue-Sun 10:00-16:00 (last entry 15:30). Days and hours change, see the official calendar",
+   "closed": "Mondays (next day if Monday is a holiday) and year-end holidays",
+   "pay": "Cash only",
+   "src": "https://jiyu.jp/tour/ (official) / https://tabelog.com/tokyo/A1305/A130501/13061399/ (Tabelog, photos)",
+   "addr": "東京都豊島区西池袋2-31-3",
+   "walk": 5,
+   "sta": "Ikebukuro",
+   "lat": 35.726686,
+   "lng": 139.70725,
+   "group": "West & North of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "coffeetei",
+   "en": "COFFEE-TEI",
+   "short": "Coffee-tei",
+   "jp": "皇琲亭",
+   "genre": "Kissaten",
+   "tile": "皇琲亭",
+   "area": "Ground floor of a building east of Ikebukuro Station",
+   "note": "A coffee shop open since 1983 with a wooden front and a sign that reads charcoal-roasted coffee. The photos show coffee served in a stemmed glass on a blue and white saucer. It takes cash only.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "22:30"
+    }
+   ],
+   "txt": "Daily 11:00-22:30 (last order 22:00)",
+   "closed": "No regular closing day listed",
+   "pay": "Cash only",
+   "src": "https://tabelog.com/tokyo/A1305/A130501/13003947/ (Tabelog; official X account @coffeetei could not be read, so Tabelog is the source)",
+   "addr": "東京都豊島区東池袋1-7-2 東駒ビル 1F",
+   "walk": 2,
+   "sta": "Ikebukuro",
+   "lat": 35.731257,
+   "lng": 139.713864,
+   "group": "East of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "camden",
+   "en": "BEER PUB CAMDEN EAST",
+   "short": "Beer Pub Camden",
+   "jp": "ビアパブカムデン 池袋東口店",
+   "genre": "Craft beer pub",
+   "tile": "ビアパブカムデン 池袋東口店",
+   "area": "2nd floor of the same building as Coffee-tei, east of Ikebukuro Station",
+   "note": "A pub with 40 seats. The official page lists 8 craft beers on tap that change weekly, mainly British and American ales, and more than 35 bottled beers. The same building houses Coffee-tei on the ground floor.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "17:00",
+     "c": "24:00"
+    },
+    {
+     "d": [
+      6,
+      0
+     ],
+     "o": "12:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Mon-Fri 17:00-24:00, Sat-Sun 12:00-24:00",
+   "closed": "No regular closing day listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), PayPay",
+   "src": "http://beerpubcamden.com/east/ (official) / https://tabelog.com/tokyo/A1305/A130501/13122469/ (Tabelog, payment and photos)",
+   "addr": "東京都豊島区東池袋1-7-2 東駒ビル 2F",
+   "walk": 4,
+   "sta": "Ikebukuro",
+   "lat": 35.731287,
+   "lng": 139.713819,
+   "group": "East of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "coffeevalley",
+   "en": "COFFEE VALLEY",
+   "short": "Coffee Valley",
+   "jp": "COFFEE VALLEY",
+   "genre": "Specialty coffee",
+   "tile": "COFFEE VALLEY",
+   "area": "Minami-Ikebukuro 2-chome, about 4 minutes on foot from the east exit",
+   "note": "A specialty coffee shop that also sells beans through an online shop. The photos show a three-cup tasting tray and a window counter on the upper floor. Opening hours differ between weekdays and weekends.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "08:00",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      6,
+      0
+     ],
+     "o": "09:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Mon-Fri 8:00-20:00, Sat-Sun and holidays 9:00-20:00",
+   "closed": "No regular closing day listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), IC cards",
+   "src": "https://coffeevalley.jp/ (official) / https://tabelog.com/tokyo/A1305/A130501/13175074/ (Tabelog, payment and photos)",
+   "addr": "東京都豊島区南池袋2-26-3",
+   "walk": 4,
+   "sta": "Ikebukuro",
+   "lat": 35.727694,
+   "lng": 139.713081,
+   "group": "East of the station",
+   "groupNote": ""
+  },
+  {
+   "id": "mermaid",
+   "en": "MERMAID COFFEE ROASTERS IKEBUKURO",
+   "short": "Mermaid Coffee",
+   "jp": "マーメイドコーヒーロースターズ 池袋本店",
+   "genre": "Coffee roaster cafe",
+   "tile": "マーメイドコーヒーロースターズ 池袋本店",
+   "area": "Higashi-Ikebukuro 1-chome, about 3 to 4 minutes on foot from the east exit",
+   "note": "The main store of a coffee roaster that opened in August 2022 according to Tabelog. The photos show a dark interior with framed pictures and takeaway cups with a mermaid design. The official Instagram account lists 9:00 to 22:00.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 9:00-22:00",
+   "closed": "No regular closing day listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), IC cards (Suica, iD, QUICPay)",
+   "src": "https://www.instagram.com/mermaid_coffee_roasters_ike/ (official SNS: hours) / https://tabelog.com/tokyo/A1305/A130501/13273682/ (Tabelog, address, payment and photos)",
+   "addr": "東京都豊島区東池袋1-23-4",
+   "walk": 4,
+   "sta": "Ikebukuro",
+   "lat": 35.729031,
+   "lng": 139.715452,
+   "group": "East of the station",
+   "groupNote": ""
+  }
+ ]
+}

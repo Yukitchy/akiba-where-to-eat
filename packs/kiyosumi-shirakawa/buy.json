@@ -1,0 +1,332 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Kiyosumi-Shirakawa",
+ "desc": "7 places to shop around Kiyosumi-Shirakawa, Kiba Park and Monzen-Nakacho: tableware, books, honey, Japanese sweets and snacks, and a museum shop, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "清澄白河",
+ "hero": [
+  [
+   "potpurri-kiyosumi",
+   0
+  ],
+  [
+   "nadiff-mot",
+   0
+  ],
+  [
+   "aobado",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "KIYOSUMI-SHIRAKAWA",
+   35.6818,
+   139.7993
+  ],
+  [
+   "MONZEN-NAKACHO",
+   35.67185,
+   139.796
+  ],
+  [
+   "MORISHITA",
+   35.689,
+   139.7968
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.6823,
+    139.7857
+   ],
+   [
+    35.6818,
+    139.7993
+   ],
+   [
+    35.6905,
+    139.815
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Kiyosumi-Shirakawa Station",
+  "note": "5 places within about 7 minutes on foot of Kiyosumi-Shirakawa Station.",
+  "lg": "1-5 Around the station"
+ },
+ "g2": {
+  "name": "Kiba Park & Monzen-Nakacho",
+  "note": "2 places farther out: the museum shop in Kiba Park (about 9 minutes from the station) and a snack shop at Monzen-Nakacho.",
+  "lg": "6-7 Kiba Park & Monzen-Nakacho"
+ },
+ "hb": [
+  "5 near the station",
+  "2 farther out"
+ ],
+ "know": [
+  "Kiyosumi-Shirakawa has few shops. Most are small tableware, book and craft shops, and many are closed on Mondays.",
+  "Several shops close on a different day or have shorter hours in December. Check the shop's own page before you go.",
+  "Walking times for smokebooks and Minatoya are estimates from the map. Tax-free shopping is not confirmed for any shop here. Ask at the counter.",
+  "Hours, addresses and notes were taken from each shop's own site or the museum's site. smokebooks lists open days only, without hours. checked on 2026-12-04; BEE FRIENDSHIP hours are from the Kanjyukuya top page, checked on 2026-12-04"
+ ],
+ "credit": "Photos: official sites of POTPURRI, Aobado, Fukagawa Iseya (Hirano branch), smokebooks, Minatoya and Kanjyukuya (BEE FRIENDSHIP; product photos, not the shop front); Wikimedia Commons: Museum of Contemporary Art Tokyo (Kakidai, CC BY-SA 4.0; Fukumoto, CC BY-SA 4.0). The map is a simple sketch, not to scale. Hours and addresses checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "potpurri-kiyosumi",
+   "en": "POTPURRI KIYOSUMI-SHIRAKAWA",
+   "short": "POTPURRI",
+   "jp": "器と生活雑貨のPOTPURRI 清澄白河店",
+   "genre": "Tableware shop",
+   "tile": "POTPURRI",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Two minutes from Kiyosumi-Shirakawa Station; shop with a green tile front",
+   "note": "A tableware and household goods shop that opened here in 2016. Plates, bowls and cups of its own design sit beside other goods chosen from Japan and abroad. The front is covered in green glazed tiles.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "12:30"
+    },
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "13:30",
+     "c": "19:00"
+    }
+   ],
+   "txt": "11:00–12:30, 13:30–19:00 (closed for lunch 12:30–13:30)",
+   "closed": "Mondays (if Monday is a holiday, closed the next day, Tuesday)",
+   "pay": "Not listed on the official page. Ask at the counter.",
+   "src": "https://shop.potpurri.co.jp/about/pottpurri%E3%80%80%E6%B8%85%E6%BE%84%E7%99%BD%E6%B2%B3/",
+   "addr": "東京都江東区白河2-1-2",
+   "walk": 2,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.681145,
+   "lng": 139.801224,
+   "groupNote": ""
+  },
+  {
+   "id": "aobado",
+   "en": "UTSUWA AOBADO",
+   "short": "Aobado",
+   "jp": "うつわ 青葉堂",
+   "genre": "Japanese tableware",
+   "tile": "AOBADO",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Ground floor of a building on Shirakawa 1-chome, near Kiyosumi-Shirakawa Station",
+   "note": "A small shop that has sold Japanese tableware since 2010. The shelves hold plates, bowls, teacups and sake cups from several pottery regions. Small items such as chopstick rests are also sold.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "18:00"
+    }
+   ],
+   "txt": "10:30–18:00",
+   "closed": "Mondays in December. Also Dec 1 and Dec 31 (closes 17:00), Jan 1. Open again Jan 2",
+   "pay": "Not listed on the shop page. Ask at the counter.",
+   "src": "https://aoba-do.com/",
+   "addr": "東京都江東区白河1-1-1-101",
+   "walk": 2,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.680782,
+   "lng": 139.799088,
+   "groupNote": ""
+  },
+  {
+   "id": "iseya-hirano",
+   "en": "FUKAGAWA ISEYA HIRANO",
+   "short": "Iseya Hirano",
+   "jp": "深川伊勢屋 平野店",
+   "genre": "Japanese sweets",
+   "tile": "ISEYA",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Hirano 1-chome, five minutes on foot from Kiyosumi-Shirakawa Station",
+   "note": "A branch of Fukagawa Iseya, a Japanese sweets maker from the Monzen-Nakacho area. The shop sells wagashi to take away, and the shop front has a banner for mame daifuku.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "9:00–18:00",
+   "closed": "Tuesdays",
+   "pay": "Not listed on the official page. Ask at the counter.",
+   "src": "https://www.iseya.ne.jp/shop",
+   "addr": "東京都江東区平野1-2-1",
+   "walk": 5,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.678387,
+   "lng": 139.798264,
+   "groupNote": ""
+  },
+  {
+   "id": "smokebooks-kiyosumi",
+   "en": "SMOKEBOOKS KIYOSUMI-SHIRAKAWA",
+   "short": "smokebooks",
+   "jp": "smokebooks 清澄白河店",
+   "genre": "Used and new books",
+   "tile": "SMOKEBOOKS",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Miyoshi 3-chome, east of Kiyosumi-Shirakawa Station",
+   "note": "A bookshop for used and new art and design books. The shop front is a row of windows with posters and prints. The shop posts its open days on a monthly calendar on its own website.",
+   "hours": [],
+   "txt": "Open days follow a monthly calendar on the shop website. In December 2026 it shows closed on Mondays and Thursdays, and Dec 28–31",
+   "closed": "Mondays and Thursdays (December 2026 calendar). No opening hours are listed on the site. Check the shop's Instagram",
+   "pay": "Not listed. Ask at the counter.",
+   "src": "https://www.smokebooks.net/about-smokebooks/%E6%9D%B1%E4%BA%AC-%E6%B8%85%E6%BE%84%E7%99%BD%E6%B2%B3%E5%BA%97/",
+   "addr": "東京都江東区三好3-9-6",
+   "walk": 7,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.68119,
+   "lng": 139.804977,
+   "groupNote": ""
+  },
+  {
+   "id": "bee-friendship-kiyosumi",
+   "en": "BEE FRIENDSHIP KIYOSUMI-SHIRAKAWA",
+   "short": "BEE FRIENDSHIP",
+   "jp": "BEEFRIENDSHIP 清澄白河店（完熟屋）",
+   "genre": "Honey shop",
+   "tile": "BEE FRIENDSHIP",
+   "group": "Around Kiyosumi-Shirakawa Station",
+   "area": "Fukagawa Shiryo-dori shopping street, on the way from the Fukagawa Edo Museum to the museum of contemporary art",
+   "note": "A honey shop run by Kanjyukuya, which keeps its own beehives in Ehime. It sells raw honey, honey syrups and MISAKI MEAD (honey wine) made from its own honey. A drink stand in the shop also serves honey gelato and lemonade.",
+   "hours": [
+    {
+     "d": [
+      3,
+      4,
+      5
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:00",
+     "c": "18:30"
+    }
+   ],
+   "txt": "Weekdays 11:00–19:00, weekends and holidays 10:00–18:30 (some days close at 18:00)",
+   "closed": "Mondays and Tuesdays (if Monday or Tuesday is a holiday, closed the next day). Check Instagram or Google Maps for the latest days",
+   "pay": "Not listed on the official page. Ask at the counter.",
+   "src": "https://www.kanjyukuya.com/",
+   "addr": "東京都江東区白河2-2-1",
+   "walk": 2,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.681057,
+   "lng": 139.80159,
+   "groupNote": ""
+  },
+  {
+   "id": "nadiff-mot",
+   "en": "NADIFF CONTEMPORARY (MOT)",
+   "short": "NADiff contemporary",
+   "jp": "ミュージアムショップ NADiff contemporary（東京都現代美術館）",
+   "genre": "Museum shop",
+   "tile": "NADiff",
+   "group": "Kiba Park & Monzen-Nakacho",
+   "area": "Inside the Museum of Contemporary Art Tokyo (MOT), in Kiba Park",
+   "note": "The museum shop of the Museum of Contemporary Art Tokyo. It sells books on contemporary art, exhibition catalogues, MOT original goods and products by artists and designers.",
+   "hours": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "10:00–18:00",
+   "closed": "Museum closing days: Mondays (next weekday if Monday is a holiday), exhibition changeover periods, Dec 28–Jan 1",
+   "pay": "Not listed on the official page. Ask at the counter.",
+   "src": "https://www.mot-art-museum.jp/guide/shop/",
+   "addr": "東京都江東区三好4-1-1（木場公園内）",
+   "walk": 9,
+   "sta": "Kiyosumi-Shirakawa",
+   "lat": 35.679321,
+   "lng": 139.80687,
+   "groupNote": ""
+  },
+  {
+   "id": "minatoya",
+   "en": "MINATOYA",
+   "short": "Minatoya",
+   "jp": "煎餅・豆・菓子処 みなとや",
+   "genre": "Rice crackers and sweets",
+   "tile": "MINATOYA",
+   "group": "Kiba Park & Monzen-Nakacho",
+   "area": "Monzen-Nakacho 2-chome, close to Monzen-Nakacho Station",
+   "note": "A shop for rice crackers (senbei), okaki and bean snacks. The shop front has lanterns for senbei and okaki. Snacks are sold loose and in gift packs, and the shop also takes online orders.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "19:30"
+    }
+   ],
+   "txt": "10:00–19:30",
+   "closed": "Not listed on the official site. Check before you go",
+   "pay": "Not listed on the official page. Ask at the counter.",
+   "src": "https://www.minatoya.biz/",
+   "addr": "東京都江東区門前仲町2-4-9",
+   "walk": 3,
+   "sta": "Monzen-Nakacho",
+   "lat": 35.671963,
+   "lng": 139.796265,
+   "groupNote": ""
+  }
+ ]
+}

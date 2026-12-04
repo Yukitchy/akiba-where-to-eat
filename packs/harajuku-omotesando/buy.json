@@ -1,0 +1,404 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Harajuku and Omotesando",
+ "desc": "9 real places to shop around Harajuku and Omotesando: fashion buildings, character goods, souvenirs and design shops, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "原宿表参道",
+ "hero": [
+  [
+   "laforet-harajuku",
+   0
+  ],
+  [
+   "omotesando-hills",
+   0
+  ],
+  [
+   "kiddy-land-harajuku",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "HARAJUKU",
+   35.67019,
+   139.70268
+  ],
+  [
+   "MEIJI-JINGUMAE",
+   35.66918,
+   139.70541
+  ],
+  [
+   "OMOTESANDO",
+   35.66544,
+   139.71254
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.67019,
+    139.70268
+   ],
+   [
+    35.6652,
+    139.7012
+   ],
+   [
+    35.6585,
+    139.701
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Harajuku and the Omotesando crossing",
+  "note": "4 places within about 3 minutes on foot of Meiji-jingumae Station.",
+  "lg": "1-4 Harajuku"
+ },
+ "g2": {
+  "name": "Omotesando to Aoyama",
+  "note": "5 places along Omotesando street towards Omotesando Station, about 2 to 5 minutes on foot from the station.",
+  "lg": "5-9 Omotesando & Aoyama"
+ },
+ "hb": [
+  "4 near Harajuku",
+  "5 towards Aoyama"
+ ],
+ "know": [
+  "Walking times are estimates from the map. Hours were checked on official pages; shops inside a building can differ.",
+  "Laforet closes at 17:00 on Fri Dec 4 only. Oriental Bazaar is closed on Wednesday and Thursday.",
+  "Tax-free shopping is not confirmed on these cards. Ask at the counter.",
+  "Hours, addresses and notes were checked on official pages on 2026-12-04 and can change. Checked on 2026-12-04."
+ ],
+ "credit": "Photos: Wikimedia Commons: Laforet Harajuku (Kakidai, CC BY-SA 4.0), Omokado (Hiroshi Nakamura & NAP, CC BY-SA 4.0; Rs1421, CC BY-SA 3.0), Harakado (AXL1Kxcp, CC0), Kiddy Land (Syced, CC BY-SA 3.0; Ocdp, CC0), Omotesando Hills (Kakidai, CC BY-SA 3.0; Syced, CC BY-SA 3.0; the atrium photo by Edomura no Tokuzo, CC BY-SA 4.0), GYRE (Shawnkun, public domain), Spiral (Rs1421, CC BY-SA 3.0; Wiiii, CC BY-SA 3.0), Apple Omotesando (Kestrel, CC BY-SA 4.0; Syced, CC BY-SA 3.0); Oriental Bazaar: archive photo on the official site. The map is a simple sketch, not to scale.",
+ "places": [
+  {
+   "id": "laforet-harajuku",
+   "en": "LAFORET HARAJUKU",
+   "short": "Laforet Harajuku",
+   "jp": "ラフォーレ原宿",
+   "genre": "Fashion building",
+   "tile": "Laforet",
+   "group": "Harajuku and the Omotesando crossing",
+   "area": "Meiji-dori at Jingumae crossing, right by Meiji-jingumae Station",
+   "note": "A fashion building of small boutiques for clothing, accessories and fashion goods, plus a few cafes on the second floor. A museum space is on the upper floors. Many shops sell Japanese street-style brands.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "11:00–20:00 (closes at 17:00 on Fri Dec 4)",
+   "closed": "See the official site for holiday closures",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.laforet.ne.jp/access_info/",
+   "addr": "東京都渋谷区神宮前1-11-6",
+   "walk": 1,
+   "sta": "Meiji-jingumae",
+   "lat": 35.66908,
+   "lng": 139.7054,
+   "groupNote": ""
+  },
+  {
+   "id": "tokyu-plaza-omokado",
+   "en": "TOKYU PLAZA OMOTESANDO \"OMOKADO\"",
+   "short": "Omokado",
+   "jp": "東急プラザ表参道「オモカド」",
+   "genre": "Shopping complex",
+   "tile": "Omokado",
+   "group": "Harajuku and the Omotesando crossing",
+   "area": "At the Omotesando and Meiji-dori crossing; entrance from Meiji-jingumae Station exit 5",
+   "note": "A shopping building at the crossing with fashion, lifestyle and service floors from B1F to 5F and a Google Store on the first floor. Cafes and restaurants are on the 5th to 7th floors, including Starbucks and bills.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops B1F–5F 11:00–20:00; Google Store 10:00–20:00",
+   "closed": "Irregular. Closed Jan 1, 2027",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://tokyu-plaza.com/omokado/facility/detail/1",
+   "addr": "東京都渋谷区神宮前4-30-3",
+   "walk": 1,
+   "sta": "Meiji-jingumae",
+   "lat": 35.66877,
+   "lng": 139.70587,
+   "groupNote": ""
+  },
+  {
+   "id": "tokyu-plaza-harakado",
+   "en": "TOKYU PLAZA HARAJUKU \"HARAKADO\"",
+   "short": "Harakado",
+   "jp": "東急プラザ原宿「ハラカド」",
+   "genre": "Shopping complex",
+   "tile": "Harakado",
+   "group": "Harajuku and the Omotesando crossing",
+   "area": "Meiji-dori at the Jingumae crossing, near Meiji-jingumae Station",
+   "note": "A shopping complex across several floors from B1F to 4F, with a public bath called Kosugi-yu Harajuku in the basement and a food hall on the upper floors. Shops mix fashion, goods and small pop-ups. Open later than most nearby shops.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shops B1F–4F 11:00–21:00; food floors 11:00–23:00",
+   "closed": "Jan 1 and irregular days",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://tokyu-plaza.com/harakado/facility/detail/1",
+   "addr": "東京都渋谷区神宮前6-31-21",
+   "walk": 2,
+   "sta": "Meiji-jingumae",
+   "lat": 35.66831,
+   "lng": 139.70469,
+   "groupNote": ""
+  },
+  {
+   "id": "kiddy-land-harajuku",
+   "en": "KIDDY LAND HARAJUKU",
+   "short": "Kiddy Land",
+   "jp": "キデイランド原宿店",
+   "genre": "Character goods store",
+   "tile": "Kiddy Land",
+   "group": "Harajuku and the Omotesando crossing",
+   "area": "On Omotesando street, west of the crossing",
+   "note": "A multi-floor toy and character-goods store on Omotesando street, with stationery and small souvenirs. The official page says the hours may change without notice.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "11:00–20:00 (hours may change; call 03-3409-3431)",
+   "closed": "Not fixed. Check with the store",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.kiddyland.co.jp/harajuku/",
+   "addr": "東京都渋谷区神宮前6-1-9",
+   "walk": 3,
+   "sta": "Meiji-jingumae",
+   "lat": 35.6685,
+   "lng": 139.7037,
+   "groupNote": ""
+  },
+  {
+   "id": "omotesando-hills",
+   "en": "OMOTESANDO HILLS",
+   "short": "Omotesando Hills",
+   "jp": "表参道ヒルズ",
+   "genre": "Shopping complex",
+   "tile": "Hills",
+   "group": "Omotesando to Aoyama",
+   "area": "Along Omotesando street, near Omotesando Station exit A2",
+   "note": "A shopping building along Omotesando street with a long sloping walkway inside the atrium. Fashion, accessories, interior goods and cafes are spread over the floors. In December the shops stay open until 21:00.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Shops and cafes 11:00–21:00 (Dec 1–27); restaurants 11:00–23:00",
+   "closed": "Closed Jan 1, 2027",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.omotesandohills.com/information/opening_hour.html",
+   "addr": "東京都渋谷区神宮前4-12-10",
+   "walk": 2,
+   "sta": "Omotesando",
+   "lat": 35.66721,
+   "lng": 139.7089,
+   "groupNote": ""
+  },
+  {
+   "id": "gyre-omotesando",
+   "en": "GYRE OMOTESANDO",
+   "short": "GYRE",
+   "jp": "GYRE（ジャイル）表参道",
+   "genre": "Fashion and art building",
+   "tile": "GYRE",
+   "group": "Omotesando to Aoyama",
+   "area": "On Omotesando street, in a black angular building",
+   "note": "A fashion and art building with shops, galleries and restaurants. Shop floors open from 11:00 to 20:00. The building is closed on irregular days, which the official site announces under Topics.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops 11:00–20:00; food 11:00–24:00 (some shops differ)",
+   "closed": "Irregular. See the official Topics page",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://gyre-omotesando.com/access/",
+   "addr": "東京都渋谷区神宮前5-10-1",
+   "walk": 5,
+   "sta": "Omotesando",
+   "lat": 35.66741,
+   "lng": 139.70691,
+   "groupNote": ""
+  },
+  {
+   "id": "oriental-bazaar",
+   "en": "ORIENTAL BAZAAR",
+   "short": "Oriental Bazaar",
+   "jp": "オリエンタルバザー",
+   "genre": "Souvenir and antiques shop",
+   "tile": "Oriental",
+   "group": "Omotesando to Aoyama",
+   "area": "One block off Omotesando street, on the Harajuku side of the old store",
+   "note": "A small souvenir shop for Japanese goods, from low-priced items to old pieces. The shop began in 1916 as a used-goods store in Nihombashi and moved to Omotesando in 1951. It reopened in a new, smaller location on July 7, 2023.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "18:30"
+    }
+   ],
+   "txt": "11:00–18:30",
+   "closed": "Wed and Thu",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://orientalbazaar.co.jp/access/",
+   "addr": "東京都渋谷区神宮前5-9-8",
+   "walk": 5,
+   "sta": "Omotesando",
+   "lat": 35.6679,
+   "lng": 139.7066,
+   "groupNote": ""
+  },
+  {
+   "id": "apple-omotesando",
+   "en": "APPLE OMOTESANDO",
+   "short": "Apple Omotesando",
+   "jp": "Apple 表参道",
+   "genre": "Electronics store",
+   "tile": "Apple",
+   "group": "Omotesando to Aoyama",
+   "area": "On Omotesando street, near the Omotesando end",
+   "note": "Apple's Omotesando store has a glass front facing the main street. Hours are listed on the official store page. It is open daily from 10:00 to 21:00 in early December.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "10:00–21:00 (as listed for Dec 4–6)",
+   "closed": "None listed",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.apple.com/jp/retail/omotesando/",
+   "addr": "東京都渋谷区神宮前4-2-13",
+   "walk": 4,
+   "sta": "Omotesando",
+   "lat": 35.66618,
+   "lng": 139.71085,
+   "groupNote": ""
+  },
+  {
+   "id": "spiral-market-aoyama",
+   "en": "SPIRAL MARKET AOYAMA",
+   "short": "Spiral Market",
+   "jp": "Spiral Market 青山（スパイラル2F）",
+   "genre": "Design goods shop",
+   "tile": "Spiral",
+   "group": "Omotesando to Aoyama",
+   "area": "On the 2nd floor of the Spiral building, near Omotesando Station",
+   "note": "A select shop for stationery, tableware, interior goods, bath goods and accessories, with art goods from Japan and abroad. It sits on the 2nd floor of the Spiral building. It follows the building's closing days.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "11:00–19:00",
+   "closed": "Follows the building's closures",
+   "pay": "Each shop sets its own payment methods. Ask at the counter.",
+   "src": "https://www.spiral.co.jp/shoplist/spiral_market",
+   "addr": "東京都港区南青山5-6-23",
+   "walk": 3,
+   "sta": "Omotesando",
+   "lat": 35.66357,
+   "lng": 139.71176,
+   "groupNote": ""
+  }
+ ]
+}

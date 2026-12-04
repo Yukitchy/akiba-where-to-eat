@@ -1,0 +1,493 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Hakone",
+ "desc": "11 real cafes, tea houses, hotel lounges and bars from Hakone-Yumoto to Miyanoshita, the old Tokaido, Lake Ashi and Sengokuhara, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "箱根",
+ "hero": [
+  [
+   "gora-brewery-public-house",
+   1
+  ],
+  [
+   "amasake-chaya",
+   0
+  ],
+  [
+   "fujiya-lounge",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "HAKONE-YUMOTO",
+   35.23245,
+   139.10586
+  ],
+  [
+   "MIYANOSHITA",
+   35.2441,
+   139.0565
+  ],
+  [
+   "GORA",
+   35.2504,
+   139.0491
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.23245,
+    139.10586
+   ],
+   [
+    35.2457,
+    139.0762
+   ],
+   [
+    35.2441,
+    139.0565
+   ],
+   [
+    35.2504,
+    139.0491
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Hakone-Yumoto Station",
+  "note": "4 places within about 10 minutes on foot of Hakone-Yumoto Station.",
+  "lg": "1-4 Hakone-Yumoto"
+ },
+ "g2": {
+  "name": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+  "note": "7 places up the mountain. Walking times are from the nearest station or bus stop. Allow time for the bus.",
+  "lg": "5-11 Up the mountain"
+ },
+ "hb": [
+  "4 near Yumoto",
+  "7 up the mountain"
+ ],
+ "know": [
+  "Hakone is a large area. The Yumoto places are on foot from the station. The others need the Tozan train or a bus, so plan the day by area.",
+  "Hotel bars and lounges may ask for smart casual dress and may add a service charge.",
+  "The legal drinking age in Japan is 20. Some places may ask for ID.",
+  "The Fujiya Hotel closes for a power inspection on Jan 19-21, 2027. Some shops close on a weekday (Poco a Poco: Wed and Thu). Check each card.",
+  "Hours were checked on official sites, or on Tabelog where marked on the card, on 2026-12-04 and can change. checked on 2026-12-04"
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. Photos for Rosage are from before and after its April 2026 change to a flower cafe. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "hakone-cafe",
+   "en": "HAKONE CAFE",
+   "short": "Hakone Cafe",
+   "jp": "箱根カフェ",
+   "genre": "Station cafe",
+   "tile": "箱根カフェ",
+   "group": "Around Hakone-Yumoto Station",
+   "area": "Inside Hakone-Yumoto Station, outside the ticket gates, next to the gates",
+   "note": "A cafe inside the station building. Window sofa seats look out on the Romancecar and Tozan trains arriving, and a large model of a Hakone Tozan tram stands inside. Coffee, tea and baked goods, with new breads each month.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "10:00",
+     "c": "17:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Mon-Fri 10:00-17:00, Sat, Sun and holidays 10:00-19:00",
+   "closed": "No regular closing day (maintenance closures are possible)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex), IC cards. QR payments not accepted",
+   "src": "https://www.hakonenavi.jp/spot/1254 (Hakone Tozan group visitor site, not the shop's own page) / https://tabelog.com/kanagawa/A1410/A141001/14023880/ (Tabelog, updated 2026-03)",
+   "addr": "神奈川県足柄下郡箱根町湯本707 箱根湯本駅構内",
+   "walk": 1,
+   "sta": "Hakone-Yumoto",
+   "lat": 35.2327,
+   "lng": 139.1056,
+   "groupNote": ""
+  },
+  {
+   "id": "miami",
+   "en": "JUNKISSA MIAMI",
+   "short": "Miami",
+   "jp": "純喫茶 マイアミ",
+   "genre": "Old-style kissaten",
+   "tile": "純喫茶 マイアミ",
+   "group": "Around Hakone-Yumoto Station",
+   "area": "A few minutes on foot from Hakone-Yumoto Station, on the shopping street side",
+   "note": "A coffee shop that opened in 1951, with red velvet booth seats and chandeliers. The menu includes coffee, iced drinks and a bright green cream soda. 42 seats, all non-smoking.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Daily 10:00-17:00",
+   "closed": "Not listed (check before you go)",
+   "pay": "Cash and IC cards / QR payments. Credit cards not accepted",
+   "src": "https://tabelog.com/kanagawa/A1410/A141001/14028547/ (Tabelog only; no official page found)",
+   "addr": "神奈川県足柄下郡箱根町湯本702-1",
+   "walk": 3,
+   "sta": "Hakone-Yumoto",
+   "lat": 35.23235,
+   "lng": 139.10293,
+   "groupNote": ""
+  },
+  {
+   "id": "cha-no-chimoto",
+   "en": "CHA NO CHIMOTO",
+   "short": "Cha no Chimoto",
+   "jp": "茶のちもと",
+   "genre": "Japanese sweets cafe",
+   "tile": "茶のちもと",
+   "group": "Around Hakone-Yumoto Station",
+   "area": "On the main street from Hakone-Yumoto Station, run by the Chimoto sweets shop",
+   "note": "A small Japanese cafe run by the Chimoto confectioner, known for Hakone yumochi sweets. It serves matcha, green tea and seasonal wagashi. 12 seats at 4 tables, all non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "10:00",
+     "c": "16:30"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "10:00",
+     "c": "17:30"
+    }
+   ],
+   "txt": "Mon-Fri 10:00-16:30 (last order 16:00), Sat, Sun and holidays 10:00-17:30 (last order 17:00)",
+   "closed": "A few days a year. Closed Dec 16 and Jan 1 (2026-27 notice)",
+   "pay": "Credit cards, IC cards, PayPay and other QR payments",
+   "src": "https://www.hakonenavi.jp/spot/1280 (Hakone Navi) / https://tabelog.com/kanagawa/A1410/A141001/14036099/ (Tabelog, with the shop's own notices)",
+   "addr": "神奈川県足柄下郡箱根町湯本690",
+   "walk": 5,
+   "sta": "Hakone-Yumoto",
+   "lat": 35.23158,
+   "lng": 139.10069,
+   "groupNote": ""
+  },
+  {
+   "id": "gora-brewery-public-house",
+   "en": "GORA BREWERY PUBLIC HOUSE",
+   "short": "Public House",
+   "jp": "GORA BREWERY PUBLIC HOUSE",
+   "genre": "Craft beer taproom",
+   "tile": "GORA BREWERY PUBLIC HOUSE",
+   "group": "Around Hakone-Yumoto Station",
+   "area": "Brewery and restaurant at the gateway to Hakone. Free shuttle bus from Hakone-Yumoto Station",
+   "note": "A brewery with six taps that pour beer brewed on site with Hakone water. Beer flights, pizza and seafood dishes. A shop-only visit is also welcome. There is a garden with picnic tables.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:30",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 11:30-21:00 (last order food 20:00, drinks 20:30)",
+   "closed": "Open daily",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), PayPay, d-payment, Rakuten Pay, au PAY",
+   "src": "http://itoh-dining.co.jp/publichouse (official) / https://tabelog.com/kanagawa/A1410/A141001/14094704/",
+   "addr": "神奈川県足柄下郡箱根町湯本740",
+   "walk": 8,
+   "sta": "Hakone-Yumoto",
+   "lat": 35.23238,
+   "lng": 139.10027,
+   "groupNote": ""
+  },
+  {
+   "id": "fujiya-lounge",
+   "en": "FUJIYA HOTEL LOUNGE",
+   "short": "Fujiya Lounge",
+   "jp": "富士屋ホテル ラウンジ",
+   "genre": "Hotel lounge & tea",
+   "tile": "富士屋ホテル ラウンジ",
+   "group": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+   "area": "Inside the Fujiya Hotel, Miyanoshita",
+   "note": "A lounge that recreates the hotel's old Ocean View Parlor. It serves afternoon tea, apple pie, sandwiches, coffee and tea. 46 seats. Seats are on a 2-hour limit.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:30",
+     "c": "17:30"
+    }
+   ],
+   "txt": "Daily 9:30-17:30 (last order 17:00)",
+   "closed": "Not listed. Closed Jan 19-21, 2027 for power inspection",
+   "pay": "Credit cards, IC cards, QR payments",
+   "src": "https://www.fujiyahotel.jp/meal/lounge/index.html (official) / https://tabelog.com/kanagawa/A1410/A141001/14002376/",
+   "addr": "神奈川県足柄下郡箱根町宮ノ下359 富士屋ホテル",
+   "walk": 7,
+   "sta": "Miyanoshita",
+   "lat": 35.24418,
+   "lng": 139.059,
+   "groupNote": ""
+  },
+  {
+   "id": "bar-victoria",
+   "en": "BAR VICTORIA",
+   "short": "Bar Victoria",
+   "jp": "バー・ヴィクトリア",
+   "genre": "Hotel bar",
+   "tile": "バー・ヴィクトリア",
+   "group": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+   "area": "Inside the Fujiya Hotel, Miyanoshita",
+   "note": "A hotel bar with dark wood and leather chairs that serves spirits from around the world and cocktails. 40 seats, no private rooms, all non-smoking. The hotel suggests smart casual dress.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Daily 17:00-22:00 (last order food 21:00, drinks 21:30)",
+   "closed": "Not listed. Closed Jan 19-21, 2027",
+   "pay": "Credit cards, IC cards, QR payments. 15% service charge",
+   "src": "https://www.fujiyahotel.jp/meal/victoria/index.html (official) / https://tabelog.com/kanagawa/A1410/A141001/14002582/",
+   "addr": "神奈川県足柄下郡箱根町宮ノ下359 富士屋ホテル",
+   "walk": 7,
+   "sta": "Miyanoshita",
+   "lat": 35.24424,
+   "lng": 139.05905,
+   "groupNote": ""
+  },
+  {
+   "id": "fujiya-picot",
+   "en": "PICOT BAKERY & SWEETS",
+   "short": "Picot",
+   "jp": "ベーカリー&スイーツ ピコット",
+   "genre": "Bakery cafe",
+   "tile": "ピコット",
+   "group": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+   "area": "On the Fujiya Hotel grounds, along National Route 1 in Miyanoshita",
+   "note": "The hotel bakery. Its regular items include a curry bread, raisin bread and apple pie. There is an eat-in counter with 16 seats and a limited brunch set until 14:00.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "08:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Daily 8:00-17:00",
+   "closed": "Open daily. Closed Jan 19-21, 2027",
+   "pay": "Credit cards (Visa, JCB), IC cards, QR payments",
+   "src": "https://www.fujiyahotel.jp/meal/picot/index.html (official) / https://tabelog.com/kanagawa/A1410/A141001/14007490/",
+   "addr": "神奈川県足柄下郡箱根町宮ノ下359 富士屋ホテル敷地内",
+   "walk": 6,
+   "sta": "Miyanoshita",
+   "lat": 35.2438,
+   "lng": 139.0596,
+   "groupNote": ""
+  },
+  {
+   "id": "amasake-chaya",
+   "en": "AMASAKE CHAYA",
+   "short": "Amasake Chaya",
+   "jp": "甘酒茶屋",
+   "genre": "Traditional tea house",
+   "tile": "甘酒茶屋",
+   "group": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+   "area": "On the old Tokaido road between Hatajuku and Moto-Hakone, next to the Hakone Old Road museum",
+   "note": "A thatched tea house on the old Tokaido road. It serves amazake (sweet rice drink) and rice cake (chikara-mochi) by an open hearth. Credit cards and IC cards are not accepted.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:00",
+     "c": "17:30"
+    }
+   ],
+   "txt": "Daily 7:00-17:30 (last order 17:00)",
+   "closed": "Open every day (the shop sometimes closes early for events)",
+   "pay": "Cash only",
+   "src": "https://www.amasake-chaya.com/ (official) / https://tabelog.com/kanagawa/A1410/A141001/14001260/",
+   "addr": "神奈川県足柄下郡箱根町畑宿二子山395-28",
+   "walk": 1,
+   "sta": "Amasake-chaya bus stop",
+   "lat": 35.20224,
+   "lng": 139.04878,
+   "groupNote": ""
+  },
+  {
+   "id": "lounge-yamaboshi",
+   "en": "LOUNGE YAMABOSHI",
+   "short": "Yamaboshi",
+   "jp": "ラウンジ やまぼうし",
+   "genre": "Hotel cafe lounge",
+   "tile": "ラウンジ やまぼうし",
+   "group": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+   "area": "Lobby floor of The Prince Hakone Lake Ashinoko, on the lake shore at Hakone-en",
+   "note": "A hotel lounge with a fireplace. It serves coffee, tea and cakes made by the hotel, and sells cakes to take away. Terrace seats are also available. No reservations.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Daily 10:30-17:00 (last order 16:30)",
+   "closed": "Not listed",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners and others). 15% service charge",
+   "src": "https://www.princehotels.co.jp/the_prince_hakone/restaurant/yamaboshi (official) / https://tabelog.com/kanagawa/A1410/A141001/14002243/",
+   "addr": "神奈川県足柄下郡箱根町元箱根144 ザ・プリンス 箱根芦ノ湖 本館ロビーフロア",
+   "walk": 1,
+   "sta": "The Prince Hakone Ashinoko bus stop",
+   "lat": 35.21355,
+   "lng": 139.00813,
+   "groupNote": ""
+  },
+  {
+   "id": "rosage",
+   "en": "FLOWER CAFE SALON DE THE ROSAGE",
+   "short": "Rosage",
+   "jp": "フラワーカフェ サロン・ド・テ ロザージュ",
+   "genre": "Lakeside cafe",
+   "tile": "フラワーカフェ ロザージュ",
+   "group": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+   "area": "Beside the Hakone Odakyu Yama-no-Hotel (annex), on Lake Ashi at Moto-Hakone",
+   "note": "A cafe in a two-storey former boathouse on Lake Ashi. Since April 16, 2026 it has run as a flower cafe with a take-away menu. There is eat-in space downstairs with terrace seats and a window counter upstairs. Drinks can be taken into the garden of the hotel across the road.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Daily 10:00-17:00 (last order 16:00)",
+   "closed": "Not listed",
+   "pay": "Cashless only (credit cards, IC cards, QR payments)",
+   "src": "https://www.odakyu.jp/news/ho5toc00000062nk-att/ho5toc00000062nr.pdf (official press release, 2026-03-24) / https://tabelog.com/kanagawa/A1410/A141001/14002271/",
+   "addr": "神奈川県足柄下郡箱根町元箱根80 山のホテル別館",
+   "walk": 1,
+   "sta": "Hakone Odakyu Yama-no-Hotel bus stop",
+   "lat": 35.20349,
+   "lng": 139.02269,
+   "groupNote": ""
+  },
+  {
+   "id": "poco-a-poco",
+   "en": "CAFE TERRASSE POCO A POCO",
+   "short": "Poco a Poco",
+   "jp": "Cafe Terrasse ポコアポコ",
+   "genre": "Roastery cafe",
+   "tile": "Cafe Terrasse ポコアポコ",
+   "group": "Miyanoshita, Old Tokaido, Lake Ashi & Sengokuhara",
+   "area": "Sengokuhara, across from the Lalique Museum. Look for the yellow sign and the red coffee mill",
+   "note": "A cafe with its own coffee roasting, and home-style food made with vegetables the owner grows. There is a wooden terrace. 20 seats. Closed Wednesday and Thursday.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "17:00"
+    }
+   ],
+   "txt": "Fri-Tue 9:00-17:00 (last order 16:00)",
+   "closed": "Wednesdays and Thursdays",
+   "pay": "Cash only",
+   "src": "https://kasandora01.wixsite.com/pocoapoco (official, page dated 2023) / https://tabelog.com/kanagawa/A1410/A141001/14048224/",
+   "addr": "神奈川県足柄下郡箱根町仙石原180",
+   "walk": 1,
+   "sta": "Sengoku-annaijo-mae bus stop",
+   "lat": 35.27108,
+   "lng": 139.00989,
+   "groupNote": ""
+  }
+ ]
+}

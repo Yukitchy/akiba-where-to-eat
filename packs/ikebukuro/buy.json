@@ -1,0 +1,449 @@
+{
+ "kind": "buy",
+ "title": "Where to buy in Ikebukuro",
+ "desc": "10 real places to shop around Ikebukuro: department stores, Loft, electronics, a discount store, anime goods shops, Sunshine City and the Pokémon Center, with hours and the Japanese name to show.",
+ "accent": "2F6FDB",
+ "ac": "2F6FDB",
+ "ac2": "8DB4F0",
+ "ac_text": "1F4FA8",
+ "toptag": "Buy",
+ "vt": "池袋",
+ "hero": [
+  [
+   "seibu-ikebukuro",
+   0
+  ],
+  [
+   "pokemon-center-mega-tokyo",
+   0
+  ],
+  [
+   "animate-ikebukuro",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "IKEBUKURO",
+   35.7295,
+   139.7109
+  ],
+  [
+   "HIGASHI-IKEBUKURO",
+   35.7259,
+   139.719
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.725,
+    139.709
+   ],
+   [
+    35.7295,
+    139.7109
+   ],
+   [
+    35.733,
+    139.711
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Ikebukuro Station",
+  "note": "7 places within about 5 minutes on foot of Ikebukuro Station, on both the east and west sides.",
+  "lg": "1-7 Around the station"
+ },
+ "g2": {
+  "name": "Sunshine City & Otome Road",
+  "note": "3 places in Higashi-Ikebukuro, about 8 to 10 minutes on foot from Ikebukuro Station.",
+  "lg": "8-10 Sunshine City & Otome Road"
+ },
+ "hb": [
+  "7 around the station",
+  "3 in Higashi-Ikebukuro"
+ ],
+ "know": [
+  "Most shops are close to the station. Sunshine City and the Otome Road area are a longer walk, about 8 to 10 minutes.",
+  "Many shops open at 10:00 and close at 20:00 to 22:00. Don Quijote is open 24 hours. K-BOOKS opens later on weekdays.",
+  "Hours were checked on official pages. Closed days were not stated on some pages, so check before you go. Tax-free shopping is confirmed only where a card says so.",
+  "Hours, addresses and notes were checked on official pages, checked on 2026-12-04, and can change. Bic Camera hours come from the official store page as shown in search results."
+ ],
+ "credit": "Photos: Pokémon Center official site (storefront); Wikimedia Commons: Seibu Ikebukuro (Kakidai, CC BY-SA 4.0; Rs1421, CC BY-SA 3.0), Sunshine City (Maplestrip, CC BY 3.0), animate Ikebukuro (Itasan, CC BY-SA 3.0; Trsqr, CC BY-SA 4.0), Pokémon Center MEGA TOKYO interior (Maplestrip, CC BY 3.0), K-BOOKS (Stck w, CC BY-SA 3.0). The map is a simple sketch, not to scale. Added: Wikimedia Commons: Tobu Ikebukuro (nakashi, CC BY-SA 2.0), Ikebukuro Loft sign (bangdoll, CC BY-SA 2.0), Don Quijote Ikebukuro East floor guide (bangdoll, CC BY-SA 2.0), Bic Camera Ikebukuro (Asanagi, CC0; Dick Thomas Johnson, CC BY 2.0), LABI Ikebukuro (多摩に暇人, CC BY-SA 3.0; photo taken before the signage changed).",
+ "places": [
+  {
+   "id": "seibu-ikebukuro",
+   "en": "SEIBU IKEBUKURO",
+   "short": "Seibu Ikebukuro",
+   "jp": "西武池袋本店",
+   "genre": "Department store",
+   "tile": "SEIBU",
+   "group": "Around Ikebukuro Station",
+   "area": "Right outside the east exit of Ikebukuro Station",
+   "note": "A large department store beside the east exit. The official page lists a tax exemption counter on the 2nd floor of the annex, and a MUJI on the annex 1st and 2nd floors. The Sanseido Bookstore Ikebukuro main store is in the annex basement 1 until it closes on 2026-12-31.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "10:00–20:00 (basement 1 Hibiya Kadan Mon–Sat to 21:00; annex MUJI to 21:00)",
+   "closed": "Not stated on the official hours page. Check before you go.",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.sogo-seibu.jp/ikebukuro/opening-hours",
+   "addr": "東京都豊島区南池袋1-28-1",
+   "walk": 2,
+   "sta": "Ikebukuro",
+   "lat": 35.7288,
+   "lng": 139.7116,
+   "groupNote": ""
+  },
+  {
+   "id": "animate-ikebukuro",
+   "en": "ANIMATE IKEBUKURO MAIN STORE",
+   "short": "animate Ikebukuro",
+   "jp": "アニメイト池袋本店",
+   "genre": "Anime goods",
+   "tile": "ANIMATE",
+   "group": "Around Ikebukuro Station",
+   "area": "East exit side, on the street towards Sunshine City",
+   "note": "The main store of the anime goods chain. The official page says it is about 5 minutes on foot from the east exit of Ikebukuro Station and asks visitors to use public transport.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "10:00–21:00",
+   "closed": "Not stated on the official store page. Check before you go.",
+   "pay": "Credit cards (Mastercard, Visa, Diners, Discover, UnionPay and others) are listed on the official page.",
+   "src": "https://www.animate.co.jp/shop/ikebukuro/",
+   "addr": "東京都豊島区東池袋1-20-7",
+   "walk": 5,
+   "sta": "Ikebukuro",
+   "lat": 35.7294,
+   "lng": 139.716,
+   "groupNote": ""
+  },
+  {
+   "id": "tobu-ikebukuro",
+   "en": "TOBU DEPARTMENT STORE IKEBUKURO",
+   "short": "Tobu Ikebukuro",
+   "jp": "東武百貨店 池袋店",
+   "genre": "Department store",
+   "tile": "TOBU",
+   "area": "West exit side of Ikebukuro Station",
+   "note": "A large department store on the west side of the station. The official notice lists a Kinokuniya bookstore and an Itoya stationery shop on the 7th floor, and a restaurant floor on the 11th to 15th floors.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Basement 2 to 3rd floor 10:00–20:00; 4th to 8th floor mostly 10:00–19:00; restaurants 11:00–22:00",
+   "closed": "Closed 1 Jan and 2 Jan 2027 according to the official year-end notice. Hours change on 30 and 31 Dec.",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.tobu-dept.jp/ikebukuro/event/detail/2887",
+   "addr": "東京都豊島区西池袋1-1-25",
+   "walk": 1,
+   "sta": "Ikebukuro",
+   "lat": 35.7298,
+   "lng": 139.7089,
+   "group": "Around Ikebukuro Station",
+   "groupNote": ""
+  },
+  {
+   "id": "loft-ikebukuro",
+   "en": "IKEBUKURO LOFT",
+   "short": "Ikebukuro Loft",
+   "jp": "池袋ロフト",
+   "genre": "Stationery & lifestyle",
+   "tile": "LOFT",
+   "area": "Floors 9 to 12 of the Yodobashi Ikebukuro building, right by the east exit",
+   "note": "A lifestyle goods store on floors 9 to 12. The official page lists stationery on the 12th floor, interior goods on the 11th, beauty and variety goods on the 10th, and art and design on the 9th. A tax exemption service counter is listed.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Mon–Sat 10:00–21:00; Sun and holidays 10:00–20:00",
+   "closed": "Not stated on the official store page. Check before you go.",
+   "pay": "Payment services are listed on the official page.",
+   "src": "https://www.loft.co.jp/shop_list/detail.php?shop_id=193",
+   "addr": "東京都豊島区南池袋1-28-1 ヨドバシ池袋ビル内 LINKS IKEBUKURO 9階〜12階",
+   "walk": 2,
+   "sta": "Ikebukuro",
+   "lat": 35.7284,
+   "lng": 139.7118,
+   "group": "Around Ikebukuro Station",
+   "groupNote": ""
+  },
+  {
+   "id": "donki-ikebukuro-east",
+   "en": "DON QUIJOTE IKEBUKURO EAST EXIT",
+   "short": "Don Quijote Ikebukuro",
+   "jp": "ドン・キホーテ 池袋東口駅前店",
+   "genre": "Discount store",
+   "tile": "DONKI",
+   "area": "East exit side, near Seibu",
+   "note": "A discount store open 24 hours. The official page lists tax-free service. The floor guide poster has product names in several languages, and the building runs from basement 1 to the 7th floor.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "00:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Open 24 hours",
+   "closed": "No closing days (official page).",
+   "pay": "Credit cards, UnionPay and e-money are listed on the official page.",
+   "src": "https://www.donki.com/store/shop_detail.php?shop_id=255",
+   "addr": "東京都豊島区南池袋1-22-5",
+   "walk": 1,
+   "sta": "Ikebukuro",
+   "lat": 35.7289,
+   "lng": 139.7124,
+   "group": "Around Ikebukuro Station",
+   "groupNote": ""
+  },
+  {
+   "id": "bic-camera-ikebukuro",
+   "en": "BIC CAMERA IKEBUKURO MAIN STORE",
+   "short": "Bic Camera Ikebukuro",
+   "jp": "ビックカメラ 池袋本店",
+   "genre": "Electronics",
+   "tile": "BIC",
+   "area": "East exit side, a few minutes from the station",
+   "note": "The main store of the electronics chain. The official store page lists tax-free service and says it is open every day. A separate camera and PC building also stands near the east exit.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "10:00–22:00 (hours change at year end)",
+   "closed": "Open every day (official store page).",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.biccamera.com/bc/i/shop/shoplist/shop007.jsp",
+   "addr": "東京都豊島区東池袋1-41-5",
+   "walk": 3,
+   "sta": "Ikebukuro",
+   "lat": 35.73,
+   "lng": 139.7137,
+   "group": "Around Ikebukuro Station",
+   "groupNote": ""
+  },
+  {
+   "id": "labi-ikebukuro",
+   "en": "LABI IKEBUKURO",
+   "short": "LABI Ikebukuro",
+   "jp": "LABI池袋本店",
+   "genre": "Electronics",
+   "tile": "LABI",
+   "area": "Straight ahead of the east exit",
+   "note": "A Yamada Denki electronics store about 1 minute on foot from the east exit. The official page lists tax-free service, toys, drugstore items and watches among its departments.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "22:00"
+    }
+   ],
+   "txt": "10:00–22:00",
+   "closed": "Not stated on the official store page. Check before you go.",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.yamada-denki.jp/store/contents/?d=7",
+   "addr": "東京都豊島区東池袋1-5-7",
+   "walk": 1,
+   "sta": "Ikebukuro",
+   "lat": 35.7309,
+   "lng": 139.7137,
+   "group": "Around Ikebukuro Station",
+   "groupNote": ""
+  },
+  {
+   "id": "sunshine-city-alpa",
+   "en": "SUNSHINE CITY ALPA",
+   "short": "Sunshine City Alpa",
+   "jp": "サンシャインシティ 専門店街アルパ",
+   "genre": "Shopping complex",
+   "tile": "ALPA",
+   "group": "Sunshine City & Otome Road",
+   "area": "Inside Sunshine City, Higashi-Ikebukuro",
+   "note": "The shopping arcade of Sunshine City. Character shops such as Kiddy Land and the Pokémon Center MEGA TOKYO are on the 2nd floor. Restaurants are on separate hours.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Shops 10:00–20:00; restaurants 11:00–22:00 (some shops differ)",
+   "closed": "See the closing days notice on the official site.",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://sunshinecity.jp/information/opening_hour.html",
+   "addr": "東京都豊島区東池袋3-1-2",
+   "walk": 8,
+   "sta": "Ikebukuro",
+   "lat": 35.7297,
+   "lng": 139.7184,
+   "groupNote": ""
+  },
+  {
+   "id": "pokemon-center-mega-tokyo",
+   "en": "POKÉMON CENTER MEGA TOKYO",
+   "short": "Pokémon Center MEGA TOKYO",
+   "jp": "ポケモンセンターメガトウキョー",
+   "genre": "Character shop",
+   "tile": "POKEMON",
+   "group": "Sunshine City & Otome Road",
+   "area": "Sunshine City Alpa, 2nd floor",
+   "note": "The official Pokémon Center in Sunshine City Alpa, on the 2nd floor. The official page says about 3 minutes on foot from Higashi-Ikebukuro Station and about 8 minutes from Ikebukuro Station.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "10:00–20:00 daily",
+   "closed": "Hours and closures can change. See the official page.",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.pokemon.co.jp/shop/pokecen/megatokyo/",
+   "addr": "東京都豊島区東池袋3-1-2 サンシャインシティ 専門店街アルパ 2F",
+   "walk": 3,
+   "sta": "Higashi-Ikebukuro",
+   "lat": 35.7297,
+   "lng": 139.7184,
+   "groupNote": ""
+  },
+  {
+   "id": "kbooks-chara-kan",
+   "en": "K-BOOKS IKEBUKURO CHARACTER HALL",
+   "short": "K-BOOKS Chara-kan",
+   "jp": "K-BOOKS 池袋キャラ館",
+   "genre": "Anime goods (secondhand)",
+   "tile": "K-BOOKS",
+   "group": "Sunshine City & Otome Road",
+   "area": "East of Sunshine City, Otome Road area, 1st floor of Claire Higashi-Ikebukuro",
+   "note": "A secondhand and new goods shop for anime titles. The official page lists magazine-based titles such as Champion and KADOKAWA works, excluding Jump series. Weekday hours start at 12:00.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "12:00",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "11:30",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Weekdays 12:00–20:00; Sat, Sun, holidays 11:30–20:00",
+   "closed": "Not stated on the official store page. Year-end hours differ.",
+   "pay": "Each shop sets its own payment methods. See the official site.",
+   "src": "https://www.k-books.co.jp/shop/anime",
+   "addr": "東京都豊島区東池袋3-15-14 クレール東池袋1F",
+   "walk": 10,
+   "sta": "Ikebukuro",
+   "lat": 35.7312,
+   "lng": 139.7185,
+   "groupNote": ""
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Ginza",
+ "desc": "10 real cafes, kissaten, tea salons and bars around Ginza, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "銀座",
+ "hero": [
+  [
+   "shiseido-salon-de-cafe",
+   1
+  ],
+  [
+   "star-bar-ginza",
+   0
+  ],
+  [
+   "wako-tea-salon",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "GINZA",
+   35.67171,
+   139.76393
+  ],
+  [
+   "GINZA-ITCHOME",
+   35.67449,
+   139.76843
+  ],
+  [
+   "SHIMBASHI",
+   35.66625,
+   139.75848
+  ],
+  [
+   "YURAKUCHO",
+   35.67506,
+   139.76274
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.66625,
+    139.75848
+   ],
+   [
+    35.6711,
+    139.7605
+   ],
+   [
+    35.67506,
+    139.76274
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Around Ginza Station",
+  "note": "5 places within about 3 minutes on foot of Ginza Station.",
+  "lg": "1-5 Around Ginza Station"
+ },
+ "g2": {
+  "name": "Ginza 7-8-chome, Ginza-itchome & Hibiya",
+  "note": "5 places about 2 to 7 minutes on foot from Ginza-itchome, Shimbashi, Yurakucho or Ginza stations.",
+  "lg": "6-10 Further out"
+ },
+ "hb": [
+  "5 at Ginza Station",
+  "5 further out"
+ ],
+ "know": [
+  "Ginza is a shopping district, so many cafes close early in the evening. Check each card.",
+  "Bars may charge a table fee (Bar Lupin, 800 yen before tax) and some take cash only. Hotel bars add service charge.",
+  "The legal drinking age in Japan is 20. Old Imperial Bar does not admit guests under 20.",
+  "Hours were checked on official sites where available, and on Tabelog for the rest, on 2026-12-04. Year-end hours differ, so check each card. Checked on 2026-12-04."
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "sembikiya",
+   "en": "GINZA SEMBIKIYA FRUITS PARLOR",
+   "short": "Sembikiya",
+   "jp": "銀座千疋屋 銀座本店 フルーツパーラー",
+   "genre": "Fruit parlor",
+   "tile": "銀座千疋屋 フルーツパーラー",
+   "group": "Around Ginza Station",
+   "area": "2nd floor of the Ginza Sembikiya main store building, Ginza 5-chome (shop on B1 and 1F)",
+   "note": "The fruit parlor of a fruit shop founded in 1894. It serves fruit parfaits, juices, sandwiches and coffee. Seats are limited to 90 minutes, and last order is 30 minutes before closing.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "11:00",
+     "c": "18:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Sun-Thu and holidays 11:00-18:00, Fri-Sat 11:00-19:00 (last order 30 min before closing)",
+   "closed": "Year-end (Dec 30: 11:00-17:00, closed Dec 31-Jan 2)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC cards",
+   "src": "https://ginza-sembikiya.jp/f/brand (official, checked) / https://tabelog.com/tokyo/A1301/A130101/13002625/",
+   "addr": "東京都中央区銀座5-5-1 2F",
+   "walk": 1,
+   "sta": "Ginza",
+   "lat": 35.671759,
+   "lng": 139.76392,
+   "groupNote": ""
+  },
+  {
+   "id": "wako-tea-salon",
+   "en": "WAKO TEA SALON",
+   "short": "Wako Tea Salon",
+   "jp": "和光ティーサロン",
+   "genre": "Tea salon",
+   "tile": "和光ティーサロン",
+   "group": "Around Ginza Station",
+   "area": "2nd floor of Wako Annex, Ginza 4-chome, a few steps from Ginza Station exit B1",
+   "note": "A bright tea salon on the second floor of the Wako Annex. It serves tea, coffee, soft drinks and cake. Wait times are posted on the Wako website.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "19:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "10:30",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Mon-Sat 10:30-19:30 (last order 19:00), Sun and holidays 10:30-19:00 (last order 18:30)",
+   "closed": "No regular closing days (closed at year-end)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners, UnionPay)",
+   "src": "https://www.wako.co.jp/store_information/main/annex/teasalon/ (official: opening and last order; closing time from Tabelog) / https://tabelog.com/tokyo/A1301/A130101/13009081/",
+   "addr": "東京都中央区銀座4-4-8 和光アネックス 2F",
+   "walk": 1,
+   "sta": "Ginza",
+   "lat": 35.671774,
+   "lng": 139.764727,
+   "groupNote": ""
+  },
+  {
+   "id": "kissa-kimuraya",
+   "en": "KISSA KIMURAYA",
+   "short": "Kissa Kimuraya",
+   "jp": "喫茶木村家",
+   "genre": "Cafe / kissaten",
+   "tile": "喫茶木村家",
+   "group": "Around Ginza Station",
+   "area": "2nd floor of the Ginza Kimuraya building, Ginza 4-chome, at Ginza Station exit A9",
+   "note": "The cafe on the second floor of the Kimuraya bakery building. It serves coffee, tea, sandwiches and sweets, with 40 seats and counter seating. The bakery on the ground floor is a separate shop.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Daily 10:00-20:00 (last order 19:00)",
+   "closed": "Dec 31 and Jan 1",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners, UnionPay), IC cards, QR payments",
+   "src": "https://www.ginzakimuraya.jp/ (official, checked) / https://tabelog.com/tokyo/A1301/A130101/13023059/ (last order, payment)",
+   "addr": "東京都中央区銀座4-5-7 銀座木村家 2F",
+   "walk": 1,
+   "sta": "Ginza",
+   "lat": 35.671677,
+   "lng": 139.765278,
+   "groupNote": ""
+  },
+  {
+   "id": "bar-lupin",
+   "en": "BAR LUPIN",
+   "short": "Bar Lupin",
+   "jp": "BAR ルパン",
+   "genre": "Cocktail bar",
+   "tile": "ルパン",
+   "group": "Around Ginza Station",
+   "area": "Basement of the Tsukamoto Fudosan Building, Ginza 5-chome, in a small side street",
+   "note": "A basement cocktail bar with 30 seats, about half of them at the counter. There is a table charge of 800 yen before tax, and no service charge. Cash only.",
+   "hours": [
+    {
+     "d": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "23:30"
+    }
+   ],
+   "txt": "Tue-Sat 17:00-23:30 (last order 23:00)",
+   "closed": "Sundays, Mondays and holidays (the closing days change by month, see the bar's top page)",
+   "pay": "Cash only",
+   "src": "http://home.u06.itscom.net/lupin/ (official, checked) / https://tabelog.com/tokyo/A1301/A130101/13002554/",
+   "addr": "東京都中央区銀座5-5-11 塚本不動産ビル B1F",
+   "walk": 3,
+   "sta": "Ginza",
+   "lat": 35.671054,
+   "lng": 139.76332,
+   "groupNote": ""
+  },
+  {
+   "id": "beer-hall-lion-ginza7",
+   "en": "BEER HALL LION GINZA 7-CHOME",
+   "short": "Beer Hall Lion",
+   "jp": "ビヤホールライオン 銀座七丁目店",
+   "genre": "Beer hall",
+   "tile": "ビヤホールライオン 銀座七丁目店",
+   "group": "Around Ginza Station",
+   "area": "Ground floor of the Ginza Lion Building, Ginza 7-chome (1934 building)",
+   "note": "A large beer hall that the official site says opened in 1934. It has 280 seats, all non-smoking, and serves draft beer with food. From Dec 31 to Jan 3 a 10% year-end charge is added to the bill.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "o": "11:30",
+     "c": "22:00"
+    },
+    {
+     "d": [
+      5,
+      6
+     ],
+     "o": "11:30",
+     "c": "22:30"
+    }
+   ],
+   "txt": "Sun-Thu 11:30-22:00 (last order 21:30), Fri-Sat and days before holidays 11:30-22:30 (last order 22:00)",
+   "closed": "No closing days",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners, UnionPay), Suica/transit IC cards",
+   "src": "https://www.ginzalion.jp/shop/brand/lion/shop1.html (official, checked) / https://tabelog.com/tokyo/A1301/A130101/13060180/",
+   "addr": "東京都中央区銀座7-9-20 銀座ライオンビル 1F",
+   "walk": 3,
+   "sta": "Ginza",
+   "lat": 35.669211,
+   "lng": 139.763168,
+   "groupNote": ""
+  },
+  {
+   "id": "shiseido-salon-de-cafe",
+   "en": "SHISEIDO PARLOUR SALON DE CAFE",
+   "short": "Shiseido Parlour",
+   "jp": "資生堂パーラー 銀座本店サロン・ド・カフェ",
+   "genre": "Cafe / parlour",
+   "tile": "資生堂パーラー サロン・ド・カフェ",
+   "group": "Ginza 7-8-chome, Ginza-itchome & Hibiya",
+   "area": "3rd floor of the Tokyo Ginza Shiseido Building, Ginza 8-chome",
+   "note": "The cafe of the Shiseido Parlour, on the third floor of the Shiseido building. It serves parfaits, tea, coffee and light meals at 46 seats. Reservations are not accepted. On Mondays Dec 21 and Dec 28 it opens as an exception.",
+   "hours": [
+    {
+     "d": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Tue-Sat 11:00-21:00 (last order 20:30), Sun and holidays 11:00-20:00 (last order 19:30). Dec 28-29: 11:00-20:00",
+   "closed": "Mondays (open if a holiday) and year-end",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), QR payments",
+   "src": "https://parlour.shiseido.co.jp/shoplist/salondecafeginza/ (official, checked) / https://tabelog.com/tokyo/A1301/A130103/13004937/ (payment)",
+   "addr": "東京都中央区銀座8-8-3 東京銀座資生堂ビル 3F",
+   "walk": 7,
+   "sta": "Ginza",
+   "lat": 35.66857,
+   "lng": 139.76189,
+   "groupNote": ""
+  },
+  {
+   "id": "cafe-paulista-ginza",
+   "en": "CAFE PAULISTA GINZA",
+   "short": "Cafe Paulista",
+   "jp": "カフェーパウリスタ 銀座店",
+   "genre": "Coffee shop",
+   "tile": "カフェーパウリスタ 銀座店",
+   "group": "Ginza 7-8-chome, Ginza-itchome & Hibiya",
+   "area": "1st and 2nd floors of the Nagasaki Center Building, Ginza 8-chome",
+   "note": "A coffee shop that Tabelog lists as opened in 1911. The first floor sells coffee and cakes, and the second floor has its own hours. The second floor is open 12:00-18:30 on weekdays.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "09:00",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      6
+     ],
+     "o": "09:00",
+     "c": "19:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:30",
+     "c": "19:00"
+    }
+   ],
+   "txt": "1F: Mon-Fri 9:00-20:00, Sat 9:00-19:30, Sun and holidays 11:30-19:00",
+   "closed": "No regular closing day (closed Dec 31)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC cards",
+   "src": "https://www.paulista.co.jp/user_data/ginza_BusinesHours2.jpg (official hours notice from March 2024, checked; year-end notice on the official site) / https://tabelog.com/tokyo/A1301/A130103/13002648/",
+   "addr": "東京都中央区銀座8-9-16 長崎センタービル 1F・2F",
+   "walk": 7,
+   "sta": "Shimbashi",
+   "lat": 35.668095,
+   "lng": 139.76204,
+   "groupNote": ""
+  },
+  {
+   "id": "cafe-de-lambre",
+   "en": "CAFE DE L'AMBRE",
+   "short": "L'Ambre",
+   "jp": "カフェ・ド・ランブル",
+   "genre": "Coffee-only kissaten",
+   "tile": "カフェ・ド・ランブル",
+   "group": "Ginza 7-8-chome, Ginza-itchome & Hibiya",
+   "area": "Ground floor of the SBM Building, Ginza 8-chome, on a street behind the main avenue",
+   "note": "A coffee-only shop open since 1948, with a counter and 22 seats. The sign says it serves only coffee. Cards are not accepted.",
+   "hours": [
+    {
+     "d": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "20:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Tue-Sat 11:00-20:00 (last order 19:00), Sun and holidays 11:00-18:00 (last order 17:00)",
+   "closed": "Mondays (open on Dec 28)",
+   "pay": "Cash, iD, PayPay (no credit cards)",
+   "src": "http://www.cafedelambre.com/ (official, checked) / https://tabelog.com/tokyo/A1301/A130103/13002564/ (opening year, payment)",
+   "addr": "東京都中央区銀座8-10-15 SBM BLDG 1F",
+   "walk": 5,
+   "sta": "Shimbashi",
+   "lat": 35.66793,
+   "lng": 139.762307,
+   "groupNote": ""
+  },
+  {
+   "id": "star-bar-ginza",
+   "en": "STAR BAR GINZA",
+   "short": "Star Bar",
+   "jp": "STAR BAR GINZA",
+   "genre": "Cocktail bar",
+   "tile": "STAR BAR GINZA",
+   "group": "Ginza 7-8-chome, Ginza-itchome & Hibiya",
+   "area": "Basement of MODERNS GINZA, Ginza 1-chome, near Ginza-itchome Station",
+   "note": "A basement cocktail bar reached by a staircase, with a counter and tables. All seats are non-smoking. Tabelog notes a limit of four people per group and that everyone must be present before entering.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "17:00",
+     "c": "23:30"
+    }
+   ],
+   "txt": "Daily 17:00-23:30",
+   "closed": "No regular closing days",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners, UnionPay)",
+   "src": "https://www.starbar.jp/store-introduction-ginza (official: address and non-smoking) / https://tabelog.com/tokyo/A1301/A130101/13002270/ (hours, payment, group rule; used because the official page does not list hours)",
+   "addr": "東京都中央区銀座1-5-13 MODERNS GINZA B1F",
+   "walk": 2,
+   "sta": "Ginza-itchome",
+   "lat": 35.67475,
+   "lng": 139.766906,
+   "groupNote": ""
+  },
+  {
+   "id": "old-imperial-bar",
+   "en": "OLD IMPERIAL BAR",
+   "short": "Old Imperial Bar",
+   "jp": "オールドインペリアルバー",
+   "genre": "Hotel bar",
+   "tile": "オールドインペリアルバー",
+   "group": "Ginza 7-8-chome, Ginza-itchome & Hibiya",
+   "area": "Mezzanine floor of the Main Building, Imperial Hotel Tokyo, Uchisaiwaicho (open to non-guests)",
+   "note": "The main bar of the Imperial Hotel, with motifs from the 1923 Frank Lloyd Wright building. It has 72 seats, all non-smoking, and prices include tax and service charge. Guests under 20 are not allowed, and the hotel asks for no shorts or sandals.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:30",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Daily 11:30-24:00 (last order 23:30)",
+   "closed": "Open daily",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners and others)",
+   "src": "https://www.imperialhotel.co.jp/en/tokyo/restaurant/old-imperialbar (official, checked) / https://tabelog.com/tokyo/A1301/A130102/13002169/",
+   "addr": "東京都千代田区内幸町1-1-1 帝国ホテル 東京 本館 中2F",
+   "walk": 6,
+   "sta": "Yurakucho",
+   "lat": 35.672372,
+   "lng": 139.758771,
+   "groupNote": ""
+  }
+ ]
+}

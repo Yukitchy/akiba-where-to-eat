@@ -1,0 +1,486 @@
+{
+ "kind": "drink",
+ "title": "Where to drink in Yanaka & Ueno",
+ "desc": "10 real kissaten, cafes, sake bars and tea rooms around Ueno Station, Ueno Park and the Yanesen backstreets, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "accent": "F4B223",
+ "ac": "F4B223",
+ "ac2": "F5B454",
+ "ac_text": "A86A00",
+ "toptag": "Drink",
+ "vt": "谷中上野",
+ "hero": [
+  [
+   "oujou",
+   0
+  ],
+  [
+   "everyones",
+   0
+  ],
+  [
+   "amane",
+   0
+  ]
+ ],
+ "stations": [
+  [
+   "UENO",
+   35.71406,
+   139.77745
+  ],
+  [
+   "YUSHIMA",
+   35.70771,
+   139.77044
+  ],
+  [
+   "NEZU",
+   35.71681,
+   139.76577
+  ],
+  [
+   "SENDAGI",
+   35.72533,
+   139.76267
+  ]
+ ],
+ "mapcfg": {
+  "jr": [
+   [
+    35.71406,
+    139.77745
+   ],
+   [
+    35.7205,
+    139.7783
+   ],
+   [
+    35.7281,
+    139.7708
+   ]
+  ],
+  "landmarks": []
+ },
+ "g1": {
+  "name": "Ueno Station & Ueno Park",
+  "note": "7 places within about 5 minutes on foot of Ueno Station.",
+  "lg": "1-7 Ueno Station & Ueno Park"
+ },
+ "g2": {
+  "name": "Yushima, Nezu & Sendagi",
+  "note": "3 places in Yushima, Nezu and Sendagi, towards Yanaka. Allow 15 to 25 minutes on foot from Ueno.",
+  "lg": "8-10 Yushima, Nezu & Sendagi"
+ },
+ "hb": [
+  "7 at Ueno Station",
+  "3 towards Yanaka"
+ ],
+ "know": [
+  "Old kissaten in Ueno often take cash only and some limit your stay to about 90 minutes. Check each card.",
+  "Several Yanesen places close on Tuesdays or Wednesdays and close early in the evening.",
+  "The legal drinking age in Japan is 20. Some places may ask for ID.",
+  "Hours, addresses and payment were checked on 2026-12-04. Official sites were used where they list hours and payment (Everyone's Cafe, Highball Bar, Oryzae, Mihashi). The rest rely on Tabelog, named on each card. Hours can change, so check before you go. Checked on 2026-12-04."
+ ],
+ "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
+ "places": [
+  {
+   "id": "oujou",
+   "en": "COFFEE OUJOU",
+   "short": "Oujou",
+   "jp": "珈琲 王城",
+   "genre": "Kissaten (pure coffee shop)",
+   "tile": "珈琲 王城",
+   "group": "Ueno Station & Ueno Park",
+   "area": "Backstreet east of Ueno Station, on the Keisei Ueno side",
+   "note": "A coffee shop open since 1975 with plush green sofas, chandeliers and marble-top tables. The menu has coffee, iced coffee in a stemmed glass, and set meals such as Napolitan spaghetti. All seats are non-smoking and a 90-minute limit applies. No reservations.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "08:00",
+     "c": "19:00"
+    }
+   ],
+   "txt": "Daily 8:00-19:00 (last order food 18:00, drinks 18:30)",
+   "closed": "None",
+   "pay": "Cash, PayPay (no cards)",
+   "src": "https://x.com/coffeeoujou (official SNS, not readable here) / hours via https://coffee-labo.co.jp/coffee-oujou/ (checked 2026-09-21) and Tabelog https://tabelog.com/tokyo/A1311/A131101/13016735/",
+   "addr": "東京都台東区上野6-8-15",
+   "walk": 4,
+   "sta": "Ueno",
+   "lat": 35.710036,
+   "lng": 139.775867,
+   "groupNote": ""
+  },
+  {
+   "id": "kojo",
+   "en": "KOJO",
+   "short": "Kojo",
+   "jp": "古城",
+   "genre": "Kissaten (basement)",
+   "tile": "古城",
+   "group": "Ueno Station & Ueno Park",
+   "area": "Basement of a building in Higashi-Ueno, a few minutes from Ueno Station",
+   "note": "A big basement coffee shop open since 1963, with dark beams, chandeliers and heavy wooden chairs. It serves coffee in blue-and-white cups, with pancakes as an option. Morning and lunch sets are posted on the sign outside.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "20:00"
+    }
+   ],
+   "txt": "Mon-Sat 9:00-20:00",
+   "closed": "Sundays",
+   "pay": "No cards. Suica/transit IC cards accepted",
+   "src": "https://x.com/kojyo_kyoko (official SNS, not readable here) / Tabelog https://tabelog.com/tokyo/A1311/A131101/13016742/ (updated 2026-04)",
+   "addr": "東京都台東区東上野3-39-10 光和ビル B1F",
+   "walk": 3,
+   "sta": "Ueno",
+   "lat": 35.711765,
+   "lng": 139.778999,
+   "groupNote": ""
+  },
+  {
+   "id": "gallant",
+   "en": "GALLANT UENO EKIMAE",
+   "short": "Gallant",
+   "jp": "ギャラン",
+   "genre": "Kissaten / coffee shop",
+   "tile": "ギャラン",
+   "group": "Ueno Station & Ueno Park",
+   "area": "Near the Keisei Ueno side of the Ueno Station area, down a short brick staircase from the street",
+   "note": "A coffee shop opened in 1977 with brick walls, brown leather booths and a counter with wooden posts. It stays open until 22:30, which is late for a kissaten. Coffee is served in a floral cup, and the menu includes parfait-style desserts. About 100 seats.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "09:00",
+     "c": "22:30"
+    }
+   ],
+   "txt": "Daily 9:00-22:30",
+   "closed": "Not listed",
+   "pay": "Cash only (no cards, no IC, no QR)",
+   "src": "https://tabelog.com/tokyo/A1311/A131101/13039759/ (official page not found; updated 2026-09)",
+   "addr": "東京都台東区上野6丁目14-4",
+   "walk": 4,
+   "sta": "Ueno",
+   "lat": 35.711192,
+   "lng": 139.775264,
+   "groupNote": ""
+  },
+  {
+   "id": "everyones",
+   "en": "EVERYONE'S CAFE UENO PARK",
+   "short": "Everyone's Cafe",
+   "jp": "EVERYONEs CAFE 上野恩賜公園",
+   "genre": "Park cafe & terrace",
+   "tile": "EVERYONEs CAFE 上野恩賜公園",
+   "group": "Ueno Station & Ueno Park",
+   "area": "Inside Ueno Onshi Park, 3 minutes from the Park Exit of Ueno Station",
+   "note": "A cafe inside Ueno Park with a large terrace and indoor seats, about 166 in total. The menu has coffee, draft beer, a mojito and seasonal sweets such as a matcha chestnut mont blanc. Non-smoking.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "o": "10:00",
+     "c": "21:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "o": "09:00",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Mon-Fri 10:00-21:00, Sat-Sun 9:00-21:00 (last order 20:00)",
+   "closed": "Follows the park facility (see the official page)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), Suica/transit IC, iD, Rakuten Edy",
+   "src": "https://shop.create-restaurants.co.jp/0941/ (official, checked) / https://tabelog.com/tokyo/A1311/A131101/13273794/",
+   "addr": "東京都台東区上野公園8-4",
+   "walk": 3,
+   "sta": "Ueno",
+   "lat": 35.715645,
+   "lng": 139.774778,
+   "groupNote": ""
+  },
+  {
+   "id": "hb1923",
+   "en": "HIGHBALL BAR UENO EKI 1923",
+   "short": "Highball Bar",
+   "jp": "ハイボールバー 上野駅1923",
+   "genre": "Highball bar",
+   "tile": "ハイボールバー 上野駅1923",
+   "group": "Ueno Station & Ueno Park",
+   "area": "2nd floor of Atre Ueno East, inside the station building",
+   "note": "A small bar in the station building that focuses on highballs, with a counter and 30 seats. Snacks such as mixed nuts are on the menu. Smoking is not allowed anywhere inside.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "22:30"
+    }
+   ],
+   "txt": "Mon-Sat 11:00-23:00 (last order 22:30), Sun/holidays 11:00-22:30 (last order 22:00)",
+   "closed": "Irregular, follows Atre Ueno closing days",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), Suica/transit IC",
+   "src": "https://www.dynac-japan.com/shop/highballbar/highballbar-ueno/ (official, checked) / https://tabelog.com/tokyo/A1311/A131101/13278564/",
+   "addr": "東京都台東区上野7-1-1 アトレ上野 EAST 2F",
+   "walk": 1,
+   "sta": "Ueno",
+   "lat": 35.712052,
+   "lng": 139.77604,
+   "groupNote": ""
+  },
+  {
+   "id": "yakou",
+   "en": "YAKOU RESSHA",
+   "short": "Yakou Ressha",
+   "jp": "夜行列車",
+   "genre": "Sake bar",
+   "tile": "夜行列車",
+   "group": "Ueno Station & Ueno Park",
+   "area": "Small sake bar in the alleys near Ueno Station, Keisei Ueno side",
+   "note": "A counter-style sake bar open since 1957, with about 12 seats and a wall of bottles. It serves junmai sake by the glass, with small plates to go with it. The lanterns outside advertise junmai-shu.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "16:00",
+     "c": "23:00"
+    }
+   ],
+   "txt": "Mon, Wed-Sun 16:00-23:00 (last order 22:30)",
+   "closed": "Tuesdays",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners)",
+   "src": "https://tabelog.com/tokyo/A1311/A131101/13025653/ (official page not found)",
+   "addr": "東京都台東区上野6-13-4",
+   "walk": 3,
+   "sta": "Ueno",
+   "lat": 35.710463,
+   "lng": 139.77513,
+   "groupNote": ""
+  },
+  {
+   "id": "mihashi",
+   "en": "MIHASHI UENO MAIN SHOP",
+   "short": "Mihashi",
+   "jp": "みはし 上野本店",
+   "genre": "Anmitsu cafe",
+   "tile": "みはし 上野本店",
+   "group": "Ueno Station & Ueno Park",
+   "area": "East of Ueno Station, on the Ueno 4-chome side",
+   "note": "A Japanese sweets cafe founded in 1948. It serves anmitsu and similar desserts with green tea, at table seats only. The shopfront has a maroon noren.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "10:30",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Daily 10:30-21:00 (last order 20:30)",
+   "closed": "Irregular (check before going)",
+   "pay": "Credit cards (JCB, Amex)",
+   "src": "https://www.mihashi.co.jp/about/shop.html#ueno (official: address, hours, closing; payment from Tabelog) / https://tabelog.com/tokyo/A1311/A131101/13003581/",
+   "addr": "東京都台東区上野4-9-7",
+   "walk": 4,
+   "sta": "Ueno",
+   "lat": 35.710335,
+   "lng": 139.773987,
+   "groupNote": ""
+  },
+  {
+   "id": "shinsuke",
+   "en": "SHINSUKE YUSHIMA",
+   "short": "Shinsuke",
+   "jp": "シンスケ",
+   "genre": "Sake tavern (izakaya)",
+   "tile": "シンスケ",
+   "group": "Yushima, Nezu & Sendagi",
+   "area": "Yushima Tenjin-shita, about 3 minutes from Yushima Station",
+   "note": "A sake tavern open since 1925, with a counter on the first floor and tables upstairs. It serves sake from its own barrels with seasonal small plates. The first floor takes cash only, and the second floor takes Visa and Mastercard.",
+   "hours": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "16:30",
+     "c": "21:00"
+    }
+   ],
+   "txt": "Mon-Sat 16:30-21:00",
+   "closed": "Sundays (Tuesday is irregular, per the official site)",
+   "pay": "1F cash only. 2F Visa, Mastercard",
+   "src": "https://www.shinsuketokyo.com/ (official: payment and closing notes; hours from Tabelog) / https://tabelog.com/tokyo/A1311/A131101/13003607/ (updated 2026)",
+   "addr": "東京都文京区湯島3-31-5 YUSHIMA3315ビル 1F・2F",
+   "walk": 3,
+   "sta": "Yushima",
+   "lat": 35.708186,
+   "lng": 139.76916,
+   "groupNote": ""
+  },
+  {
+   "id": "oryzae",
+   "en": "SAKA NO SHITA NO ORYZAE",
+   "short": "Oryzae",
+   "jp": "日本酒バル＆カフェ 坂ノ下ノオリゼ",
+   "genre": "Sake bar & cafe",
+   "tile": "日本酒バル＆カフェ 坂ノ下ノオリゼ",
+   "group": "Yushima, Nezu & Sendagi",
+   "area": "On the main street 28 m from Nezu Station",
+   "note": "A sake bar and cafe with over 100 sakes, served in wine glasses. A tasting set of 3 glasses starts from 980 yen. It is open for lunch and dinner on most days, and has table and counter seats.",
+   "hours": [
+    {
+     "d": [
+      1,
+      6
+     ],
+     "o": "11:30",
+     "c": "14:00"
+    },
+    {
+     "d": [
+      1,
+      6
+     ],
+     "o": "14:30",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      3
+     ],
+     "o": "11:30",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      4,
+      5
+     ],
+     "o": "15:00",
+     "c": "23:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:30",
+     "c": "14:00"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "14:30",
+     "c": "22:00"
+    }
+   ],
+   "txt": "Mon, Sat 11:30-14:00 & 14:30-23:00; Wed 11:30-23:00; Thu-Fri 15:00-23:00; Sun 11:30-14:00 & 14:30-22:00",
+   "closed": "Tuesdays",
+   "pay": "Credit cards (Visa, Mastercard, JCB, Amex, Diners), Suica/transit IC, iD, QUICPay",
+   "src": "https://sakanoshitano-oryzae.owst.jp/ (shop's own page, checked) / https://tabelog.com/tokyo/A1311/A131106/13227775/",
+   "addr": "東京都文京区根津2丁目12-4 儀間ビル1F",
+   "walk": 1,
+   "sta": "Nezu",
+   "lat": 35.717651,
+   "lng": 139.765633,
+   "groupNote": ""
+  },
+  {
+   "id": "amane",
+   "en": "AMANE SARYO",
+   "short": "Amane Saryo",
+   "jp": "雨音茶寮",
+   "genre": "Tea room in an old house",
+   "tile": "雨音茶寮",
+   "group": "Yushima, Nezu & Sendagi",
+   "area": "Back lane in Sendagi, between Sendagi and Nezu stations",
+   "note": "A small cafe in an old Japanese house in the Yanesen backstreets, with low tables on a tatami floor and some regular tables. It serves tea, iced tea from a glass dispenser, coffee and lunch trays. About 18 seats.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "18:00"
+    }
+   ],
+   "txt": "Mon, Thu-Sun 11:00-18:00",
+   "closed": "Tuesdays and Wednesdays",
+   "pay": "Cash, PayPay",
+   "src": "https://www.amanesaryo.com/ (official: address only; hours not listed) / Tabelog https://tabelog.com/tokyo/A1311/A131106/13229357/ (used for hours, closing, payment)",
+   "addr": "東京都文京区千駄木2-44-19",
+   "walk": 5,
+   "sta": "Sendagi",
+   "lat": 35.722173,
+   "lng": 139.762563,
+   "groupNote": ""
+  }
+ ]
+}
