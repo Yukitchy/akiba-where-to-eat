@@ -1,7 +1,7 @@
 {
  "kind": "drink",
  "title": "Where to drink in Shinjuku",
- "desc": "12 real cafes, kissaten and lounges around Shinjuku Station, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
+ "desc": "13 real cafes, kissaten and lounges around Shinjuku Station, with hours, how to pay, a sketch map and the Japanese name to show at the door.",
  "accent": "F4B223",
  "ac": "F4B223",
  "ac2": "F5B454",
@@ -58,16 +58,16 @@
  },
  "g1": {
   "name": "Station East & Sanchome",
-  "note": "7 places within about 5 minutes on foot of Shinjuku Station East Exit or Shinjuku-sanchome Station.",
-  "lg": "1-7 East side & Sanchome"
+  "note": "8 places within about 5 minutes on foot of Shinjuku Station East Exit or Shinjuku-sanchome Station.",
+  "lg": "1-8 East side & Sanchome"
  },
  "g2": {
   "name": "West Shinjuku",
   "note": "5 places on the west side, about 2 to 10 minutes on foot from Shinjuku Station.",
-  "lg": "8-12 West side"
+  "lg": "9-13 West side"
  },
  "hb": [
-  "7 on the east side",
+  "8 on the east side",
   "5 on the west side"
  ],
  "know": [
@@ -75,7 +75,7 @@
   "Park Hyatt's Peak Lounge is a hotel venue with high prices. Check dress and any table charge before you go.",
   "Coffee Bon, Coffee Times and Tajimaya Coffee do not take credit cards (Tajimaya takes IC cards). Bring cash.",
   "The legal drinking age in Japan is 20. Some places may ask for ID.",
-  "Hours, addresses and payment were checked on Tabelog on 2026-12-04, and the official sites of Tajimaya, All Seasons Coffee and Coffee Bon were also opened. Hours can change. Check the listing on the map before you go. (checked on 2026-12-04)"
+  "Hours, addresses and payment were checked on Tabelog on 2026-12-04, and the official sites of Tajimaya, All Seasons Coffee and Coffee Bon were also opened. Hours can change. Check the listing on the map before you go. (checked on 2026-12-04) Coffee Kizoku Edinburgh was added on 2026-12-05 after a visit; its official site and Tabelog were opened the same day, and the Wi-Fi speed is our own measurement. (checked on 2026-12-05)"
  ],
  "credit": "Shop photos and menu photos: Tabelog, posted by users and the shops. Some photos are older than the current menu or interior. Hotel photos include promotional images from the venues. The map is a simple sketch, not to scale. Hours, addresses and payment checked on 2026-12-04.",
  "places": [
@@ -341,6 +341,42 @@
    "sta": "Shinjuku",
    "lat": 35.692855,
    "lng": 139.701565,
+   "groupNote": ""
+  },
+  {
+   "id": "edinburgh",
+   "en": "COFFEE KIZOKU EDINBURGH",
+   "short": "EDINBURGH",
+   "jp": "珈琲貴族エジンバラ",
+   "genre": "Kissaten, open 24 hours",
+   "tile": "EDINBURGH",
+   "group": "Station East & Sanchome",
+   "area": "2nd floor of the Shinjuku M&E Square building, about 1 minute from Shinjuku-sanchome Station exit C4",
+   "note": "A kissaten that is open 24 hours a day. Coffee is served in fine china cups; we had the Guatemala for 1,300 yen. We tested the free Wi-Fi on 2026-12-05 and got about 210 Mbps down and 115 Mbps up. It was busy when we went, but we could stay about 3 hours, so it works for laptop time as well as a coffee stop.",
+   "hours": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "00:00",
+     "c": "24:00"
+    }
+   ],
+   "txt": "Open 24 hours, every day",
+   "closed": "None (open every day, including New Year; Tabelog and the official site)",
+   "pay": "Credit cards (Visa, Mastercard, JCB, AMEX, Diners), Suica/transit IC. QR code payments not accepted",
+   "src": "https://edinburgh.jp/ (official) / https://tabelog.com/tokyo/A1304/A130401/13017217/ (Tabelog)",
+   "addr": "東京都新宿区新宿3-2-4 新宿M&Eスクエアビル 2F",
+   "walk": 1,
+   "sta": "Shinjuku-sanchome",
+   "lat": 35.69051,
+   "lng": 139.706296,
    "groupNote": ""
   },
   {
