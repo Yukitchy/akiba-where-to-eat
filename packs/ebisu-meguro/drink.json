@@ -113,7 +113,8 @@
    "sta": "Ebisu",
    "lat": 35.648361,
    "lng": 139.707748,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "bar-tram",
@@ -155,7 +156,8 @@
    "sta": "Ebisu",
    "lat": 35.647835,
    "lng": 139.708801,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "cafe-tram",
@@ -189,7 +191,8 @@
    "sta": "Ebisu",
    "lat": 35.647835,
    "lng": 139.708801,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "yebisu-brewery-tokyo",
@@ -231,7 +234,8 @@
    "sta": "Ebisu",
    "lat": 35.643589,
    "lng": 139.712357,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "westin-lounge",
@@ -273,7 +277,8 @@
    "sta": "Ebisu",
    "lat": 35.642441,
    "lng": 139.71579,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "baird-nakameguro-taproom",
@@ -321,7 +326,8 @@
    "sta": "Nakameguro",
    "lat": 35.6438,
    "lng": 139.6995,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "huit-nakameguro",
@@ -363,7 +369,8 @@
    "sta": "Nakameguro",
    "lat": 35.643215,
    "lng": 139.701035,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "epulor",
@@ -398,7 +405,8 @@
    "sta": "Nakameguro",
    "lat": 35.64706,
    "lng": 139.697662,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "onibus-nakameguro-3chome",
@@ -434,7 +442,8 @@
    "sta": "Nakameguro",
    "lat": 35.638618,
    "lng": 139.697845,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "starbucks-reserve-roastery",
@@ -470,7 +479,8 @@
    "sta": "Nakameguro",
    "lat": 35.649384,
    "lng": 139.692474,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   }
  ]
 }

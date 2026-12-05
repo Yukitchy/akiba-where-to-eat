@@ -65,7 +65,7 @@ def build(kind,area=None):
         u=next((x[0] for x in L if x[1]==want),None) or (L[0][0] if L else None)
         if u: pz[i]=u
     js='window.__PH='+json.dumps(pz)+';\n'+(R/'engine'/'eat.js').read_text()+switch.JS+switch.AREA_JS+(R/'engine'/'pinzoom.js').read_text()+lang.js(set(json.loads((R/'packs'/f'i18nkeys_{kind}.json').read_text(encoding='utf-8'))))
-    if EAT: js+=(R/'engine'/'mood.js').read_text()
+    if EAT or kind=='drink': js+=(R/'engine'/'mood.js').read_text()
     if p.get('ac_text'):  # 明るい色のアクセント用: 文字色は濃い琥珀、色地の上の文字は黒
         css+=f'.nowlist,h1 em,.areasw small,.bar.r h2,.big,.lab{{color:#{p["ac_text"]}}}h1 em{{border-bottom-color:var(--ac)}}.vt,.tt,.genre,.btn.art,.card.r .strip,.tile.r .no{{color:#121212}}.card.r .genre{{color:#fff}}.card.r .strip svg{{color:#121212}}.pin circle{{}}\n'
     OPEN={s['id']:s['hours'] for s in PL if s['hours']}; SHORT={s['id']:s['short'] for s in PL}
@@ -109,6 +109,13 @@ def build(kind,area=None):
     if EAT:
         cnt={k:sum(1 for s in PL if s.get('k')==k) for k,_ in MOODL}
         MOOD='<div class="col mood"><p class="mt">I feel like</p><div class="chips" role="group" aria-label="Pick what you feel like eating">'+''.join(f'<button type="button" data-mood="{k}" aria-pressed="false"><img src="{up}brand/mood/{k}.png" alt="" width="44" height="30">{n}<small>{cnt[k]}</small></button>' for k,n in MOODL if cnt[k])+'</div><p class="mn" id="mn" hidden></p></div>'
+    if kind=='drink' and any('bar' in s.get('k','').split() for s in PL) and any('cafe' in s.get('k','').split() for s in PL):  # バー/カフェ切替(両方ある時だけ)。All を既定で押下。種別は各 place の k（bar / cafe / "bar cafe"）
+        ICO={'':'<svg viewBox="0 0 30 30" height="30" width="30" aria-hidden="true"><rect x="5" y="5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="16" y="5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="5" y="16" width="9" height="9" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="16" y="16" width="9" height="9" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+         'bar':'<svg viewBox="0 0 30 30" height="30" width="30" aria-hidden="true"><path d="M4 6h22L15 17zM15 17v8M9 25h12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>',
+         'cafe':'<svg viewBox="0 0 30 30" height="30" width="30" aria-hidden="true"><path d="M5 11h16v7a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM21 13h2.5a3 3 0 0 1 0 6H21M9 4v3M13 4v3M17 4v3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>'}
+        has=lambda k:sum(1 for s in PL if k in s.get('k','').split())
+        KL=[('','All',N0:=len(PL))]+[(k,n,has(k)) for k,n in (('bar','Bars'),('cafe','Cafes')) if has(k)]
+        MOOD='<div class="col mood"><p class="mt">Bar or cafe</p><div class="chips" style="grid-template-columns:repeat(%d,1fr)" role="group" aria-label="Filter by bar or cafe">'%len(KL)+''.join(f'<button type="button" data-mood="{k}" aria-pressed="{"true" if k=="" else "false"}">{ICO[k]}{n}<small>{c}</small></button>' for k,n,c in KL)+'</div><p class="mn" id="mn" hidden></p></div>'
     body=f'''<div class="col"><div class="top">{switch.logo(kind,up,slug)}{lang.button()}</div>
 <h1>Where to {switch.dropdown(kind,slug)} in{switch.area(slug)}</h1></div>
 {HEROBLK}
@@ -124,7 +131,7 @@ def build(kind,area=None):
     css+='.tj{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;padding:34px 10px 44px;text-align:center;font:900 clamp(20px,6.4vw,30px)/1.15 "Noto Sans JP",sans-serif;color:#fff;opacity:.92}.tile{background:#1b1815}.tile.r{background:#2a1d0c}'
     ACT='#'+p.get('ac_text',p['ac'])
     pcc=(R/'engine'/'pc.css').read_text().replace('var(--red)','var(--act)'); css+=f':root{{--act:{ACT}}}\n'+pcc
-    if EAT: css+=(R/'engine'/'eat_extra.css').read_text().replace('var(--red)','var(--ac)')
+    if EAT or kind=='drink': css+=(R/'engine'/'eat_extra.css').read_text().replace('var(--red)','var(--ac)')
     pcj=(R/'engine'/'pc.js').read_text()
     for a,b in [("main=mood.nextElementSibling","main=(mood||heroC).nextElementSibling"),("sb.append(mood,mb,x[0],x[1])","sb.append.apply(sb,[mood,mb,x[0],x[1]].filter(Boolean))"),("'Index · 40 places'","'Index · %d places'"%N),("img:t.querySelector('img').getAttribute('src')","img:(t.querySelector('img')||{getAttribute:function(){return ''}}).getAttribute('src')")]:
         assert a in pcj,a; pcj=pcj.replace(a,b)

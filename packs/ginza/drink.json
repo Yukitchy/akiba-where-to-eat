@@ -123,7 +123,8 @@
    "sta": "Ginza",
    "lat": 35.671759,
    "lng": 139.76392,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "wako-tea-salon",
@@ -165,7 +166,8 @@
    "sta": "Ginza",
    "lat": 35.671774,
    "lng": 139.764727,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "kissa-kimuraya",
@@ -201,7 +203,8 @@
    "sta": "Ginza",
    "lat": 35.671677,
    "lng": 139.765278,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "bar-lupin",
@@ -235,7 +238,8 @@
    "sta": "Ginza",
    "lat": 35.671054,
    "lng": 139.76332,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "beer-hall-lion-ginza7",
@@ -277,7 +281,8 @@
    "sta": "Ginza",
    "lat": 35.669211,
    "lng": 139.763168,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "shiseido-salon-de-cafe",
@@ -318,7 +323,8 @@
    "sta": "Ginza",
    "lat": 35.66857,
    "lng": 139.76189,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "cafe-paulista-ginza",
@@ -366,7 +372,8 @@
    "sta": "Shimbashi",
    "lat": 35.668095,
    "lng": 139.76204,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "cafe-de-lambre",
@@ -407,7 +414,8 @@
    "sta": "Shimbashi",
    "lat": 35.66793,
    "lng": 139.762307,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "star-bar-ginza",
@@ -443,7 +451,8 @@
    "sta": "Ginza-itchome",
    "lat": 35.67475,
    "lng": 139.766906,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "old-imperial-bar",
@@ -479,7 +488,8 @@
    "sta": "Yurakucho",
    "lat": 35.672372,
    "lng": 139.758771,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   }
  ]
 }

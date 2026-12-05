@@ -123,7 +123,8 @@
    "sta": "Roppongi",
    "lat": 35.66296,
    "lng": 139.73222,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "ritz-lobby-lounge",
@@ -165,7 +166,8 @@
    "sta": "Roppongi",
    "lat": 35.66644,
    "lng": 139.73144,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "verve-roppongi",
@@ -201,7 +203,8 @@
    "sta": "Roppongi",
    "lat": 35.66148,
    "lng": 139.73625,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "janu-bar",
@@ -237,7 +240,8 @@
    "sta": "Roppongi-itchome",
    "lat": 35.66226,
    "lng": 139.74055,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "nanashian",
@@ -278,7 +282,8 @@
    "sta": "Roppongi-itchome",
    "lat": 35.66033,
    "lng": 139.73918,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "pelican-cafe-azabudai",
@@ -314,7 +319,8 @@
    "sta": "Roppongi-itchome",
    "lat": 35.66073,
    "lng": 139.74037,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "arabica-azabudai",
@@ -350,7 +356,8 @@
    "sta": "Roppongi-itchome",
    "lat": 35.66125,
    "lng": 139.74034,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "hisaya-lounge",
@@ -386,7 +393,8 @@
    "sta": "Azabu-juban",
    "lat": 35.65584,
    "lng": 139.73485,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "oslo-coffee-azabu-juban",
@@ -422,7 +430,8 @@
    "sta": "Azabu-juban",
    "lat": 35.6554,
    "lng": 139.73669,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }

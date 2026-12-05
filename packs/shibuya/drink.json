@@ -113,7 +113,8 @@
    "lat": 35.660469,
    "lng": 139.702784,
    "tile": "茶亭 羽當",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "meikyoku-lion",
@@ -149,7 +150,8 @@
    "lat": 35.659271,
    "lng": 139.696372,
    "tile": "名曲喫茶ライオン",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "kissa-metro",
@@ -191,7 +193,8 @@
    "lat": 35.659263,
    "lng": 139.697967,
    "tile": "喫茶メトロ",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "mikkeller-tokyo",
@@ -245,7 +248,8 @@
    "lat": 35.659473,
    "lng": 139.696031,
    "tile": "ミッケラー トウキョウ",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "bellovisto",
@@ -293,7 +297,8 @@
    "lat": 35.656418,
    "lng": 139.699363,
    "tile": "タワーズバー ベロビスト",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "zabou",
@@ -329,7 +334,8 @@
    "lat": 35.656296,
    "lng": 139.699781,
    "tile": "ガーデンラウンジ 坐忘",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "satella",
@@ -365,7 +371,8 @@
    "lat": 35.660679,
    "lng": 139.70632,
    "tile": "喫茶サテラ",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "streamer-shibuya",
@@ -401,7 +408,8 @@
    "lat": 35.663463,
    "lng": 139.703939,
    "tile": "ストリーマー コーヒーカンパニー 渋谷",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "sg-club",
@@ -437,7 +445,8 @@
    "lat": 35.664251,
    "lng": 139.69924,
    "tile": "ザ・エスジー・クラブ",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "charmant",
@@ -473,7 +482,8 @@
    "lat": 35.659944,
    "lng": 139.695043,
    "tile": "シャルマン 本店",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "swing",
@@ -514,7 +524,8 @@
    "lat": 35.6632,
    "lng": 139.694117,
    "tile": "渋谷 Swing",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }

@@ -63,7 +63,8 @@
    "sta": "Akihabara",
    "lat": 35.699118188707295,
    "lng": 139.7747152645593,
-   "short": "Craft Beer Tap"
+   "short": "Craft Beer Tap",
+   "k": "bar"
   },
   {
    "id": "kushigin",
@@ -105,7 +106,8 @@
    "sta": "Akihabara",
    "lat": 35.69744412870799,
    "lng": 139.7735626745432,
-   "short": "Kushigin"
+   "short": "Kushigin",
+   "k": "bar"
   },
   {
    "id": "buta",
@@ -147,7 +149,8 @@
    "sta": "Akihabara",
    "lat": 35.697776158708265,
    "lng": 139.7750750145455,
-   "short": "Buta"
+   "short": "Buta",
+   "k": "bar"
   },
   {
    "id": "ibrew",
@@ -183,7 +186,8 @@
    "sta": "Akihabara",
    "lat": 35.69788626870886,
    "lng": 139.77715562454514,
-   "short": "iBrew"
+   "short": "iBrew",
+   "k": "bar"
   },
   {
    "id": "hitachino-akiba",
@@ -219,7 +223,8 @@
    "sta": "Akihabara",
    "lat": 35.70027248870609,
    "lng": 139.77322709457198,
-   "short": "Hitachino"
+   "short": "Hitachino",
+   "k": "bar"
   },
   {
    "id": "scissors",
@@ -261,7 +266,8 @@
    "sta": "Akihabara",
    "lat": 35.70198543790079,
    "lng": 139.77685198342496,
-   "short": "Scissors"
+   "short": "Scissors",
+   "k": "bar"
   },
   {
    "id": "beer-otaku-spice",
@@ -309,7 +315,8 @@
    "sta": "Akihabara",
    "lat": 35.70083863790132,
    "lng": 139.77625518341384,
-   "short": "Otaku Spice"
+   "short": "Otaku Spice",
+   "k": "bar"
   },
   {
    "id": "hitachino-lab",
@@ -351,7 +358,8 @@
    "sta": "Akihabara",
    "lat": 35.69715640870722,
    "lng": 139.77058053454238,
-   "short": "Hitachino Lab"
+   "short": "Hitachino Lab",
+   "k": "bar"
   },
   {
    "id": "yona-yona",
@@ -393,7 +401,8 @@
    "sta": "Akihabara",
    "lat": 35.694504608709,
    "lng": 139.7708509245154,
-   "short": "Yona Yona"
+   "short": "Yona Yona",
+   "k": "bar"
   },
   {
    "id": "shinme",
@@ -435,7 +444,8 @@
    "sta": "Kanda",
    "lat": 35.690271998711694,
    "lng": 139.7708961844726,
-   "short": "Shinme"
+   "short": "Shinme",
+   "k": "bar"
   },
   {
    "id": "malt-road",
@@ -477,7 +487,8 @@
    "sta": "Kanda",
    "lat": 35.69369023790347,
    "lng": 139.7687448833469,
-   "short": "Malt Road"
+   "short": "Malt Road",
+   "k": "bar"
   },
   {
    "id": "fujita",
@@ -512,7 +523,8 @@
    "sta": "Kanda",
    "lat": 35.69065925871045,
    "lng": 139.76772907447875,
-   "short": "Fujita"
+   "short": "Fujita",
+   "k": "bar"
   }
  ],
  "ac": "F4B223",

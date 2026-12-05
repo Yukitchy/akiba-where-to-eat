@@ -117,7 +117,8 @@
    "sta": "Ueno",
    "lat": 35.710036,
    "lng": 139.775867,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "kojo",
@@ -152,7 +153,8 @@
    "sta": "Ueno",
    "lat": 35.711765,
    "lng": 139.778999,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "gallant",
@@ -188,7 +190,8 @@
    "sta": "Ueno",
    "lat": 35.711192,
    "lng": 139.775264,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "everyones",
@@ -230,7 +233,8 @@
    "sta": "Ueno",
    "lat": 35.715645,
    "lng": 139.774778,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "hb1923",
@@ -272,7 +276,8 @@
    "sta": "Ueno",
    "lat": 35.712052,
    "lng": 139.77604,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "yakou",
@@ -307,7 +312,8 @@
    "sta": "Ueno",
    "lat": 35.710463,
    "lng": 139.77513,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "mihashi",
@@ -343,7 +349,8 @@
    "sta": "Ueno",
    "lat": 35.710335,
    "lng": 139.773987,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "shinsuke",
@@ -378,7 +385,8 @@
    "sta": "Yushima",
    "lat": 35.708186,
    "lng": 139.76916,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "oryzae",
@@ -446,7 +454,8 @@
    "sta": "Nezu",
    "lat": 35.717651,
    "lng": 139.765633,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "amane",
@@ -480,7 +489,8 @@
    "sta": "Sendagi",
    "lat": 35.722173,
    "lng": 139.762563,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }

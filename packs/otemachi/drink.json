@@ -117,7 +117,8 @@
    "sta": "Otemachi",
    "lat": 35.687762,
    "lng": 139.76227,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "sanmari",
@@ -162,7 +163,8 @@
    "sta": "Otemachi",
    "lat": 35.686405,
    "lng": 139.765497,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "tearoom-rose",
@@ -196,7 +198,8 @@
    "sta": "Otemachi",
    "lat": 35.686876,
    "lng": 139.765222,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "lounge-by-aman",
@@ -232,7 +235,8 @@
    "sta": "Otemachi",
    "lat": 35.685562,
    "lng": 139.765376,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "hachijuro-shoten",
@@ -284,7 +288,8 @@
    "sta": "Otemachi",
    "lat": 35.686735,
    "lng": 139.76273,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "cafe-wien-mitsukoshi",
@@ -320,7 +325,8 @@
    "sta": "Otemachi",
    "lat": 35.685904,
    "lng": 139.773743,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "tsubakiya-sabo-marubiru",
@@ -362,7 +368,8 @@
    "sta": "Otemachi",
    "lat": 35.681192,
    "lng": 139.763778,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "kissa-suzu",
@@ -396,7 +403,8 @@
    "sta": "Otemachi",
    "lat": 35.689254,
    "lng": 139.773533,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "royal-bar-palace",
@@ -432,7 +440,8 @@
    "sta": "Otemachi",
    "lat": 35.684559,
    "lng": 139.761466,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "oak-tokyo-station-hotel",
@@ -465,7 +474,8 @@
    "sta": "Otemachi",
    "lat": 35.680775,
    "lng": 139.765758,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "mandarin-bar",
@@ -507,7 +517,8 @@
    "sta": "Otemachi",
    "lat": 35.686914,
    "lng": 139.773095,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "nihonshu-hotaru",
@@ -558,7 +569,8 @@
    "sta": "Otemachi",
    "lat": 35.691418,
    "lng": 139.766769,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   }
  ]
 }

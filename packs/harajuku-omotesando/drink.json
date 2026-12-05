@@ -112,7 +112,8 @@
    "sta": "Omotesando",
    "lat": 35.662231,
    "lng": 139.714432,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "blue-bottle-aoyama",
@@ -148,7 +149,8 @@
    "sta": "Omotesando",
    "lat": 35.665565,
    "lng": 139.713745,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "cafe-kitsune-aoyama",
@@ -184,7 +186,8 @@
    "sta": "Omotesando",
    "lat": 35.664959,
    "lng": 139.715393,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "lattest-omotesando",
@@ -220,7 +223,8 @@
    "sta": "Omotesando",
    "lat": 35.6689,
    "lng": 139.712463,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "nezucafe",
@@ -255,7 +259,8 @@
    "sta": "Omotesando",
    "lat": 35.661983,
    "lng": 139.717346,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "sakurai-tea",
@@ -297,7 +302,8 @@
    "sta": "Omotesando",
    "lat": 35.663567,
    "lng": 139.711945,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "spiral-cafe",
@@ -333,7 +339,8 @@
    "sta": "Omotesando",
    "lat": 35.663567,
    "lng": 139.711945,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "omotesando-chachanoma",
@@ -366,7 +373,8 @@
    "sta": "Omotesando",
    "lat": 35.66629,
    "lng": 139.706909,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "omotesando-chaya",
@@ -402,7 +410,8 @@
    "sta": "Meiji-jingumae",
    "lat": 35.668018,
    "lng": 139.706039,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "the-roastery-nozy",
@@ -438,7 +447,8 @@
    "sta": "Meiji-jingumae",
    "lat": 35.665409,
    "lng": 139.705017,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }

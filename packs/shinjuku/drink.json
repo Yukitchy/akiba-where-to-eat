@@ -113,7 +113,8 @@
    "sta": "Shinjuku",
    "lat": 35.691837,
    "lng": 139.700992,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "bon",
@@ -149,7 +150,8 @@
    "sta": "Shinjuku",
    "lat": 35.692732,
    "lng": 139.700778,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "rambling",
@@ -185,7 +187,8 @@
    "sta": "Shinjuku-sanchome",
    "lat": 35.690598,
    "lng": 139.703969,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "seibu",
@@ -227,7 +230,8 @@
    "sta": "Shinjuku",
    "lat": 35.693933,
    "lng": 139.703017,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "times",
@@ -269,7 +273,8 @@
    "sta": "Shinjuku",
    "lat": 35.690229,
    "lng": 139.702459,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "asc",
@@ -305,7 +310,8 @@
    "sta": "Shinjuku-sanchome",
    "lat": 35.689805,
    "lng": 139.707929,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "eagle",
@@ -341,7 +347,8 @@
    "sta": "Shinjuku",
    "lat": 35.692855,
    "lng": 139.701565,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "edinburgh",
@@ -377,7 +384,8 @@
    "sta": "Shinjuku-sanchome",
    "lat": 35.69051,
    "lng": 139.706296,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "tajimaya",
@@ -413,7 +421,8 @@
    "sta": "Shinjuku",
    "lat": 35.692681,
    "lng": 139.69972,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "peak",
@@ -449,7 +458,8 @@
    "sta": "Tochomae",
    "lat": 35.686121,
    "lng": 139.690414,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "jones",
@@ -485,7 +495,8 @@
    "sta": "Shinjuku",
    "lat": 35.685493,
    "lng": 139.692169,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "tokiya",
@@ -521,7 +532,8 @@
    "sta": "Shinjuku",
    "lat": 35.692529,
    "lng": 139.698283,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "bassett",
@@ -563,7 +575,8 @@
    "sta": "Nishi-Shinjuku",
    "lat": 35.692838,
    "lng": 139.695113,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }

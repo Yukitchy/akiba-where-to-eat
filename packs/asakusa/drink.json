@@ -111,7 +111,8 @@
    "lng": 139.79751,
    "group": "Around Asakusa Station",
    "tile": "神谷バー",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "meursault",
@@ -147,7 +148,8 @@
    "lng": 139.79718,
    "group": "Around Asakusa Station",
    "tile": "カフェ ムルソー",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "samboa",
@@ -182,7 +184,8 @@
    "lng": 139.79447,
    "group": "Around Asakusa Station",
    "tile": "浅草サンボア",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "royal",
@@ -224,7 +227,8 @@
    "lng": 139.7944,
    "group": "Around Asakusa Station",
    "tile": "ローヤル珈琲店 本店",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "tengoku",
@@ -259,7 +263,8 @@
    "lng": 139.79413,
    "group": "Around Asakusa Station",
    "tile": "珈琲 天国",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "mountain",
@@ -301,7 +306,8 @@
    "lng": 139.79323,
    "group": "Around Asakusa Station",
    "tile": "純喫茶マウンテン",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "pelican",
@@ -336,7 +342,8 @@
    "lng": 139.79117,
    "group": "Tawaramachi & north Asakusa",
    "tile": "ペリカンカフェ 浅草店",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "nishiya",
@@ -371,7 +378,8 @@
    "lng": 139.79404,
    "group": "Tawaramachi & north Asakusa",
    "tile": "コーヒーカウンター ニシヤ",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "fuglen",
@@ -413,7 +421,8 @@
    "lng": 139.79399,
    "group": "Tawaramachi & north Asakusa",
    "tile": "フグレン ASAKUSA",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "fos",
@@ -454,7 +463,8 @@
    "lng": 139.795,
    "group": "Tawaramachi & north Asakusa",
    "tile": "FOS（フォス）",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   }
  ]
 }

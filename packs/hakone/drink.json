@@ -123,7 +123,8 @@
    "sta": "Hakone-Yumoto",
    "lat": 35.2327,
    "lng": 139.1056,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "miami",
@@ -159,7 +160,8 @@
    "sta": "Hakone-Yumoto",
    "lat": 35.23235,
    "lng": 139.10293,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "cha-no-chimoto",
@@ -201,7 +203,8 @@
    "sta": "Hakone-Yumoto",
    "lat": 35.23158,
    "lng": 139.10069,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "gora-brewery-public-house",
@@ -237,7 +240,8 @@
    "sta": "Hakone-Yumoto",
    "lat": 35.23238,
    "lng": 139.10027,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "fujiya-lounge",
@@ -273,7 +277,8 @@
    "sta": "Miyanoshita",
    "lat": 35.24418,
    "lng": 139.059,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "bar-victoria",
@@ -309,7 +314,8 @@
    "sta": "Miyanoshita",
    "lat": 35.24424,
    "lng": 139.05905,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "fujiya-picot",
@@ -345,7 +351,8 @@
    "sta": "Miyanoshita",
    "lat": 35.2438,
    "lng": 139.0596,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "amasake-chaya",
@@ -381,7 +388,8 @@
    "sta": "Amasake-chaya bus stop",
    "lat": 35.20224,
    "lng": 139.04878,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "lounge-yamaboshi",
@@ -417,7 +425,8 @@
    "sta": "The Prince Hakone Ashinoko bus stop",
    "lat": 35.21355,
    "lng": 139.00813,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "rosage",
@@ -453,7 +462,8 @@
    "sta": "Hakone Odakyu Yama-no-Hotel bus stop",
    "lat": 35.20349,
    "lng": 139.02269,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "poco-a-poco",
@@ -487,7 +497,8 @@
    "sta": "Sengoku-annaijo-mae bus stop",
    "lat": 35.27108,
    "lng": 139.00989,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }

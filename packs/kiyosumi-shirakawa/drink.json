@@ -131,7 +131,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.68105,
    "lng": 139.80104,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "hatameki",
@@ -171,7 +172,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.680378,
    "lng": 139.798825,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "no-mark-cafe",
@@ -205,7 +207,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.682734,
    "lng": 139.803948,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "iki-espresso",
@@ -247,7 +250,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.684476,
    "lng": 139.796573,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "posh",
@@ -282,7 +286,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.684448,
    "lng": 139.794468,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "hikidashi",
@@ -318,7 +323,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.682927,
    "lng": 139.804883,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "rikashitsu-distillery",
@@ -350,7 +356,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.678662,
    "lng": 139.800514,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "cafe-kiyosumi",
@@ -389,7 +396,8 @@
    "sta": "Kiyosumi-Shirakawa",
    "lat": 35.678792,
    "lng": 139.798219,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "clann-by-the-river",
@@ -425,7 +433,8 @@
    "sta": "Kiyosumi-Shirakawa / Suitengumae",
    "lat": 35.681129,
    "lng": 139.791987,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar cafe"
   },
   {
    "id": "world-neighbors-cafe",
@@ -460,7 +469,8 @@
    "sta": "Kiba",
    "lat": 35.678369,
    "lng": 139.809839,
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }

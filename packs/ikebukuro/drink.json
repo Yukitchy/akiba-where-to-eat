@@ -113,7 +113,8 @@
    "lat": 35.729756,
    "lng": 139.709703,
    "group": "West & North of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "hakushaku",
@@ -149,7 +150,8 @@
    "lat": 35.731763,
    "lng": 139.711163,
    "group": "West & North of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "kura",
@@ -185,7 +187,8 @@
    "lat": 35.732719,
    "lng": 139.709812,
    "group": "West & North of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "libre",
@@ -221,7 +224,8 @@
    "lat": 35.730254,
    "lng": 139.707478,
    "group": "West & North of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "momobukuro",
@@ -275,7 +279,8 @@
    "lat": 35.732907,
    "lng": 139.710029,
    "group": "West & North of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "myonichikan",
@@ -310,7 +315,8 @@
    "lat": 35.726686,
    "lng": 139.70725,
    "group": "West & North of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "coffeetei",
@@ -346,7 +352,8 @@
    "lat": 35.731257,
    "lng": 139.713864,
    "group": "East of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "camden",
@@ -388,7 +395,8 @@
    "lat": 35.731287,
    "lng": 139.713819,
    "group": "East of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "bar"
   },
   {
    "id": "coffeevalley",
@@ -430,7 +438,8 @@
    "lat": 35.727694,
    "lng": 139.713081,
    "group": "East of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   },
   {
    "id": "mermaid",
@@ -466,7 +475,8 @@
    "lat": 35.729031,
    "lng": 139.715452,
    "group": "East of the station",
-   "groupNote": ""
+   "groupNote": "",
+   "k": "cafe"
   }
  ]
 }
